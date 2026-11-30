@@ -12,6 +12,10 @@ The data catalogue should grow to cover planets, locations, people, Houses, orga
 - `related`: IDs of linked entities.
 - `sources`: IDs from `data/sources.json`.
 
+## Claim-level evidence register
+
+The live `data/claims.json` register currently stores narrowly stated claims, an associated candidate source, continuity, a note describing the passage to verify, edition/locator fields, and explicit review states. Candidate source mappings are not citations: `edition`, `chapter`, `page`, and `location` remain null until checked against the actual edition. The entity page renders these records with the verification target and warns readers that they are not yet verified.
+
 ## Planned claim-level evidence
 Move toward claim records rather than treating a whole page as one undifferentiated fact set:
 ```json
