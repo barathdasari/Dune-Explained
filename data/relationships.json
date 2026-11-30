@@ -420,7 +420,7 @@
     ]
   },
   {
-    "from": "ghanimah-atreides",
+    "from": "ghanima-atreides",
     "type": "daughter-of",
     "to": "paul-atreides",
     "continuity": "Frank Herbert core",
@@ -430,7 +430,7 @@
     ]
   },
   {
-    "from": "ghanimah-atreides",
+    "from": "ghanima-atreides",
     "type": "daughter-of",
     "to": "chani",
     "continuity": "Frank Herbert core",
@@ -442,7 +442,7 @@
   {
     "from": "leto-ii-atreides",
     "type": "twin-of",
-    "to": "ghanimah-atreides",
+    "to": "ghanima-atreides",
     "continuity": "Frank Herbert core",
     "reviewStatus": "needs-citation-review",
     "sourceIds": [
