@@ -13,7 +13,7 @@ const sourceById=new Map(sources.map((item)=>[item.id,item]));
 const editionById=new Map(editionRecords.map((item)=>[item.id,item]));
 export default function EvidencePage(){
  const verified=claimRecords.filter((item)=>item.reviewStatus==="Verified").length;
- const located=claims.filter((item)=>item.referenceStatus==="Locator entered — unverified").length;
+ const located=claimRecords.filter((item)=>item.referenceStatus==="Locator entered — unverified").length;
  return <main className="evidence-page">
   <Link className="back" href="/">← Back to archive</Link>
   <header className="entity-header"><small>RESEARCH WORKSPACE / SOURCING</small><h1>Evidence register</h1><p>Every factual statement should be traceable to a specific text and edition—not merely a book title.</p></header>
