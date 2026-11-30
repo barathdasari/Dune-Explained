@@ -1,0 +1,147 @@
+[
+  {
+    "id": "paul-interiority",
+    "filmId": "dune-2021",
+    "filmTitle": "Dune",
+    "year": 2021,
+    "dimension": "Point of view",
+    "title": "Paul’s inner life",
+    "filmVersion": "The film externalises Paul’s experience through fragmented visions, sound, image and performance, leaving much of his internal reasoning implicit.",
+    "novelVersion": "The novel gives direct access to Paul’s thoughts and shifting interpretations, including political calculation, fear and competing possible futures.",
+    "adaptationChoice": "Cinematic point of view replaces some of the novel’s internal narration; ambiguity is preserved, but the audience receives less explicit access to his reasoning.",
+    "whyItMatters": "A viewer may read Paul as more passive or mysterious because the film cannot reproduce the novel’s interior monologue in the same way.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "kynes-portrayal",
+    "filmId": "dune-2021",
+    "filmTitle": "Dune",
+    "year": 2021,
+    "dimension": "Character portrayal",
+    "title": "Liet-Kynes",
+    "filmVersion": "The 2021 film portrays Liet-Kynes as a woman and gives the character a distinct final sequence during the Harkonnen attack.",
+    "novelVersion": "Frank Herbert’s novel portrays Liet-Kynes as a man and imperial planetologist whose Fremen identity and ecological work are central to the story.",
+    "adaptationChoice": "The film changes the character’s gender presentation and reshapes the final encounter for the screen.",
+    "whyItMatters": "This is a clear adaptation difference, not a change to the original novel’s character or to the wider ecological role of the planetologist.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "jamis-confrontation",
+    "filmId": "dune-2021",
+    "filmTitle": "Dune",
+    "year": 2021,
+    "dimension": "Scene structure",
+    "title": "Jamis and Paul’s first Fremen encounter",
+    "filmVersion": "The film frames the encounter as a sequence of visions followed by a direct challenge and a duel that ends with Jamis’s death.",
+    "novelVersion": "The novel also has Paul kill Jamis, but situates the event within Fremen custom, the group’s immediate survival and Paul’s entry into a new social order.",
+    "adaptationChoice": "The film compresses exposition and uses Paul’s visions to foreshadow the confrontation, making the transition legible through a visual motif.",
+    "whyItMatters": "The scene is not only a fight: it marks a consequential change in Paul’s relationship to Fremen society.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "jessica-fremen",
+    "filmId": "dune-2021",
+    "filmTitle": "Dune",
+    "year": 2021,
+    "dimension": "Emphasis",
+    "title": "Jessica among the Fremen",
+    "filmVersion": "The film foregrounds Jessica’s Bene Gesserit training and the Fremen’s reaction to her and Paul, using performance and visual tension to suggest competing interpretations.",
+    "novelVersion": "The novel provides more explanatory context for the Missionaria Protectiva and the ways Jessica navigates Fremen expectations while protecting Paul.",
+    "adaptationChoice": "The film condenses explanatory material and relies more heavily on implication, atmosphere and character interaction.",
+    "whyItMatters": "The film’s compressed treatment should not be mistaken for proof that Fremen belief is wholly fabricated or that Fremen characters lack agency.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "chani-perspective",
+    "filmId": "dune-part-two-2024",
+    "filmTitle": "Dune: Part Two",
+    "year": 2024,
+    "dimension": "Character arc",
+    "title": "Chani’s scepticism and agency",
+    "filmVersion": "The film gives Chani a sustained sceptical perspective on messianic expectation and makes her response to Paul’s political choices central to the ending.",
+    "novelVersion": "In Dune, Chani is deeply involved in Paul’s life and the Fremen struggle, but the novel does not give her the same sustained oppositional viewpoint or the same ending as the film.",
+    "adaptationChoice": "The film substantially reconfigures Chani’s dramatic function to make disagreement within Fremen society and the personal cost of Paul’s rise more explicit.",
+    "whyItMatters": "This is one of the most consequential character differences between the adaptation and the novel; film Chani should not be used as a direct guide to novel Chani.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "alia-birth",
+    "filmId": "dune-part-two-2024",
+    "filmTitle": "Dune: Part Two",
+    "year": 2024,
+    "dimension": "Chronology and character",
+    "title": "Alia Atreides",
+    "filmVersion": "The film keeps Alia unborn through the main events and uses Jessica’s pregnancy and the Water of Life to establish Alia’s unusual awareness before birth.",
+    "novelVersion": "In the novel, Alia is born during the events on Arrakis and appears as a child in the later confrontation with the Harkonnens and the Emperor.",
+    "adaptationChoice": "The film shifts the timing of Alia’s birth and redistributes some of her narrative presence to Jessica’s pregnancy and visions.",
+    "whyItMatters": "The change avoids depicting a young child in the film’s final conflict, but it alters the timing and texture of a major Atreides character’s introduction.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "paul-marriage",
+    "filmId": "dune-part-two-2024",
+    "filmTitle": "Dune: Part Two",
+    "year": 2024,
+    "dimension": "Political ending",
+    "title": "Paul and Irulan’s marriage agreement",
+    "filmVersion": "Paul declares that he will marry Princess Irulan to secure the throne, while Chani rejects the outcome and leaves.",
+    "novelVersion": "The novel also has Paul agree to marry Irulan for political legitimacy, while making clear that the arrangement is not a romantic replacement for Chani.",
+    "adaptationChoice": "The film sharpens the emotional rupture by giving Chani a more explicit and immediate reaction to the political marriage.",
+    "whyItMatters": "The political function of the marriage is shared, but the film’s emotional staging and Chani’s response differ materially.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "fremen-debate",
+    "filmId": "dune-part-two-2024",
+    "filmTitle": "Dune: Part Two",
+    "year": 2024,
+    "dimension": "Social and religious conflict",
+    "title": "Northern and southern Fremen",
+    "filmVersion": "The film makes disagreement between sceptical northern Fremen and more messianic southern believers a visible organising tension.",
+    "novelVersion": "The novel depicts differences in Fremen belief and Paul’s growing religious-political role, but does not structure the conflict through the same sustained north-versus-south character contrast.",
+    "adaptationChoice": "The film consolidates complex social and religious tensions into a clearer dramatic division between communities and viewpoints.",
+    "whyItMatters": "This makes internal disagreement easier to follow on screen, but risks oversimplifying Fremen diversity if treated as a complete map of their society.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "ending-scope",
+    "filmId": "dune-part-two-2024",
+    "filmTitle": "Dune: Part Two",
+    "year": 2024,
+    "dimension": "Adaptation boundary",
+    "title": "Where the film ends",
+    "filmVersion": "The film ends with Paul taking the imperial challenge forward and the Great Houses refusing his demand, setting up a wider conflict.",
+    "novelVersion": "Dune closes with Paul’s victory and the political settlement around his marriage, while Dune Messiah explores the consequences of his imperial and religious ascendancy.",
+    "adaptationChoice": "The film uses the ending to emphasise imminent war and the instability of Paul’s victory, while drawing on material and implications that the novel develops across its ending and sequel.",
+    "whyItMatters": "The film’s final beat is not a complete substitute for the political aftermath explored in Dune Messiah.",
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "reviewStatus": "Needs citation review"
+  }
+]
