@@ -1,0 +1,111 @@
+[
+  {
+    "id": "dune",
+    "novel": "Dune",
+    "year": 1965,
+    "order": 1,
+    "era": "At the fall of House Atreides",
+    "anchor": "Opening of the central saga",
+    "description": "The Atreides take control of Arrakis; the Harkonnen-Corrino plot displaces them; Paul and Jessica enter the desert and become involved with the Fremen.",
+    "events": [
+      "House Atreides assumes stewardship of Arrakis",
+      "The Harkonnen attack destroys the Atreides ducal regime",
+      "Paul and Jessica join the Fremen",
+      "Paul's rise culminates in the seizure of imperial power"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "datePrecision": "No in-universe year shown in this overview"
+  },
+  {
+    "id": "messiah",
+    "novel": "Dune Messiah",
+    "year": 1969,
+    "order": 2,
+    "era": "Twelve years into Paul's reign",
+    "anchor": "12 years after Dune",
+    "description": "Paul rules as Emperor, but the political and religious forces unleashed by his rise threaten the stability of his rule and the people closest to him.",
+    "events": [
+      "Paul's imperial rule and the jihad's consequences shape the political landscape",
+      "A conspiracy involving multiple imperial interests targets Paul",
+      "Paul's personal and political position reaches a decisive turning point"
+    ],
+    "sourceIds": [
+      "FH-MESSIAH-1969"
+    ],
+    "datePrecision": "Relative interval stated in the novel's setup"
+  },
+  {
+    "id": "children",
+    "novel": "Children of Dune",
+    "year": 1976,
+    "order": 3,
+    "era": "Nine years after Dune Messiah",
+    "anchor": "9 years after Dune Messiah",
+    "description": "The next generation of the Atreides family faces a struggle over the future of the Imperium, the regency, and the legacy of Paul's rule.",
+    "events": [
+      "Alia governs as regent amid growing political and personal instability",
+      "Leto II and Ghanima become central to the succession crisis",
+      "The twins confront the future direction of humanity and the Atreides legacy"
+    ],
+    "sourceIds": [
+      "FH-CHILDREN-1976"
+    ],
+    "datePrecision": "Relative interval stated in the novel's setup"
+  },
+  {
+    "id": "god-emperor",
+    "novel": "God Emperor of Dune",
+    "year": 1981,
+    "order": 4,
+    "era": "After a 3,500-year reign",
+    "anchor": "Approximately 3,500 years into Leto II's reign",
+    "description": "The narrative shifts by millennia. Leto II's transformation and long rule have reshaped human society, travel, political institutions, and the conditions for the Scattering.",
+    "events": [
+      "Leto II's long reign has become the defining political order",
+      "The Golden Path frames Leto II's rule and decisions",
+      "The reign ends and the Scattering becomes a defining consequence"
+    ],
+    "sourceIds": [
+      "FH-GOD-EMPEROR-1981"
+    ],
+    "datePrecision": "The novel is set roughly 3,500 years into the reign"
+  },
+  {
+    "id": "heretics",
+    "novel": "Heretics of Dune",
+    "year": 1984,
+    "order": 5,
+    "era": "About 1,500 years after Leto II",
+    "anchor": "Roughly 1,500 years after the God Emperor's death",
+    "description": "The Imperium has been transformed by the Scattering. New powers and returning populations reshape the political and religious landscape.",
+    "events": [
+      "The Bene Gesserit operate in a transformed post-Scattering Imperium",
+      "The Honored Matres emerge as a powerful returning force",
+      "The struggle over the future of humanity enters a new phase"
+    ],
+    "sourceIds": [
+      "FH-HERETICS-1984"
+    ],
+    "datePrecision": "Approximate interval after Leto II's death"
+  },
+  {
+    "id": "chapterhouse",
+    "novel": "Chapterhouse: Dune",
+    "year": 1985,
+    "order": 6,
+    "era": "Continues the post-Scattering crisis",
+    "anchor": "Follows the events of Heretics",
+    "description": "The conflict with the Honored Matres continues as the Bene Gesserit face existential pressure and make decisions about survival, adaptation, and the unknown.",
+    "events": [
+      "The Bene Gesserit respond to escalating conflict with the Honored Matres",
+      "Chapterhouse becomes central to the Sisterhood's survival strategy",
+      "The novel ends with major uncertainties deliberately unresolved"
+    ],
+    "sourceIds": [
+      "FH-CHAPTERHOUSE-1985"
+    ],
+    "datePrecision": "Direct narrative continuation; no absolute year supplied here"
+  }
+]
