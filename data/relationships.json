@@ -121,8 +121,8 @@
   },
   {
     "from": "liet-kynes",
-    "type": "serves-as",
-    "to": "planetologist-arrakis",
+    "type": "planetologist-on",
+    "to": "arrakis",
     "continuity": "Frank Herbert core",
     "reviewStatus": "needs-citation-review",
     "sourceIds": [
