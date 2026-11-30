@@ -56,7 +56,7 @@ export default function DynasticExplorer(){
       {visibleNodes.map(({id,entity,point})=><g key={id} role="button" tabIndex={0} aria-label={entity!.name} aria-pressed={selected===id}
         className={selected===id?"dynasty-node selected":"dynasty-node"} onClick={()=>setSelected(id)}
         onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();setSelected(id);}}}>
-        <rect x={point.x-78} y={point.y-25} width="156" height="50" rx="3"/>
+        <rect x={point!.x-78} y={point!.y-25} width="156" height="50" rx="3"/>
         <text x={point!.x} y={point!.y+4} textAnchor="middle">{entity!.name}</text>
       </g>)}
     </svg></div>
