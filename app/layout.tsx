@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import Search from "@/components/Search";
 export const metadata: Metadata = {
   title: "Dune Encyclopedia | A sourced guide to the Imperium",
   description: "An interconnected, source-conscious guide to the worlds, people, systems and ideas of Dune."
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="en"><body>
     <header className="topbar"><Link href="/" className="brand">DUNE <span>ENCYCLOPEDIA</span></Link>
-      <nav><a href="/#entries">Entries</a><a href="/#editorial">Editorial method</a></nav>
+      <nav><a href="/#entries">Entries</a><a href="/#editorial">Editorial method</a></nav><Search />
     </header>
     {children}
     <footer className="footer"><b>DUNE ENCYCLOPEDIA</b><span>Independent reference project · Not affiliated with rights holders</span></footer>
