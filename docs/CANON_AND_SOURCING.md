@@ -16,7 +16,7 @@ Every factual claim should eventually carry:
 - a concise note describing what the passage supports;
 - continuity label and review status.
 
-A bibliographic listing alone is not page-level evidence. Starter records in this branch are marked **Needs citation review** and must not be described as fully verified.
+A bibliographic listing alone is not page-level evidence. A source ID attached to a claim is only a candidate source mapping until the exact passage is checked. Do not infer or invent chapter, page, or ebook location markers. Entity pages must visibly distinguish proposed source mappings from verified citations. Starter records in this branch are marked **Needs citation review** and must not be described as fully verified.
 
 ## Visual standard
 Label visuals as one of:
