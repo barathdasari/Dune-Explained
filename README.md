@@ -26,3 +26,8 @@ The starter catalogue contains 36 records across characters, Houses, institution
 
 ## Next
 Add claim-level edition and page evidence; complete the family and succession records; then add edition-specific claim citations and cover technology, ecology, and religion with continuity-aware visualizations.
+
+
+## Evidence review
+
+The claim-by-claim review dashboard lives at /evidence. The edition catalogue starts empty by design: enter the exact ISBN, publisher, format and printing details from the copy being checked before adding page references. See docs/ADDING_EVIDENCE.md for the workflow and review-state rules. The dashboard is a read-only view; evidence edits are version-controlled in data/editions.json and data/claims.json.
