@@ -16,19 +16,8 @@ const nodes = [
   { id:"spice-melange", x:500, y:535, group:"resource" },
   { id:"arrakis", x:795, y:535, group:"world" }
 ];
-const edges = [
-  { from:"shaddam-corrino", to:"house-corrino", label:"rules through" },
-  { from:"house-corrino", to:"sardaukar", label:"commands" },
-  { from:"shaddam-corrino", to:"landsraad", label:"political counterweight" },
-  { from:"house-atreides", to:"landsraad", label:"represented among Houses" },
-  { from:"house-harkonnen", to:"landsraad", label:"represented among Houses" },
-  { from:"house-corrino", to:"landsraad", label:"represented among Houses" },
-  { from:"house-atreides", to:"choam", label:"economic interests" },
-  { from:"house-harkonnen", to:"choam", label:"economic interests" },
-  { from:"house-corrino", to:"choam", label:"imperial interests" },
-  { from:"spacing-guild", to:"spice-melange", label:"depends on" },
-  { from:"spice-melange", to:"arrakis", label:"produced on" }
-];
+const nodeIds = new Set(nodes.map((node) => node.id));
+const edges = relationships.filter((edge) => nodeIds.has(edge.from) && nodeIds.has(edge.to));
 const palette: Record<string,string> = {
   throne:"#d9b46f", house:"#c9c4b5", institution:"#8fa7a0",
   military:"#bd8068", resource:"#d7bd7a", world:"#b8a17e"
@@ -55,7 +44,7 @@ export default function ImperialPowerMap() {
         const mx=(a.x+b.x)/2, my=(a.y+b.y)/2;
         return <g key={index} className={active?"map-edge active":"map-edge"}>
           <line x1={a.x} y1={a.y} x2={b.x} y2={b.y} markerEnd="url(#map-arrow)"/>
-          {showLabels && <text x={mx} y={my-7} textAnchor="middle">{edge.label}</text>}
+          {showLabels && <text x={mx} y={my-7} textAnchor="middle">{edge.type.replaceAll("-", " ")}</text>}
         </g>;
       })}
       {visibleNodes.map((node)=>{
