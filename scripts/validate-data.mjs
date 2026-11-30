@@ -7,6 +7,7 @@ const ecology = JSON.parse(fs.readFileSync("data/ecology.json", "utf8"));
 const technology = JSON.parse(fs.readFileSync("data/technology.json", "utf8"));
 const religion = JSON.parse(fs.readFileSync("data/religion.json", "utf8"));
 const movieGuide = JSON.parse(fs.readFileSync("data/movie-guide.json", "utf8"));
+const glossary = JSON.parse(fs.readFileSync("data/glossary.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -75,6 +76,19 @@ for (const topic of religion) {
  for (const source of topic.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Religion topic ${topic.id}: unknown source ${source}`);
  if (!Array.isArray(topic.claims) || topic.claims.length === 0 || !topic.caution) errors.push(`Religion topic ${topic.id}: missing claims or caution`);
 }
+const glossaryIds = new Set();
+const glossaryOrders = new Set();
+for (const term of glossary) {
+  if (!term.id || !term.title || !term.category || !term.plain || !term.howItWorks || !term.whyItMatters || !term.entityId) errors.push("Glossary term missing required fields");
+  if (glossaryIds.has(term.id)) errors.push(`Duplicate glossary term ID ${term.id}`);
+  if (glossaryOrders.has(term.order)) errors.push(`Duplicate glossary order ${term.order}`);
+  glossaryIds.add(term.id); glossaryOrders.add(term.order);
+  if (!ids.has(term.entityId)) errors.push(`Glossary term ${term.id}: unknown entity ${term.entityId}`);
+  if (!Array.isArray(term.sourceIds) || term.sourceIds.length === 0) errors.push(`Glossary term ${term.id}: missing sourceIds`);
+  for (const source of term.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Glossary term ${term.id}: unknown source ${source}`);
+  if (!term.reviewStatus) errors.push(`Glossary term ${term.id}: missing reviewStatus`);
+}
+if (glossary.length !== 25) errors.push(`Expected 25 glossary terms; found ${glossary.length}`);
 const filmIds = new Set();
 for (const film of movieGuide) {
   if (!film.id || !film.title || !film.year || !film.continuity || !film.intro) errors.push("Movie guide film missing required metadata");
@@ -97,4 +111,4 @@ if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; 
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms and ${sources.length} sources; all links resolve and records are unique.`);
