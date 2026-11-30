@@ -9,6 +9,7 @@ const religion = JSON.parse(fs.readFileSync("data/religion.json", "utf8"));
 const movieGuide = JSON.parse(fs.readFileSync("data/movie-guide.json", "utf8"));
 const glossary = JSON.parse(fs.readFileSync("data/glossary.json", "utf8"));
 const players = JSON.parse(fs.readFileSync("data/players.json", "utf8"));
+const adaptationComparisons = JSON.parse(fs.readFileSync("data/adaptation-comparisons.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -125,5 +126,18 @@ for (const player of players) {
 }
 if (players.length < 10) errors.push(`Expected at least 10 character and faction profiles; found ${players.length}`);
 
+
+const adaptationIds = new Set();
+for (const item of adaptationComparisons) {
+  if (!item.id || !item.filmId || !item.filmTitle || !item.title || !item.dimension || !item.filmVersion || !item.novelVersion || !item.adaptationChoice || !item.whyItMatters) errors.push("Adaptation comparison missing required fields");
+  if (adaptationIds.has(item.id)) errors.push(`Duplicate adaptation comparison ID ${item.id}`);
+  adaptationIds.add(item.id);
+  if (!["dune-2021","dune-part-two-2024"].includes(item.filmId)) errors.push(`Adaptation comparison ${item.id}: unknown film`);
+  if (!Array.isArray(item.sourceIds) || item.sourceIds.length === 0) errors.push(`Adaptation comparison ${item.id}: missing sourceIds`);
+  for (const source of item.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Adaptation comparison ${item.id}: unknown source ${source}`);
+  if (item.reviewStatus !== "Needs citation review") errors.push(`Adaptation comparison ${item.id}: review status must remain Needs citation review`);
+}
+for (const filmId of ["dune-2021","dune-part-two-2024"]) if (!adaptationComparisons.some(item => item.filmId === filmId)) errors.push(`Missing adaptation comparisons for ${filmId}`);
+
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles, ${adaptationComparisons.length} adaptation comparisons and ${sources.length} sources; all links resolve and records are unique.`);
