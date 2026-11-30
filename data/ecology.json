@@ -1,0 +1,133 @@
+[
+  {
+    "id": "water",
+    "step": 1,
+    "title": "Water and the sandtrout",
+    "phase": "Ecological foundation",
+    "description": "The novels connect Arrakis's scarcity of free surface water with the sandtrout, an early life phase in the sandworm cycle. Sandtrout are described as binding or sequestering water; do not reduce this to a complete planetary water-budget model.",
+    "details": [
+      "Sandtrout are distinct from the giant adult sandworms encountered in the open desert.",
+      "Water sequestration is a major ecological condition in the account of Arrakis.",
+      "The exact biological mechanism and planet-wide quantities are not specified here."
+    ],
+    "entityIds": [
+      "arrakis",
+      "sandworms"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ],
+    "evidenceType": "Novel-grounded summary",
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "pre-spice",
+    "step": 2,
+    "title": "Pre-spice mass",
+    "phase": "Subsurface process",
+    "description": "The ecological account describes a subsurface pre-spice mass associated with water and organic activity below the desert surface. Its formation is presented as part of Arrakis's ecology, not as an industrial process.",
+    "details": [
+      "The mass forms below the surface in the deep desert environment.",
+      "Avoid inventing precise chemical stages, organisms, or timescales not established by the cited text.",
+      "This is a narrative ecology description, not a scientifically complete biochemical pathway."
+    ],
+    "entityIds": [
+      "arrakis",
+      "sandworms",
+      "spice-melange"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "evidenceType": "Novel-grounded summary",
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "spice-blow",
+    "step": 3,
+    "title": "Spice blow",
+    "phase": "Pressure event",
+    "description": "A pre-spice mass can culminate in a violent underground pressure event known as a spice blow. Material is driven toward the surface; the event is dangerous and can reshape the local desert.",
+    "details": [
+      "A spice blow is an event, not the spice itself.",
+      "Do not depict every deposit as continuously erupting or every event as identical.",
+      "The diagram intentionally omits unsupported pressure values and exact trigger mechanics."
+    ],
+    "entityIds": [
+      "arrakis",
+      "spice-melange"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "evidenceType": "Novel-grounded summary",
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "exposure",
+    "step": 4,
+    "title": "Exposure and melange",
+    "phase": "Surface transformation",
+    "description": "After a spice blow exposes the pre-spice material, exposure to the surface environment is associated with the formation of harvestable melange. The spice then enters the economic and political systems that depend on Arrakis.",
+    "details": [
+      "Melange is the valuable substance; pre-spice mass is the precursor material described in the ecological account.",
+      "Harvesting takes place in a hazardous environment shaped by weather, terrain, and sandworm activity.",
+      "The exact chemical transformation is not specified as a modern scientific mechanism."
+    ],
+    "entityIds": [
+      "spice-melange",
+      "arrakis",
+      "spacing-guild"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "evidenceType": "Novel-grounded summary",
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "worms",
+    "step": 5,
+    "title": "Sandworms and the desert",
+    "phase": "Ecological feedback",
+    "description": "Sandworms are integral to Arrakis's ecology and are associated with the spice cycle. Their life stages and relationship to water are important, but a simple one-arrow claim that adult worms directly manufacture all spice is misleading.",
+    "details": [
+      "Sandworms are not merely predators or transport hazards; they are part of the planet's ecological system.",
+      "Sandtrout and adult sandworms should not be treated as interchangeable life stages.",
+      "The ecology explorer is a simplified conceptual sequence, not a complete closed-loop food web."
+    ],
+    "entityIds": [
+      "sandworms",
+      "arrakis",
+      "spice-melange"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ],
+    "evidenceType": "Novel-grounded summary + editorial caution",
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "fremen",
+    "step": 6,
+    "title": "Fremen water discipline",
+    "phase": "Human adaptation",
+    "description": "Fremen survival practices respond to extreme water scarcity through conservation, recovery, and social rules around water. This human system interacts with the desert ecology but is not a biological stage in the spice cycle.",
+    "details": [
+      "Stillsuits and water-recovery practices belong to human technology and culture.",
+      "Water discipline is also social and political, not just an individual survival gadget.",
+      "Keep ecological processes and Fremen cultural practices analytically distinct."
+    ],
+    "entityIds": [
+      "fremen",
+      "arrakis"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "evidenceType": "Novel-grounded summary",
+    "reviewStatus": "Needs citation review"
+  }
+]
