@@ -8,6 +8,7 @@ const technology = JSON.parse(fs.readFileSync("data/technology.json", "utf8"));
 const religion = JSON.parse(fs.readFileSync("data/religion.json", "utf8"));
 const movieGuide = JSON.parse(fs.readFileSync("data/movie-guide.json", "utf8"));
 const glossary = JSON.parse(fs.readFileSync("data/glossary.json", "utf8"));
+const players = JSON.parse(fs.readFileSync("data/players.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -110,5 +111,19 @@ if (ecology.length !== 6) errors.push(`Expected six Arrakis ecology stages; foun
 if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; found ${timeline.length}`);
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
+
+const playerIds = new Set();
+for (const player of players) {
+  if (!player.id || !player.entityId || !player.name || !player.kind || !player.position || !player.wants || !player.leverage || !player.pressure || !player.filmLens) errors.push("Player profile missing required fields");
+  if (playerIds.has(player.id)) errors.push(`Duplicate player profile ID ${player.id}`);
+  playerIds.add(player.id);
+  if (!ids.has(player.entityId)) errors.push(`Player profile ${player.id}: unknown entity ${player.entityId}`);
+  if (!Array.isArray(player.tensions) || player.tensions.length === 0) errors.push(`Player profile ${player.id}: missing tensions`);
+  if (!Array.isArray(player.sourceIds) || player.sourceIds.length === 0) errors.push(`Player profile ${player.id}: missing sourceIds`);
+  for (const source of player.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Player profile ${player.id}: unknown source ${source}`);
+  if (player.reviewStatus !== "Needs citation review") errors.push(`Player profile ${player.id}: review status must remain Needs citation review`);
+}
+if (players.length < 10) errors.push(`Expected at least 10 character and faction profiles; found ${players.length}`);
+
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles and ${sources.length} sources; all links resolve and records are unique.`);
