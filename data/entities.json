@@ -473,7 +473,8 @@
       "jessica-atreides",
       "gurney-halleck",
       "duncan-idaho",
-      "arrakis"
+      "arrakis",
+      "great-convention"
     ],
     "sources": [
       "FH-DUNE-1965"
@@ -497,7 +498,8 @@
       "baron-harkonnen",
       "feyd-rautha",
       "house-atreides",
-      "arrakis"
+      "arrakis",
+      "great-convention"
     ],
     "sources": [
       "FH-DUNE-1965"
@@ -521,7 +523,8 @@
       "shaddam-corrino",
       "princess-irulan",
       "sardaukar",
-      "landsraad"
+      "landsraad",
+      "great-convention"
     ],
     "sources": [
       "FH-DUNE-1965"
@@ -573,7 +576,9 @@
     ],
     "related": [
       "house-atreides",
-      "bene-gesserit"
+      "bene-gesserit",
+      "butlerian-jihad",
+      "thinking-machines"
     ],
     "sources": [
       "FH-DUNE-1965"
@@ -735,6 +740,141 @@
     "sources": [
       "FH-MESSIAH-1969",
       "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "id": "butlerian-jihad",
+    "name": "Butlerian Jihad",
+    "kind": "Historical event",
+    "subtitle": "The conflict that defines the Imperium's prohibition on thinking machines",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Butlerian Jihad is the foundational historical conflict behind the Imperium's rejection of thinking machines. Its legacy is expressed as a religious and civilisational prohibition, not merely a ban on one class of computers.",
+    "sections": [
+      {
+        "heading": "Historical legacy",
+        "body": "The novels invoke the Jihad as a defining break in human-machine relations. A precise account of its chronology, combatants, and causes must be anchored to the relevant passages rather than reconstructed from later franchise material."
+      },
+      {
+        "heading": "The commandment",
+        "body": "The Orange Catholic Bible's commandment against making a machine in the likeness of a human mind is central to the setting. It does not mean that all machinery or computation has disappeared."
+      }
+    ],
+    "related": [
+      "mentat",
+      "thinking-machines",
+      "great-convention"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "thinking-machines",
+    "name": "Thinking machines",
+    "kind": "Technology",
+    "subtitle": "Artificial systems prohibited by the post-Jihad order",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Thinking machines are the category of artificial intelligence and machine cognition rejected by the Imperium's post-Jihad taboo. The setting still contains advanced devices; the prohibition should not be casually expanded into a ban on every computer-like or automated tool.",
+    "sections": [
+      {
+        "heading": "A distinction that matters",
+        "body": "The Butlerian prohibition targets machine intelligence in the likeness of a human mind. Distinguish this from instruments, vehicles, weapons, and other technologies that remain part of daily imperial life."
+      },
+      {
+        "heading": "Human substitutes",
+        "body": "Mentats and other specialised human disciplines occupy roles that might otherwise invite machine computation. Avoid describing them as literal human computers without explaining the training and social context."
+      }
+    ],
+    "related": [
+      "butlerian-jihad",
+      "mentat"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "great-convention",
+    "name": "Great Convention",
+    "kind": "Political compact",
+    "subtitle": "Rules and restraints governing conflict among the Great Houses",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Great Convention is part of the political order regulating conflict among the Great Houses. It is especially relevant to the restrictions around atomics and the strategic use of force.",
+    "sections": [
+      {
+        "heading": "Rules of conflict",
+        "body": "The Convention constrains how Houses may wage war. Its provisions must be described precisely; do not conflate it with the Butlerian prohibition or treat it as a general peace treaty."
+      },
+      {
+        "heading": "Strategic consequences",
+        "body": "Formal restrictions shape the incentives for covert action, proxy forces, and political manoeuvring. Specific clauses and penalties need direct textual citation."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "house-harkonnen",
+      "house-corrino",
+      "landsraad"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "personal-shield",
+    "name": "Personal shield",
+    "kind": "Technology",
+    "subtitle": "A defensive field that changes the logic of close combat",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Personal shields are defensive technologies in the Imperium. Their interaction with projectile speed and lasgun fire has important tactical consequences, but the novels do not justify reducing shield behaviour to a universal, exception-free rule.",
+    "sections": [
+      {
+        "heading": "Combat doctrine",
+        "body": "The shield changes the balance between ranged and close combat. The slow blade is able to penetrate a shield, making training and fighting technique crucial."
+      },
+      {
+        "heading": "Lasgun interaction",
+        "body": "A lasgun beam striking a shield can produce a catastrophic atomic-like explosion, with the location and extent described as unpredictable. Do not diagram this as a guaranteed, one-directional detonation at the shield alone."
+      }
+    ],
+    "related": [
+      "lasgun",
+      "butlerian-jihad",
+      "great-convention"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "lasgun",
+    "name": "Lasgun",
+    "kind": "Weapon technology",
+    "subtitle": "A laser weapon whose interaction with shields creates extreme risk",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The lasgun is a laser weapon used in the Imperium. Its tactical value is complicated by the possibility of a catastrophic interaction with a shield.",
+    "sections": [
+      {
+        "heading": "Weapon and doctrine",
+        "body": "Lasguns are not simply interchangeable with conventional projectile weapons. Their use must be understood alongside shield technology and the political constraints on destructive force."
+      },
+      {
+        "heading": "The shield hazard",
+        "body": "When lasgun fire meets a shield, the resulting explosion is described as atomic-like and unpredictable in its consequences. Avoid asserting that the blast always occurs at one particular end or under every conceivable condition."
+      }
+    ],
+    "related": [
+      "personal-shield",
+      "great-convention"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
     ]
   }
 ]
