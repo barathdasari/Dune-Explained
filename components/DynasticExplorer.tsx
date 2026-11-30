@@ -57,7 +57,7 @@ export default function DynasticExplorer(){
         className={selected===id?"dynasty-node selected":"dynasty-node"} onClick={()=>setSelected(id)}
         onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();setSelected(id);}}}>
         <rect x={point.x-78} y={point.y-25} width="156" height="50" rx="3"/>
-        <text x={point.x} y={point.y+4} textAnchor="middle">{entity!.name}</text>
+        <text x={point!.x} y={point!.y+4} textAnchor="middle">{entity!.name}</text>
       </g>)}
     </svg></div>
     <div className="dynasty-detail">
