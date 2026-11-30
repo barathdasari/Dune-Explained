@@ -1,0 +1,135 @@
+[
+  {
+    "id": "sisterhood",
+    "order": 1,
+    "title": "The Bene Gesserit",
+    "category": "Institution and long design",
+    "description": "The Sisterhood combines training, political influence, selective breeding, and long-term planning. Its members are not omniscient: their plans can be disrupted by choices and events they do not control.",
+    "claims": [
+      "The Sisterhood's political methods include education, observation, influence, and strategic placement.",
+      "The breeding programme is a long-term project, not a single act or a guarantee of outcomes.",
+      "Individual Bene Gesserit may have different motives and degrees of knowledge."
+    ],
+    "entityIds": [
+      "bene-gesserit",
+      "jessica-atreides"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ],
+    "caution": "Do not portray the Sisterhood as a single mind with perfect foresight or treat every Bene Gesserit action as part of one fully coordinated plan."
+  },
+  {
+    "id": "missionaria",
+    "order": 2,
+    "title": "Missionaria Protectiva",
+    "category": "Religious preparation",
+    "description": "The Missionaria Protectiva seeds or adapts legends that may provide protection or influence in unfamiliar societies. On Arrakis, this background helps explain why certain expectations are recognisable to Jessica and Paul.",
+    "claims": [
+      "Religious preparation is a tool in the Sisterhood's long-range strategy.",
+      "The Arrakis setting includes beliefs that can be interpreted through this programme.",
+      "The programme does not establish that all Fremen religion was fabricated by outsiders."
+    ],
+    "entityIds": [
+      "missionaria-protectiva",
+      "bene-gesserit",
+      "fremen",
+      "jessica-atreides"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "Avoid the overclaim that the Bene Gesserit invented the entirety of Fremen culture, faith, or political identity. The Fremen remain agents with their own history and interpretations."
+  },
+  {
+    "id": "fremen-belief",
+    "order": 3,
+    "title": "Fremen belief and agency",
+    "category": "Local religious life",
+    "description": "Fremen religious life is not merely a passive container for an off-world plan. Local customs, ecological experience, communal memory, and political choices shape how signs and prophecies are understood.",
+    "claims": [
+      "Fremen beliefs pre-exist Paul's arrival in the desert community.",
+      "Bene Gesserit seeding and Fremen interpretation are distinct parts of the story.",
+      "Belief has social and political effects beyond an individual's private conviction."
+    ],
+    "entityIds": [
+      "fremen",
+      "lisan-al-gaib",
+      "missionaria-protectiva"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "caution": "Do not collapse all Fremen into a uniform religious bloc or describe their response as simple gullibility."
+  },
+  {
+    "id": "prophecy",
+    "order": 4,
+    "title": "Lisan al-Gaib and messianic expectation",
+    "category": "Prophecy and political meaning",
+    "description": "Paul is interpreted through a messianic framework that is already meaningful to the Fremen. The title's political force comes from the meeting of prior expectation, deliberate preparation, Paul's abilities, and the choices of those around him.",
+    "claims": [
+      "The title is a religious expectation that becomes associated with Paul.",
+      "Prophecy is interpreted by people; it is not a neutral narrator's guarantee.",
+      "Paul's political rise and the consequences of the jihad complicate a simple fulfilment story."
+    ],
+    "entityIds": [
+      "lisan-al-gaib",
+      "paul-atreides",
+      "fremen"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "caution": "Do not present prophecy as proof that Paul's choices are predetermined or morally justified."
+  },
+  {
+    "id": "breeding-programme",
+    "order": 5,
+    "title": "Kwisatz Haderach and the breeding programme",
+    "category": "Human design and prescience",
+    "description": "The Kwisatz Haderach is the anticipated outcome of the Bene Gesserit's breeding design. Paul's emergence intersects with the programme but is not simply a flawless execution of the Sisterhood's intended schedule.",
+    "claims": [
+      "The Sisterhood seeks a male figure with distinctive ancestral-memory and awareness capacities.",
+      "Jessica's decision to bear a son changes the intended dynastic plan.",
+      "Paul's prescience, the Kwisatz Haderach concept, and his messianic status should not be treated as synonyms."
+    ],
+    "entityIds": [
+      "kwisatz-haderach",
+      "bene-gesserit",
+      "jessica-atreides",
+      "paul-atreides"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969",
+      "FH-CHILDREN-1976"
+    ],
+    "caution": "Keep biological design, trained abilities, prescient experience, and public religious identity analytically separate."
+  },
+  {
+    "id": "prescience",
+    "order": 6,
+    "title": "Paul's prescience and its limits",
+    "category": "Vision and consequence",
+    "description": "Paul's prescient experiences are a major part of the novels, but they do not make him an all-knowing or unconstrained actor. The tension between possible futures, political momentum, and personal responsibility is central to the story.",
+    "claims": [
+      "Prescience is presented as a capacity with limits and consequences.",
+      "Paul's visions do not remove uncertainty or political agency from the narrative.",
+      "Dune Messiah examines the consequences of Paul's imperial and religious role rather than simply celebrating it."
+    ],
+    "entityIds": [
+      "paul-atreides",
+      "lisan-al-gaib",
+      "kwisatz-haderach"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "caution": "Avoid describing prescience as unrestricted time travel, perfect prediction, or proof that every future event is inevitable."
+  }
+]
