@@ -2,6 +2,7 @@ import fs from "node:fs";
 const entities = JSON.parse(fs.readFileSync("data/entities.json", "utf8"));
 const sources = JSON.parse(fs.readFileSync("data/sources.json", "utf8"));
 const relationships = JSON.parse(fs.readFileSync("data/relationships.json", "utf8"));
+const timeline = JSON.parse(fs.readFileSync("data/timeline.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -21,7 +22,18 @@ for (const edge of relationships) {
   for (const source of edge.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Relationship ${edge.from}->${edge.to}: unknown source ${source}`);
   if (!edge.type) errors.push(`Relationship ${edge.from}->${edge.to}: missing type`);
 }
+const timelineIds = new Set();
+const timelineOrders = new Set();
+for (const item of timeline) {
+  if (!item.id || !item.novel || !item.order || !item.anchor) errors.push("Timeline item missing required identity or chronology fields");
+  if (timelineIds.has(item.id)) errors.push(`Duplicate timeline ID ${item.id}`);
+  if (timelineOrders.has(item.order)) errors.push(`Duplicate timeline order ${item.order}`);
+  timelineIds.add(item.id); timelineOrders.add(item.order);
+  if (!Array.isArray(item.sourceIds) || item.sourceIds.length === 0) errors.push(`Timeline item ${item.id}: missing sourceIds`);
+  for (const source of item.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Timeline item ${item.id}: unknown source ${source}`);
+}
+if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; found ${timeline.length}`);
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships and ${sources.length} sources; all links resolve and relationship records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items and ${sources.length} sources; all links resolve and records are unique.`);
