@@ -651,5 +651,90 @@
     "sources": [
       "FH-DUNE-1965"
     ]
+  },
+  {
+    "id": "alia-atreides",
+    "name": "Alia Atreides",
+    "kind": "Character",
+    "subtitle": "Daughter of Duke Leto and Lady Jessica",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Alia is the daughter of Duke Leto Atreides and Lady Jessica, and the younger sister of Paul. Her unusual prenatal exposure to spice and the Bene Gesserit Other Memory make her a distinct figure in the Atreides line.",
+    "sections": [
+      {
+        "heading": "Family",
+        "body": "Alia is born to Jessica and Leto and is Paul's sister. Her role in the Atreides succession and the events of Children of Dune require careful separation from adaptation portrayals."
+      },
+      {
+        "heading": "Continuity note",
+        "body": "Her story develops across Dune and Children of Dune. Specific claims about her status and abilities should be tied to the relevant novel."
+      }
+    ],
+    "related": [
+      "duke-leto",
+      "jessica-atreides",
+      "paul-atreides"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "id": "leto-ii-atreides",
+    "name": "Leto II Atreides",
+    "kind": "Character",
+    "subtitle": "Son of Paul Atreides and Chani; later Emperor",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Leto II is the son of Paul Atreides and Chani, and the twin brother of Ghanima. His life and reign become central to the long arc of the original six novels.",
+    "sections": [
+      {
+        "heading": "Dynastic position",
+        "body": "Leto II is born into the Atreides line as the son of Paul and Chani. His twin relationship with Ghanima is central to Children of Dune."
+      },
+      {
+        "heading": "Across the saga",
+        "body": "His later role spans a major historical transformation. Do not collapse his child and imperial identities into one period."
+      }
+    ],
+    "related": [
+      "paul-atreides",
+      "chani",
+      "ghanimah-atreides"
+    ],
+    "sources": [
+      "FH-MESSIAH-1969",
+      "FH-CHILDREN-1976",
+      "FH-GOD-EMPEROR-1981"
+    ]
+  },
+  {
+    "id": "ghanimah-atreides",
+    "name": "Ghanima Atreides",
+    "kind": "Character",
+    "subtitle": "Daughter of Paul Atreides and Chani; twin of Leto II",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Ghanima is the daughter of Paul Atreides and Chani, and the twin sister of Leto II. She is a central figure in Children of Dune and the Atreides succession.",
+    "sections": [
+      {
+        "heading": "Family",
+        "body": "Ghanima is the twin sister of Leto II and daughter of Paul and Chani. Her place in the Atreides family is distinct from her brother's later imperial role."
+      },
+      {
+        "heading": "Continuity note",
+        "body": "Her major narrative role is in Children of Dune. Keep her story grounded in Frank Herbert's novel rather than later adaptations."
+      }
+    ],
+    "related": [
+      "paul-atreides",
+      "chani",
+      "leto-ii-atreides"
+    ],
+    "sources": [
+      "FH-MESSIAH-1969",
+      "FH-CHILDREN-1976"
+    ]
   }
 ]
