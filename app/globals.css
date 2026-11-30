@@ -92,3 +92,55 @@
 .official-track-guide{font:10px/1.7 Manrope;color:#c5bda9;margin:12px 0 7px}
 .official-album>a{font:9px "DM Mono";color:#d4b77e;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.official-album{padding:10px}.official-album-heading{align-items:flex-start;flex-direction:column;gap:4px}.official-album iframe{height:352px}}
+
+
+/* Visual atlas: original interactive system diagrams */
+.visual-atlas-section,.knowledge-section{padding:90px 7vw;background:#171a16;color:#e8e0d1}
+.visual-atlas-intro,.knowledge-intro{max-width:720px;color:#b6b3a8;font-size:13px;line-height:1.8;margin:-12px 0 28px}
+.visual-atlas{border:1px solid #484637;background:#1c201a;padding:22px}
+.atlas-tabs,.knowledge-tabs{display:flex;flex-wrap:wrap;gap:7px;border-bottom:1px solid #424235;padding-bottom:14px}
+.atlas-tabs button,.knowledge-tabs button{border:1px solid #4b4a3b;background:transparent;color:#b9b5a8;padding:10px 13px;font:10px "DM Mono";cursor:pointer}
+.atlas-tabs button.active,.knowledge-tabs button.active{background:#b89b68;color:#171811;border-color:#b89b68}
+.atlas-heading{display:flex;gap:20px;align-items:baseline;padding:16px 0 9px}
+.atlas-heading small,.atlas-detail small,.atlas-lane h4,.atlas-caveat,.atlas-spoiler,.knowledge-route-intro small,.knowledge-note{font:9px "DM Mono";letter-spacing:.1em;color:#c3a875;text-transform:uppercase}
+.atlas-heading p{font-size:12px;line-height:1.7;color:#c6c0b2;margin:0}
+.atlas-lanes{display:grid;gap:12px;margin-top:10px}
+.atlas-lane{padding:14px;background:#20241d;border:1px solid #3d4034}
+.atlas-lane h4{margin:0 0 12px}
+.atlas-nodes{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+.atlas-node-wrap{display:flex;align-items:center;gap:10px;flex:1 1 180px;min-width:0}
+.atlas-node{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;width:100%;height:100%;min-height:100px;padding:13px;background:#292b22;border:1px solid #4c4b3c;color:#eee5d4;cursor:pointer}
+.atlas-node.selected,.atlas-node:hover{border-color:#c5a66f;background:#302e22}
+.atlas-node small{font:8px "DM Mono";color:#c5a66f;text-transform:uppercase;letter-spacing:.08em}
+.atlas-node b{font:16px "Playfair Display";font-weight:500}
+.atlas-node span{font:8px "DM Mono";color:#9e9b8d;margin-top:auto}
+.atlas-connector{color:#c2a46c;font-size:17px;flex-shrink:0}
+.atlas-detail{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;padding:18px;margin-top:13px;background:#24271f;border-left:2px solid #b99b68}
+.atlas-detail h3,.knowledge-route-intro h3{font:23px "Playfair Display";font-weight:500;margin:5px 0 8px}
+.atlas-detail p,.knowledge-route-intro p{font-size:12px;line-height:1.75;color:#c3c0b5;margin:0}
+.atlas-detail-links{display:flex;flex-wrap:wrap;gap:8px;align-content:center}
+.atlas-detail-links a,.knowledge-section-link{font:9px "DM Mono";color:#d4b77e;border-bottom:1px solid #716044;padding:6px 0;text-decoration:none}
+.atlas-caveat{font-size:8px;line-height:1.8;color:#979587;margin:14px 0 0}
+.atlas-spoiler{display:flex;align-items:center;gap:9px;margin:8px 0;color:#d1b77e;cursor:pointer}
+.atlas-spoiler input{accent-color:#c5a66f}
+.knowledge-paths{border:1px solid #484637;background:#1c201a;padding:22px}
+.knowledge-route{display:grid;grid-template-columns:1fr 1.3fr;gap:12px 28px;padding:20px 0}
+.knowledge-route ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.knowledge-route li{display:flex;gap:10px;align-items:center;padding:11px;background:#24271f;border:1px solid #414236;min-width:0}
+.knowledge-route li span{font:8px "DM Mono";color:#c2a46c}
+.knowledge-route li a{font:13px "Playfair Display";color:#e9e0cf;text-decoration:none}
+.knowledge-route li a:hover{color:#d8b77b}
+.knowledge-section-link{grid-column:2;justify-self:start}
+.knowledge-note{font-size:8px;line-height:1.8;color:#969486;text-transform:none;letter-spacing:0;margin:0}
+.movie-context-control{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:20px;padding-top:14px;border-top:1px solid #4a493c}
+.movie-context-control span,.movie-novel-context small,.movie-related>small{font:8px "DM Mono";letter-spacing:.12em;color:#c5a66f}
+.movie-context-control button{font:9px "DM Mono";padding:8px 10px;background:transparent;border:1px solid #555141;color:#c8c0ae;cursor:pointer}
+.movie-context-control button.active{background:#b99b68;border-color:#b99b68;color:#171811}
+.movie-novel-context{margin-top:12px;padding:13px;background:#25281f;border-left:2px solid #b99b68}
+.movie-novel-context p{font-size:11px;line-height:1.75;color:#d4cebf}
+.movie-novel-context span{font:8px "DM Mono";color:#9c998b}
+.movie-related{margin-top:17px}
+.movie-related>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.movie-related a{font:9px "DM Mono";color:#d4b77e;border:1px solid #62583f;padding:7px 9px;text-decoration:none}
+.movie-related a:hover{background:#302e22}
+@media(max-width:720px){.visual-atlas-section,.knowledge-section{padding:65px 6vw}.visual-atlas,.knowledge-paths{padding:14px}.atlas-heading{display:block}.atlas-heading p{margin-top:8px}.atlas-detail,.knowledge-route{grid-template-columns:1fr}.knowledge-route ol{grid-template-columns:1fr}.knowledge-section-link{grid-column:1}.atlas-node-wrap{flex-basis:100%}.atlas-connector{transform:rotate(90deg)}}
