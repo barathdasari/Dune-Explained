@@ -1,5 +1,5 @@
-import Link from "next/link";
 import EntryExplorer from "@/components/EntryExplorer";
+import { entities } from "@/lib/entities";
 export default function Home() {
   return <main>
     <section className="hero"><div className="hero-kicker">A FIELD GUIDE TO THE IMPERIUM · CORE TEXT EDITION</div>
