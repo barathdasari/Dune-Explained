@@ -19,7 +19,7 @@ export default function Home() {
     <section className="hero"><div className="hero-kicker">A FIELD GUIDE TO THE IMPERIUM · CORE TEXT EDITION</div>
       <h1>THE KNOWN<br/><em>UNIVERSE.</em></h1>
       <p>A navigable, source-conscious guide to the people, worlds, systems, and ideas of Dune.</p>
-      <a className="cta" href="#entries">Explore the archive ↘</a>
+      <a className="cta" href="#start-here">Start your journey ↘</a>
       <div className="hero-orb" aria-hidden="true"></div><small className="hero-note">IMPERIAL ARCHIVE / PUBLIC EDITION / FICTIONAL FRAME</small>
     </section>
     <AudioAtmosphere />
