@@ -43,3 +43,38 @@
 
 
 .evidence-page{padding:42px 10vw 110px;min-height:80vh}.evidence-page .entity-header{padding:75px 0 48px}.evidence-page .entity-header h1{font-size:clamp(48px,7vw,76px)}.evidence-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:25px 0 48px}.evidence-summary div{padding:18px;border:1px solid var(--line);background:var(--panel)}.evidence-summary b,.evidence-summary span{display:block}.evidence-summary b{font:30px "Playfair Display";color:var(--gold)}.evidence-summary span{font:9px "DM Mono";color:var(--muted);margin-top:7px;text-transform:uppercase}.edition-register,.claim-register,.evidence-workflow{margin:26px 0 54px}.evidence-page .section-head{margin-bottom:18px}.evidence-page .section-head h2{font:32px "Playfair Display";margin:10px 0}.evidence-page .section-head small,.evidence-workflow>small{font:9px "DM Mono";letter-spacing:.14em;color:var(--gold)}.edition-empty{padding:24px;border:1px dashed #68604c;background:#191c17}.edition-empty b{font:18px "Playfair Display";color:var(--gold)}.edition-empty p,.evidence-workflow p{font-size:12px;line-height:1.8;color:#bcb8ab;max-width:850px}.evidence-task{padding:18px 0;border-top:1px solid var(--line)}.evidence-task-top,.evidence-task-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.evidence-task-top{justify-content:space-between;font:9px "DM Mono";color:var(--muted)}.evidence-pending{color:#d4a06d}.evidence-verified{color:#9bb88d}.evidence-task>p{font:16px/1.65 "Playfair Display";margin:12px 0}.evidence-task-meta{font:9px "DM Mono";color:var(--muted)}.evidence-task-meta a{color:var(--gold)}.evidence-task details{margin-top:13px}.evidence-task summary{font:10px "DM Mono";color:var(--gold);cursor:pointer}.evidence-task dl{display:grid;grid-template-columns:130px 1fr;gap:7px;font-size:11px;color:#c7c2b6}.evidence-task dt{color:var(--muted)}.evidence-task dd{margin:0}.evidence-task details>p{font-size:11px;line-height:1.8;color:#aaa99c}.evidence-workflow{padding:24px;border:1px solid var(--line);background:#191c17}.evidence-workflow ol{padding-left:20px;color:#c8c1b3;font-size:12px;line-height:2}.claim-register-link{font:10px "DM Mono";color:var(--gold);margin-top:22px}.claim-register-link a:hover{color:#fff}@media(max-width:650px){.evidence-page{padding:32px 7vw 75px}.evidence-summary{grid-template-columns:repeat(2,1fr)}.evidence-task dl{grid-template-columns:100px 1fr}}
+
+
+/* Original procedural soundtrack dock */
+.audio-dock{position:relative;z-index:12;width:min(1080px,86vw);margin:-22px auto 38px;padding:20px 22px;background:linear-gradient(120deg,#20231d,#171a15);border:1px solid #62583f;box-shadow:0 18px 48px #080a0870;color:#e6dece}
+.audio-dock-top,.audio-main,.audio-controls,.audio-brand,.audio-volume{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.audio-brand,.audio-dock-top button,.audio-volume span,.audio-play,.audio-library h3,.audio-cue small{font:9px "DM Mono";letter-spacing:.14em;text-transform:uppercase}
+.audio-brand{justify-content:flex-start;color:#c6a66d}
+.audio-pulse{width:7px;height:7px;border-radius:50%;background:#77776b;display:inline-block}
+.audio-pulse.active{background:#d2a85e;box-shadow:0 0 0 5px #d2a85e20;animation:audioBlink 1.8s ease-in-out infinite}
+@keyframes audioBlink{50%{opacity:.35}}
+.audio-expand{background:transparent;border:0;color:#c9b98f;cursor:pointer;padding:5px}
+.audio-expand span{font-size:15px;margin-left:6px}
+.audio-main{padding-top:15px;align-items:flex-end}
+.audio-now{max-width:660px}
+.audio-now small{font:9px "DM Mono";letter-spacing:.12em;text-transform:uppercase;color:#c6a66d}
+.audio-now strong{display:block;font:23px "Playfair Display";font-weight:500;margin:5px 0}
+.audio-now p{font-size:11px;line-height:1.6;color:#a9a99d;margin:0}
+.audio-controls{flex-shrink:0}
+.audio-play{border:1px solid #b99b68;color:#e4c58d;background:#2b2a20;padding:11px 17px;cursor:pointer;min-width:72px}
+.audio-play:hover,.audio-play.is-playing{background:#b99b68;color:#171811}
+.audio-volume{gap:9px;color:#a9a99d}
+.audio-volume input{width:82px;accent-color:#c6a66d}
+.audio-library{border-top:1px solid #3c4036;margin-top:18px;padding-top:17px}
+.audio-library section+section{margin-top:18px}
+.audio-library h3{color:#c6a66d;margin:0 0 10px}
+.audio-cue-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.audio-cue{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:7px;min-height:110px;padding:12px;background:#22251e;border:1px solid #3d4136;color:#e3dccd;cursor:pointer}
+.audio-cue:hover,.audio-cue.selected{border-color:#b99b68;background:#2a2a20}
+.audio-cue strong{font:15px "Playfair Display";font-weight:500}
+.audio-cue span{font:10px/1.6 Manrope;color:#aaa99c}
+.audio-cue small{color:#c6a66d;font-size:8px;margin-top:auto}
+.audio-disclaimer,.audio-error{font:9px/1.7 "DM Mono";color:#8e8d80;margin:14px 0 0}
+.audio-error{color:#d7a27c}
+@media(max-width:700px){.audio-dock{width:90vw;padding:16px;margin:0 auto 30px}.audio-main{align-items:flex-start;flex-direction:column}.audio-controls{width:100%;justify-content:space-between}.audio-cue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.audio-now strong{font-size:20px}}
+@media(max-width:420px){.audio-cue-grid{grid-template-columns:1fr}.audio-cue{min-height:88px}}
