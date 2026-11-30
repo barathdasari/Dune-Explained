@@ -5,6 +5,7 @@ const relationships = JSON.parse(fs.readFileSync("data/relationships.json", "utf
 const timeline = JSON.parse(fs.readFileSync("data/timeline.json", "utf8"));
 const ecology = JSON.parse(fs.readFileSync("data/ecology.json", "utf8"));
 const technology = JSON.parse(fs.readFileSync("data/technology.json", "utf8"));
+const religion = JSON.parse(fs.readFileSync("data/religion.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -60,10 +61,24 @@ for (const topic of technology) {
  for (const source of topic.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Technology topic ${topic.id}: unknown source ${source}`);
  if (!Array.isArray(topic.claims) || topic.claims.length === 0 || !topic.caution) errors.push(`Technology topic ${topic.id}: missing claims or caution`);
 }
+const religionIds = new Set();
+const religionOrders = new Set();
+for (const topic of religion) {
+ if (!topic.id || !topic.title || !topic.description || !topic.category) errors.push("Religion topic missing required identity or content");
+ if (religionIds.has(topic.id)) errors.push(`Duplicate religion topic ID ${topic.id}`);
+ if (religionOrders.has(topic.order)) errors.push(`Duplicate religion topic order ${topic.order}`);
+ religionIds.add(topic.id); religionOrders.add(topic.order);
+ if (!Array.isArray(topic.entityIds) || topic.entityIds.length === 0) errors.push(`Religion topic ${topic.id}: missing entityIds`);
+ for (const entityId of topic.entityIds ?? []) if (!ids.has(entityId)) errors.push(`Religion topic ${topic.id}: unknown entity ${entityId}`);
+ if (!Array.isArray(topic.sourceIds) || topic.sourceIds.length === 0) errors.push(`Religion topic ${topic.id}: missing sourceIds`);
+ for (const source of topic.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Religion topic ${topic.id}: unknown source ${source}`);
+ if (!Array.isArray(topic.claims) || topic.claims.length === 0 || !topic.caution) errors.push(`Religion topic ${topic.id}: missing claims or caution`);
+}
+if (religion.length !== 6) errors.push(`Expected six religion topics; found ${religion.length}`);
 if (technology.length !== 6) errors.push(`Expected six technology topics; found ${technology.length}`);
 if (ecology.length !== 6) errors.push(`Expected six Arrakis ecology stages; found ${ecology.length}`);
 if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; found ${timeline.length}`);
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics and ${sources.length} sources; all links resolve and records are unique.`);
