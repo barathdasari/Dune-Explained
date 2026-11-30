@@ -11,6 +11,7 @@ const glossary = JSON.parse(fs.readFileSync("data/glossary.json", "utf8"));
 const players = JSON.parse(fs.readFileSync("data/players.json", "utf8"));
 const adaptationComparisons = JSON.parse(fs.readFileSync("data/adaptation-comparisons.json", "utf8"));
 const claims = JSON.parse(fs.readFileSync("data/claims.json", "utf8"));
+const editions = JSON.parse(fs.readFileSync("data/editions.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -141,6 +142,16 @@ for (const item of adaptationComparisons) {
 for (const filmId of ["dune-2021","dune-part-two-2024"]) if (!adaptationComparisons.some(item => item.filmId === filmId)) errors.push(`Missing adaptation comparisons for ${filmId}`);
 
 
+const editionIds = new Set();
+const allowedFormats = new Set(["hardcover","paperback","ebook","audiobook","other"]);
+for (const edition of editions) {
+  if (!edition.id || !edition.sourceId || !edition.title || !edition.author || !edition.publisher || !edition.publicationYear || !edition.format || !edition.isbn || !edition.language) errors.push("Edition record missing required bibliographic fields");
+  if (editionIds.has(edition.id)) errors.push(`Duplicate edition ID ${edition.id}`);
+  editionIds.add(edition.id);
+  if (!sourceIds.has(edition.sourceId)) errors.push(`Edition ${edition.id}: unknown source ${edition.sourceId}`);
+  if (!allowedFormats.has(edition.format)) errors.push(`Edition ${edition.id}: unsupported format ${edition.format}`);
+  if (!Number.isInteger(edition.publicationYear) || edition.publicationYear < 1) errors.push(`Edition ${edition.id}: invalid publication year`);
+}
 const claimIds = new Set();
 for (const claim of claims) {
   if (!claim.id || !claim.entityId || !claim.claim || !claim.continuity || !claim.sourceId || !claim.verificationTarget) errors.push("Claim evidence record missing required fields");
@@ -149,10 +160,16 @@ for (const claim of claims) {
   if (!ids.has(claim.entityId)) errors.push(`Claim ${claim.id}: unknown entity ${claim.entityId}`);
   if (!sourceIds.has(claim.sourceId)) errors.push(`Claim ${claim.id}: unknown source ${claim.sourceId}`);
   if (claim.continuity !== "Frank Herbert core") errors.push(`Claim ${claim.id}: unsupported continuity label`);
-  if (claim.referenceStatus !== "Locator needed" || claim.reviewStatus !== "Needs citation review") errors.push(`Claim ${claim.id}: must remain unverified until edition-specific locator review`);
-  for (const field of ["edition","chapter","page","location"]) if (claim[field] !== null) errors.push(`Claim ${claim.id}: do not populate ${field} without edition-level verification`);
+  if (!["Locator needed","Locator entered — unverified","Verified"].includes(claim.referenceStatus)) errors.push(`Claim ${claim.id}: invalid referenceStatus`);
+  if (!["Needs citation review","Verified"].includes(claim.reviewStatus)) errors.push(`Claim ${claim.id}: invalid reviewStatus`);
+  if (claim.editionId !== null && !editionIds.has(claim.editionId)) errors.push(`Claim ${claim.id}: unknown edition ${claim.editionId}`);
+  if (claim.referenceStatus === "Locator needed" && (claim.editionId || claim.chapter || claim.page || claim.location)) errors.push(`Claim ${claim.id}: locator fields exist but status is Locator needed`);
+  if (claim.referenceStatus !== "Locator needed" && (!claim.editionId || !claim.chapter || (!claim.page && !claim.location))) errors.push(`Claim ${claim.id}: entered locator requires edition, chapter and page or digital location`);
+  if (claim.referenceStatus === "Verified" && (claim.reviewStatus !== "Verified" || !claim.evidenceNote || !claim.reviewedBy || !/^\\d{4}-\\d{2}-\\d{2}$/.test(claim.reviewedAt ?? ""))) errors.push(`Claim ${claim.id}: verified evidence requires review status, evidence note, reviewer and ISO date`);
+  if (claim.reviewStatus === "Verified" && claim.referenceStatus !== "Verified") errors.push(`Claim ${claim.id}: review status cannot be Verified without a verified locator`);
+  for (const field of ["editionId","evidenceNote","reviewedBy","reviewedAt"]) if (!(field in claim)) errors.push(`Claim ${claim.id}: missing field ${field}`);
 }
 if (claims.length < 15) errors.push(`Expected at least 15 claim-level evidence records; found ${claims.length}`);
 
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles, ${adaptationComparisons.length} adaptation comparisons, ${claims.length} claim records and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles, ${adaptationComparisons.length} adaptation comparisons, ${claims.length} claim records, ${editions.length} editions and ${sources.length} sources; all links resolve and records are unique.`);
