@@ -44,15 +44,17 @@ export default function AudioAtmosphere() {
     timerRef.current = null;
     const ctx = contextRef.current;
     const master = masterRef.current;
+    const oldNodes = nodesRef.current;
+    nodesRef.current = [];
+    masterRef.current = null;
     if (ctx && master) {
       const now = ctx.currentTime;
       master.gain.cancelScheduledValues(now);
       master.gain.setTargetAtTime(0.0001, now, 0.18);
       window.setTimeout(() => {
-        nodesRef.current.forEach((node) => { try { (node as AudioScheduledSourceNode).stop?.(); } catch {} });
-        nodesRef.current = [];
+        oldNodes.forEach((node) => { try { (node as AudioScheduledSourceNode).stop?.(); } catch {} });
         if (close && contextRef.current) void contextRef.current.close();
-        if (close) { contextRef.current = null; masterRef.current = null; }
+        if (close) contextRef.current = null;
       }, 750);
     }
     setPlaying(false);
