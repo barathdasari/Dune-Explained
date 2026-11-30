@@ -1,4 +1,5 @@
 import EntryExplorer from "@/components/EntryExplorer";
+import ImperialPowerMap from "@/components/ImperialPowerMap";
 import { entities } from "@/lib/entities";
 export default function Home() {
   return <main>
@@ -11,10 +12,11 @@ export default function Home() {
     <section className="intro"><div><small>01 / ORIENT YOURSELF</small><h2>Start with the<br/><em>systems.</em></h2></div>
       <p>Dune is not just a story about a desert planet. It is a connected system of ecology, economics, religion, technology, and political power. This archive is designed to explain those connections—not simply list names. The first edition focuses on Frank Herbert's six novels; later novels and screen adaptations will be labelled separately.</p>
     </section>
-    <section className="entries" id="entries"><div className="section-head"><div><small>02 / THE ENCYCLOPEDIA</small><h2>Foundational <em>entries.</em></h2></div><span>{entities.length} INITIAL RECORDS</span></div>
+    <section className="power-section" id="power"><div className="section-head"><div><small>02 / SYSTEMS OF POWER</small><h2>The imperial <em>balance.</em></h2></div><span>INTERACTIVE MODEL</span></div><p className="power-intro">Explore the institutions and dependencies that shape political power in the Imperium. Select any node to inspect its documented connections.</p><ImperialPowerMap /></section>
+    <section className="entries" id="entries"><div className="section-head"><div><small>03 / THE ENCYCLOPEDIA</small><h2>Foundational <em>entries.</em></h2></div><span>{entities.length} INITIAL RECORDS</span></div>
       <EntryExplorer />
     </section>
-    <section className="editorial" id="editorial"><div><small>03 / EDITORIAL STANDARD</small><h2>Clarity before<br/><em>certainty.</em></h2></div>
+    <section className="editorial" id="editorial"><div><small>04 / EDITORIAL STANDARD</small><h2>Clarity before<br/><em>certainty.</em></h2></div>
       <div><p>Every entry carries a continuity label and a review state. Repetition across fan wikis or adaptations is not sufficient evidence to mark a claim as verified.</p>
       <ul><li><b>Core text</b> — grounded in Frank Herbert's six novels.</li><li><b>Expanded continuity</b> — later licensed novels, kept distinct.</li><li><b>Adaptation</b> — film, television, and game interpretations.</li><li><b>Needs citation review</b> — awaiting precise textual support.</li></ul>
       <p className="muted">These starter records are scaffolding, not a fully audited reference. Page-level citations must be added before claims are promoted to verified.</p></div>
