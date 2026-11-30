@@ -1,0 +1,377 @@
+[
+  {
+    "id": "arrakis",
+    "title": "Arrakis",
+    "category": "World",
+    "plain": "The desert planet where the story's most valuable natural resource is found.",
+    "howItWorks": "Arrakis is the only known source of melange in the Imperium. Whoever controls its production can influence commerce, transport and imperial politics.",
+    "whyItMatters": "The harsh desert environment shapes Fremen life and makes spice harvesting dangerous.",
+    "filmContext": "Both films",
+    "entityId": "arrakis",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 1
+  },
+  {
+    "id": "melange",
+    "title": "Melange (spice)",
+    "category": "Resource",
+    "plain": "A rare substance found on Arrakis, essential to the Imperium.",
+    "howItWorks": "Spice has effects on human health and perception; most importantly to interstellar civilisation, Guild Navigators use spice-enhanced prescience to guide space travel.",
+    "whyItMatters": "It is not simply a luxury drug: the entire imperial system depends on it.",
+    "filmContext": "Both films",
+    "entityId": "spice-melange",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 2
+  },
+  {
+    "id": "spacing-guild",
+    "title": "Spacing Guild",
+    "category": "Institution",
+    "plain": "The organisation that monopolises interstellar space transport.",
+    "howItWorks": "Its Navigators use spice-related prescience to guide ships through space. This makes the Guild a power broker even though it does not rule the Great Houses.",
+    "whyItMatters": "Think of the Guild as the indispensable transport network whose cooperation everyone needs.",
+    "filmContext": "Both films",
+    "entityId": "spacing-guild",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 3
+  },
+  {
+    "id": "landsraad",
+    "title": "Landsraad",
+    "category": "Politics",
+    "plain": "The assembly or political body representing the Great Houses.",
+    "howItWorks": "It provides a collective counterweight to the Emperor. Its political balance helps explain why the throne cannot simply do whatever it wants without consequences.",
+    "whyItMatters": "It is not a parliament in the modern democratic sense.",
+    "filmContext": "Both films",
+    "entityId": "landsraad",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 4
+  },
+  {
+    "id": "choam",
+    "title": "CHOAM",
+    "category": "Economics",
+    "plain": "The Combine Honnete Ober Advancer Mercantiles: a major commercial organisation.",
+    "howItWorks": "CHOAM is central to imperial commerce and the distribution of wealth. Control of shares and commercial access is a source of political leverage.",
+    "whyItMatters": "It helps explain why spice is an economic weapon as well as a biological substance.",
+    "filmContext": "Both films",
+    "entityId": "choam",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 5
+  },
+  {
+    "id": "bene-gesserit",
+    "title": "Bene Gesserit",
+    "category": "People & orders",
+    "plain": "A powerful sisterhood whose members train body, mind and political influence.",
+    "howItWorks": "They cultivate observation, bodily control, memory and influence. The order also pursues a long-term breeding programme and seeds selected cultural expectations through the Missionaria Protectiva.",
+    "whyItMatters": "They are strategists with a plan spanning generations, but they do not control every outcome.",
+    "filmContext": "Both films",
+    "entityId": "bene-gesserit",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 6
+  },
+  {
+    "id": "voice",
+    "title": "The Voice",
+    "category": "Abilities",
+    "plain": "A vocal technique that exploits a listener's psychological and physical responsiveness.",
+    "howItWorks": "A trained Bene Gesserit can modulate speech to compel a particular listener to obey. It is targeted influence, not a universal mind-control spell.",
+    "whyItMatters": "Notice that it depends on reading the person being addressed.",
+    "filmContext": "Both films",
+    "entityId": "bene-gesserit",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 7
+  },
+  {
+    "id": "gom-jabbar",
+    "title": "Gom Jabbar",
+    "category": "Tests & rituals",
+    "plain": "A poisoned needle used in a Bene Gesserit test of humanity.",
+    "howItWorks": "In the test, the subject experiences intense pain while being expected to resist an instinctive reaction. The test is about disciplined control, not merely bravery.",
+    "whyItMatters": "The film's opening test introduces the Sisterhood's severe methods and its interest in Paul.",
+    "filmContext": "Dune (2021)",
+    "entityId": "bene-gesserit",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 8
+  },
+  {
+    "id": "mentat",
+    "title": "Mentat",
+    "category": "People & orders",
+    "plain": "A human trained to perform demanding forms of analysis and computation.",
+    "howItWorks": "Mentats develop disciplined reasoning and memory in a society that rejects certain forms of thinking machines. They are not simply human calculators; they can advise rulers and analyse complex situations.",
+    "whyItMatters": "Thufir Hawat and Piter de Vries show different sides of Mentat service.",
+    "filmContext": "Both films",
+    "entityId": "mentat",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 9
+  },
+  {
+    "id": "sardaukar",
+    "title": "Sardaukar",
+    "category": "Military",
+    "plain": "The elite military force loyal to the Corrino Emperor.",
+    "howItWorks": "Their reputation and training make them a strategic instrument of imperial power. Their deployment can reveal the Emperor's involvement while preserving political deniability.",
+    "whyItMatters": "They are not the same force as the Harkonnen troops.",
+    "filmContext": "Both films",
+    "entityId": "sardaukar",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 10
+  },
+  {
+    "id": "stillsuit",
+    "title": "Stillsuit",
+    "category": "Technology",
+    "plain": "A survival garment that recovers much of the wearer's lost bodily moisture.",
+    "howItWorks": "It collects and filters moisture from perspiration and other bodily processes so it can be reused. It is vital equipment for travelling in the open desert.",
+    "whyItMatters": "A stillsuit is a practical survival system, not just a desert costume.",
+    "filmContext": "Both films",
+    "entityId": "fremen",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 11
+  },
+  {
+    "id": "sietch",
+    "title": "Sietch",
+    "category": "Fremen society",
+    "plain": "A Fremen community and its protected dwelling place, often in rocky terrain.",
+    "howItWorks": "A sietch is a social home as well as a refuge. It supports community life, shared resources and local leadership.",
+    "whyItMatters": "Fremen society is organised through communities with their own customs and leaders.",
+    "filmContext": "Both films",
+    "entityId": "fremen",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 12
+  },
+  {
+    "id": "naib",
+    "title": "Naib",
+    "category": "Fremen society",
+    "plain": "A leader of a Fremen sietch.",
+    "howItWorks": "A naib's authority is grounded in the community and its customs. The role is not simply a title for any fighter or religious figure.",
+    "whyItMatters": "Stilgar is a naib; the title signals local leadership.",
+    "filmContext": "Both films",
+    "entityId": "stilgar",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 13
+  },
+  {
+    "id": "crysknife",
+    "title": "Crysknife",
+    "category": "Weapons",
+    "plain": "A sacred Fremen blade made from a sandworm tooth.",
+    "howItWorks": "The crysknife is a weapon and a culturally significant object. Its handling and meaning are tied to Fremen identity and custom.",
+    "whyItMatters": "The film uses its distinctive pale blade as a visual marker of Fremen culture.",
+    "filmContext": "Both films",
+    "entityId": "fremen",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 14
+  },
+  {
+    "id": "thumper",
+    "title": "Thumper",
+    "category": "Desert equipment",
+    "plain": "A device used to create rhythmic vibrations in the sand.",
+    "howItWorks": "The vibrations can attract a sandworm, allowing Fremen to influence where a worm travels or draw it away from a location.",
+    "whyItMatters": "It works because sandworm behaviour is responsive to rhythmic disturbance in the sand.",
+    "filmContext": "Both films",
+    "entityId": "sandworms",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 15
+  },
+  {
+    "id": "maker-hooks",
+    "title": "Maker hooks",
+    "category": "Desert equipment",
+    "plain": "Hooks used by Fremen to mount and influence a sandworm's movement.",
+    "howItWorks": "A rider uses the hooks to prise open a worm's segments and expose the soft inner surface, helping control its posture and direction.",
+    "whyItMatters": "Riding a worm is a skilled practice, not simply holding on while it moves.",
+    "filmContext": "Dune: Part Two (2024)",
+    "entityId": "sandworms",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 16
+  },
+  {
+    "id": "ornithopter",
+    "title": "Ornithopter",
+    "category": "Vehicles",
+    "plain": "An aircraft with flapping wings, used for transport and reconnaissance.",
+    "howItWorks": "Ornithopters provide fast aerial movement across Arrakis. Their wing motion is inspired by birds, though they are engineered machines.",
+    "whyItMatters": "The films make the ornithopter one of the most recognisable pieces of Dune technology.",
+    "filmContext": "Both films",
+    "entityId": "arrakis",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 17
+  },
+  {
+    "id": "lasgun",
+    "title": "Lasgun",
+    "category": "Weapons",
+    "plain": "A directed-energy weapon used in warfare.",
+    "howItWorks": "Lasguns project an intense beam. Their interaction with a personal shield can cause a catastrophic explosion, making their use around shielded targets dangerous and unpredictable.",
+    "whyItMatters": "The danger is not a routine, harmless countermeasure; the novels treat the interaction as a serious hazard.",
+    "filmContext": "Both films",
+    "entityId": "lasgun",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 18
+  },
+  {
+    "id": "personal-shield",
+    "title": "Personal shield",
+    "category": "Technology",
+    "plain": "A defensive field that protects a wearer against many fast-moving attacks.",
+    "howItWorks": "The shield's selective response favours stopping fast objects while allowing slower movement through it. This is why close combat can involve a slow blade.",
+    "whyItMatters": "It changes fighting styles and battlefield tactics across the Imperium.",
+    "filmContext": "Both films",
+    "entityId": "personal-shield",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 19
+  },
+  {
+    "id": "fedaykin",
+    "title": "Fedaykin",
+    "category": "Fremen society",
+    "plain": "An elite Fremen fighting force associated with Paul.",
+    "howItWorks": "The Fedaykin are experienced fighters whose loyalty and role become important in the struggle for Arrakis.",
+    "whyItMatters": "Do not use the term as a synonym for every Fremen person or every Fremen fighter.",
+    "filmContext": "Dune: Part Two (2024)",
+    "entityId": "fremen",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 20
+  },
+  {
+    "id": "water-of-life",
+    "title": "Water of Life",
+    "category": "Ritual & belief",
+    "plain": "A substance central to a Fremen Reverend Mother's transformation ritual.",
+    "howItWorks": "The ritual involves a dangerous change in the substance and in the person who survives it. Its significance is both religious and political within Fremen society.",
+    "whyItMatters": "The films present this as a major threshold. Its full implications extend beyond the first film.",
+    "filmContext": "Dune: Part Two (2024)",
+    "entityId": "fremen",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 21
+  },
+  {
+    "id": "prescience",
+    "title": "Prescience",
+    "category": "Abilities",
+    "plain": "The ability to perceive possible futures.",
+    "howItWorks": "Prescience is not simply perfect prediction. The visions can be partial, ambiguous and shaped by the choices and forces involved.",
+    "whyItMatters": "Paul's visions should be read as possibilities and constraints, not as a guaranteed script.",
+    "filmContext": "Both films",
+    "entityId": "paul-atreides",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 22
+  },
+  {
+    "id": "kwisatz-haderach",
+    "title": "Kwisatz Haderach",
+    "category": "Prophecy & design",
+    "plain": "The Bene Gesserit's name for the male figure sought through its breeding programme.",
+    "howItWorks": "The Sisterhood expects a person with forms of access to ancestral memory and awareness beyond those available to its trained women. The programme's result is not fully under its control.",
+    "whyItMatters": "The term is related to Paul, but it is not interchangeable with Lisan al-Gaib or messiah.",
+    "filmContext": "Both films",
+    "entityId": "kwisatz-haderach",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 23
+  },
+  {
+    "id": "lisan-al-gaib",
+    "title": "Lisan al-Gaib",
+    "category": "Prophecy & design",
+    "plain": "A Fremen messianic title translated in the film as 'Voice from the Outer World'.",
+    "howItWorks": "It belongs to a religious expectation that Paul is interpreted through. The title's meaning and political use must be understood in the context of Fremen belief and Bene Gesserit preparation.",
+    "whyItMatters": "Fremen characters do not all interpret the prophecy in the same way.",
+    "filmContext": "Both films",
+    "entityId": "lisan-al-gaib",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 24
+  },
+  {
+    "id": "missionaria-protectiva",
+    "title": "Missionaria Protectiva",
+    "category": "Prophecy & design",
+    "plain": "A Bene Gesserit programme that plants religious preparations among populations.",
+    "howItWorks": "The programme creates cultural and religious possibilities that a Bene Gesserit may later exploit in danger. It does not mean every local belief is invented by the Sisterhood.",
+    "whyItMatters": "Fremen agency and pre-existing culture should not be erased by this explanation.",
+    "filmContext": "Both films",
+    "entityId": "missionaria-protectiva",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review",
+    "order": 25
+  }
+]
