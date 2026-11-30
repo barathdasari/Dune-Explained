@@ -8,12 +8,138 @@
     "spoilerLevel": 1,
     "continuity": "2021-film-adaptation",
     "intro": "A noble house is ordered to govern Arrakis, the only known source of the substance that makes interstellar civilisation possible. The transfer is also a political trap.",
-    "watchFor": ["Why control of Arrakis matters more than owning a rich planet", "How the Emperor can weaken a rival without openly attacking it", "The difference between what the Bene Gesserit know and what they can control"],
+    "watchFor": [
+      "Why control of Arrakis matters more than owning a rich planet",
+      "How the Emperor can weaken a rival without openly attacking it",
+      "The difference between what the Bene Gesserit know and what they can control"
+    ],
     "scenes": [
-      {"id":"gom-jabbar","title":"The Gom Jabbar test","moment":"Paul is tested by Reverend Mother Gaius Helen Mohiam before the Atreides leave Caladan.","meaning":"The test asks whether a person can master an immediate animal response to pain. It introduces the Bene Gesserit's interest in trained human capacities, discipline and long-term breeding plans.","lore":"The Gom Jabbar is a poisoned needle used in a test of humanity. The scene is an adaptation of a larger sequence of Bene Gesserit assessment and political scrutiny.","notice":"The test is not simply a test of courage. The Reverend Mother is assessing Paul while withholding much of the purpose from him.","spoilerLevel":1},
-      {"id":"arrakis-transfer","title":"The handover of Arrakis","moment":"House Atreides replaces House Harkonnen as steward of Arrakis.","meaning":"The assignment looks like an honour but exposes the Atreides to a hostile environment, entrenched enemies and the most valuable resource in the Imperium.","lore":"Arrakis produces melange, or spice. The Spacing Guild depends on it for the prescience associated with safe interstellar navigation, making the planet central to imperial power.","notice":"Stewardship is not the same as secure ownership. The Emperor's political design matters as much as the desert itself.","spoilerLevel":1},
-      {"id":"harvester","title":"The spice harvester and the worm","moment":"A harvesting operation is interrupted by the approach of a massive sandworm.","meaning":"The sequence makes the cost of spice extraction visible: industrial activity in the deep desert can attract a creature that overwhelms machinery and military protection.","lore":"Sandworms are part of Arrakis's ecological system and are closely associated with the desert and the spice cycle. The film gives a dramatic visual account rather than a complete ecological explanation.","notice":"The Fremen's relationship with the desert is not just cultural; it is shaped by generations of practical knowledge about surviving there.","spoilerLevel":1},
-      {"id":"desert-visions","title":"Paul's visions","moment":"Paul experiences fragmented images of Arrakis, the Fremen and possible futures.","meaning":"The visions suggest that Paul's choices may have consequences beyond his immediate survival. They are deliberately incomplete, not a reliable scene-by-scene forecast.","lore":"Prescience is the ability to perceive possible futures. In the novels and films, it has limits and can become entangled with the choices it appears to reveal.","notice":"Do not treat every image in a vision as a fixed prediction. Uncertainty is part of the point.","spoilerLevel":1}
+      {
+        "id": "gom-jabbar",
+        "title": "The Gom Jabbar test",
+        "moment": "Paul is tested by Reverend Mother Gaius Helen Mohiam before the Atreides leave Caladan.",
+        "meaning": "The test asks whether a person can master an immediate animal response to pain. It introduces the Bene Gesserit's interest in trained human capacities, discipline and long-term breeding plans.",
+        "lore": "The Gom Jabbar is a poisoned needle used in a test of humanity. The scene is an adaptation of a larger sequence of Bene Gesserit assessment and political scrutiny.",
+        "notice": "The test is not simply a test of courage. The Reverend Mother is assessing Paul while withholding much of the purpose from him.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "paul-atreides",
+          "bene-gesserit"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, this moment sits within the same broad sequence, but the book gives more space to interior thought, political calculation and competing points of view. Treat the film’s images as adaptation choices rather than literal illustrations of every passage."
+      },
+      {
+        "id": "arrakis-transfer",
+        "title": "The handover of Arrakis",
+        "moment": "House Atreides replaces House Harkonnen as steward of Arrakis.",
+        "meaning": "The assignment looks like an honour but exposes the Atreides to a hostile environment, entrenched enemies and the most valuable resource in the Imperium.",
+        "lore": "Arrakis produces melange, or spice. The Spacing Guild depends on it for the prescience associated with safe interstellar navigation, making the planet central to imperial power.",
+        "notice": "Stewardship is not the same as secure ownership. The Emperor's political design matters as much as the desert itself.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "house-atreides",
+          "house-harkonnen",
+          "arrakis",
+          "shaddam-corrino"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, this moment sits within the same broad sequence, but the book gives more space to interior thought, political calculation and competing points of view. Treat the film’s images as adaptation choices rather than literal illustrations of every passage."
+      },
+      {
+        "id": "harvester",
+        "title": "The spice harvester and the worm",
+        "moment": "A harvesting operation is interrupted by the approach of a massive sandworm.",
+        "meaning": "The sequence makes the cost of spice extraction visible: industrial activity in the deep desert can attract a creature that overwhelms machinery and military protection.",
+        "lore": "Sandworms are part of Arrakis's ecological system and are closely associated with the desert and the spice cycle. The film gives a dramatic visual account rather than a complete ecological explanation.",
+        "notice": "The Fremen's relationship with the desert is not just cultural; it is shaped by generations of practical knowledge about surviving there.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "arrakis",
+          "spice-melange",
+          "sandworms",
+          "fremen"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, this moment sits within the same broad sequence, but the book gives more space to interior thought, political calculation and competing points of view. Treat the film’s images as adaptation choices rather than literal illustrations of every passage."
+      },
+      {
+        "id": "desert-visions",
+        "title": "Paul's visions",
+        "moment": "Paul experiences fragmented images of Arrakis, the Fremen and possible futures.",
+        "meaning": "The visions suggest that Paul's choices may have consequences beyond his immediate survival. They are deliberately incomplete, not a reliable scene-by-scene forecast.",
+        "lore": "Prescience is the ability to perceive possible futures. In the novels and films, it has limits and can become entangled with the choices it appears to reveal.",
+        "notice": "Do not treat every image in a vision as a fixed prediction. Uncertainty is part of the point.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "paul-atreides",
+          "arrakis",
+          "fremen"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, this moment sits within the same broad sequence, but the book gives more space to interior thought, political calculation and competing points of view. Treat the film’s images as adaptation choices rather than literal illustrations of every passage."
+      },
+      {
+        "id": "duncan-reconnaissance",
+        "title": "Duncan’s return from the Fremen",
+        "moment": "Duncan reports what he has learned about the Fremen and the conditions on Arrakis.",
+        "meaning": "The report challenges the idea that the Fremen are a marginal population. Their numbers, knowledge and capacity to move through the desert make them a strategic force that imperial outsiders have underestimated.",
+        "lore": "The Fremen are not simply an environmental obstacle or a ready-made army. They are a people with their own social organisation, history and political aims.",
+        "notice": "Notice how intelligence about a population changes the Atreides assessment of Arrakis.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "duncan-idaho",
+          "fremen",
+          "arrakis",
+          "duke-leto"
+        ],
+        "novelContext": "The novel gives more detail to Duncan’s role as an intermediary and to the limits of imperial knowledge about Fremen society. The film compresses that political intelligence into a concise report."
+      },
+      {
+        "id": "liet-kynes",
+        "title": "Liet-Kynes and the desert",
+        "moment": "The Imperial planetologist guides the Atreides through the realities of Arrakis and its ecology.",
+        "meaning": "Kynes occupies a position between imperial authority and Fremen knowledge. The character’s perspective reveals that Arrakis is not an empty resource field: it is a living system and a homeland.",
+        "lore": "The ecological transformation project is long-term and collective. It should not be mistaken for a simple plan to make the entire planet instantly green.",
+        "notice": "Watch how scientific expertise, political office and local belonging overlap in one character.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "liet-kynes",
+          "arrakis",
+          "fremen",
+          "sandworms"
+        ],
+        "novelContext": "The novel provides more direct access to Kynes’s ecological thinking and personal history. The film relies more heavily on performance, setting and compressed exposition."
+      },
+      {
+        "id": "atreides-fall",
+        "title": "The fall of House Atreides",
+        "moment": "The Harkonnen assault, supported by imperial force, destroys the Atreides position on Arrakis.",
+        "meaning": "The attack demonstrates the imbalance between formal political rules and the power that can be exercised through covert force. The Atreides are vulnerable because the Emperor and Harkonnens coordinate while concealing the extent of their involvement.",
+        "lore": "The Sardaukar are the Emperor’s elite troops; their participation matters because it exposes imperial complicity while preserving a degree of deniability.",
+        "notice": "Separate the Harkonnen attack from the Emperor’s hidden contribution. They are allied in this operation, not the same power.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "house-atreides",
+          "house-harkonnen",
+          "sardaukar",
+          "shaddam-corrino",
+          "duke-leto"
+        ],
+        "novelContext": "The novel gives more tactical and political detail to the betrayal, including the roles of personnel, intelligence and divided loyalties. The film streamlines the mechanics for cinematic momentum."
+      },
+      {
+        "id": "jamis-duel",
+        "title": "Paul’s duel with Jamis",
+        "moment": "After the Fremen encounter, Paul must fight Jamis under Fremen custom.",
+        "meaning": "The duel is not merely a test of combat skill. It marks a threshold: Paul’s survival now depends on entering a community whose customs cannot be treated as decorative background.",
+        "lore": "Fremen custom governs the encounter and its consequences. The film ends by making Paul’s entry into Fremen life a personal and ethical turning point.",
+        "notice": "Pay attention to the emotional aftermath, not just who wins the fight.",
+        "spoilerLevel": 1,
+        "relatedEntityIds": [
+          "paul-atreides",
+          "fremen",
+          "stilgar",
+          "chani"
+        ],
+        "novelContext": "The novel’s scene includes more explicit explanation of the custom and the consequences of the duel. The film condenses the explanation and gives greater weight to the visual and emotional transition."
+      }
     ]
   },
   {
@@ -25,12 +151,143 @@
     "spoilerLevel": 2,
     "continuity": "2024-film-adaptation",
     "intro": "Paul and Jessica enter Fremen society while the conflict over Arrakis intensifies. The film explores belonging, belief, political strategy and the danger of becoming the answer people want.",
-    "watchFor": ["The difference between Fremen communities and their competing expectations", "How prophecy can be used politically without being wholly fabricated", "The tension between Paul's personal choices and the future others imagine for him"],
+    "watchFor": [
+      "The difference between Fremen communities and their competing expectations",
+      "How prophecy can be used politically without being wholly fabricated",
+      "The tension between Paul's personal choices and the future others imagine for him"
+    ],
     "scenes": [
-      {"id":"southern-belief","title":"The southern fundamentalists","moment":"The film shows a stronger messianic expectation among some Fremen communities in the south.","meaning":"Fremen belief is not presented as a single, uniform position. Characters disagree about prophecy, outsiders and the future of their people.","lore":"The Missionaria Protectiva is a Bene Gesserit programme that plants religious preparations among populations for possible future use. It does not mean every element of Fremen belief is simply manufactured or that Fremen lack agency.","notice":"Watch who believes, who doubts and who benefits when a prophecy is treated as political certainty.","spoilerLevel":2},
-      {"id":"riding-the-worm","title":"Riding a sandworm","moment":"Paul undertakes the dangerous Fremen rite of mounting and controlling a sandworm.","meaning":"The scene is a public demonstration of skill, courage and commitment. It also marks a change in how others perceive Paul's place among the Fremen.","lore":"Fremen sandriders use maker hooks to manipulate a worm's segments and influence its movement. The film condenses a complex practice into a highly visual sequence.","notice":"This is not merely an action set piece: it is a social and cultural threshold.","spoilerLevel":2},
-      {"id":"feyd-arena","title":"Feyd-Rautha in the arena","moment":"The Harkonnen succession struggle is displayed through a brutal public spectacle on Giedi Prime.","meaning":"The scene contrasts Harkonnen methods of power with the political and religious structures elsewhere in the story. It also characterises Feyd through the system that rewards him.","lore":"Giedi Prime is the Harkonnen homeworld. The film's black-sun visual treatment is an adaptation choice, not a universal rule about the planet in every continuity.","notice":"Separate the film's striking visual design from facts that the novels explicitly establish.","spoilerLevel":2},
-      {"id":"emperor-confrontation","title":"The confrontation with the Emperor","moment":"The struggle over Arrakis reaches the imperial centre of power.","meaning":"The conflict is no longer only between two Great Houses. It exposes the dependence of the throne on the institutions, resources and political bargains that sustain the Imperium.","lore":"The Emperor, the Landsraad, CHOAM and the Spacing Guild occupy different positions in the imperial order. Their interests overlap, but they are not one unified organisation.","notice":"Track what each faction wants. An alliance in one moment does not mean their long-term interests are identical.","spoilerLevel":2}
+      {
+        "id": "southern-belief",
+        "title": "The southern fundamentalists",
+        "moment": "The film shows a stronger messianic expectation among some Fremen communities in the south.",
+        "meaning": "Fremen belief is not presented as a single, uniform position. Characters disagree about prophecy, outsiders and the future of their people.",
+        "lore": "The Missionaria Protectiva is a Bene Gesserit programme that plants religious preparations among populations for possible future use. It does not mean every element of Fremen belief is simply manufactured or that Fremen lack agency.",
+        "notice": "Watch who believes, who doubts and who benefits when a prophecy is treated as political certainty.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "fremen",
+          "missionaria-protectiva",
+          "lisan-al-gaib",
+          "bene-gesserit"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, the corresponding events are arranged and characterised differently. The book supplies more interior perspective and political context; the film reshapes emphasis and chronology. This note stays within the first novel and does not draw on later-book revelations."
+      },
+      {
+        "id": "riding-the-worm",
+        "title": "Riding a sandworm",
+        "moment": "Paul undertakes the dangerous Fremen rite of mounting and controlling a sandworm.",
+        "meaning": "The scene is a public demonstration of skill, courage and commitment. It also marks a change in how others perceive Paul's place among the Fremen.",
+        "lore": "Fremen sandriders use maker hooks to manipulate a worm's segments and influence its movement. The film condenses a complex practice into a highly visual sequence.",
+        "notice": "This is not merely an action set piece: it is a social and cultural threshold.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "paul-atreides",
+          "fremen",
+          "sandworms",
+          "arrakis"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, the corresponding events are arranged and characterised differently. The book supplies more interior perspective and political context; the film reshapes emphasis and chronology. This note stays within the first novel and does not draw on later-book revelations."
+      },
+      {
+        "id": "feyd-arena",
+        "title": "Feyd-Rautha in the arena",
+        "moment": "The Harkonnen succession struggle is displayed through a brutal public spectacle on Giedi Prime.",
+        "meaning": "The scene contrasts Harkonnen methods of power with the political and religious structures elsewhere in the story. It also characterises Feyd through the system that rewards him.",
+        "lore": "Giedi Prime is the Harkonnen homeworld. The film's black-sun visual treatment is an adaptation choice, not a universal rule about the planet in every continuity.",
+        "notice": "Separate the film's striking visual design from facts that the novels explicitly establish.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "feyd-rautha",
+          "house-harkonnen",
+          "baron-harkonnen"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, the corresponding events are arranged and characterised differently. The book supplies more interior perspective and political context; the film reshapes emphasis and chronology. This note stays within the first novel and does not draw on later-book revelations."
+      },
+      {
+        "id": "emperor-confrontation",
+        "title": "The confrontation with the Emperor",
+        "moment": "The struggle over Arrakis reaches the imperial centre of power.",
+        "meaning": "The conflict is no longer only between two Great Houses. It exposes the dependence of the throne on the institutions, resources and political bargains that sustain the Imperium.",
+        "lore": "The Emperor, the Landsraad, CHOAM and the Spacing Guild occupy different positions in the imperial order. Their interests overlap, but they are not one unified organisation.",
+        "notice": "Track what each faction wants. An alliance in one moment does not mean their long-term interests are identical.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "shaddam-corrino",
+          "landsraad",
+          "choam",
+          "spacing-guild",
+          "spice-melange"
+        ],
+        "novelContext": "In Frank Herbert’s first novel, the corresponding events are arranged and characterised differently. The book supplies more interior perspective and political context; the film reshapes emphasis and chronology. This note stays within the first novel and does not draw on later-book revelations."
+      },
+      {
+        "id": "sietch-life",
+        "title": "Life inside the sietch",
+        "moment": "Paul and Jessica begin living within a Fremen community, learning its routines and expectations.",
+        "meaning": "The sietch is more than a hideout. It is a community with leadership, customs, resource practices and internal disagreements. Belonging requires more than defeating an enemy.",
+        "lore": "Fremen society is diverse. A local community’s decisions and customs should not be treated as a complete description of every Fremen group on Arrakis.",
+        "notice": "Watch for the everyday practices that make the sietch a functioning society, not just a rebel base.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "fremen",
+          "stilgar",
+          "chani",
+          "arrakis"
+        ],
+        "novelContext": "The novel depicts Fremen social life and customs in greater detail, including practices that the film compresses or omits. The film foregrounds the relationship between Paul, Chani and the community."
+      },
+      {
+        "id": "chani-scepticism",
+        "title": "Chani challenges the prophecy",
+        "moment": "Chani questions the messianic expectations gathering around Paul and resists treating him as a destined saviour.",
+        "meaning": "Her scepticism gives the film a perspective that questions the political consequences of belief. It also makes clear that Fremen characters do not share one view of prophecy.",
+        "lore": "The Missionaria Protectiva helps explain why certain expectations can be recognised and exploited, but it does not erase Fremen agency or reduce all belief to a Bene Gesserit invention.",
+        "notice": "Distinguish Chani’s personal position from a claim that every northern Fremen thinks exactly as she does.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "chani",
+          "fremen",
+          "paul-atreides",
+          "missionaria-protectiva",
+          "lisan-al-gaib"
+        ],
+        "novelContext": "The novel’s Chani is characterised differently and the film substantially reworks her scepticism and political role. This is an adaptation interpretation, not a one-to-one translation of the book."
+      },
+      {
+        "id": "water-of-life",
+        "title": "Jessica drinks the Water of Life",
+        "moment": "Jessica undergoes the dangerous ritual transformation that changes her status and the information she can access.",
+        "meaning": "The ritual is both a personal transformation and a political event. Jessica’s new role changes the balance of influence within the Fremen community and intensifies the film’s treatment of prophecy.",
+        "lore": "The Water of Life is associated with a Fremen Reverend Mother’s transformation. The film’s depiction is a dramatic adaptation of a process with wider implications in the novel.",
+        "notice": "The sequence connects bodily risk, inherited memory and religious authority; it is not simply a mystical power-up.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "jessica-atreides",
+          "fremen",
+          "bene-gesserit",
+          "water-of-life",
+          "missionaria-protectiva"
+        ],
+        "novelContext": "The novel explains the ritual and its consequences through a different sequence and point of view. The film’s timing and emphasis are adaptation choices."
+      },
+      {
+        "id": "paul-southern-choice",
+        "title": "Paul chooses the southern path",
+        "moment": "Paul travels south and embraces a role that many Fremen have urged him to claim, despite knowing the dangers.",
+        "meaning": "The decision is personal, strategic and political at once. It brings immediate power while risking the wider violence associated with messianic mobilisation.",
+        "lore": "Prescience in Dune does not remove moral responsibility or make every future inevitable. The story repeatedly asks how knowledge of possible futures shapes the choices made in the present.",
+        "notice": "Ask what Paul believes he is preventing, what he is willing to risk, and who will bear the consequences.",
+        "spoilerLevel": 2,
+        "relatedEntityIds": [
+          "paul-atreides",
+          "fremen",
+          "lisan-al-gaib",
+          "kwisatz-haderach",
+          "chani"
+        ],
+        "novelContext": "The novel reaches the climax through a different arrangement of events and a different balance of interior perspective. The film makes Paul’s choice and Chani’s response more explicit."
+      }
     ]
   }
 ]
