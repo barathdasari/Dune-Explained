@@ -3,6 +3,7 @@ const entities = JSON.parse(fs.readFileSync("data/entities.json", "utf8"));
 const sources = JSON.parse(fs.readFileSync("data/sources.json", "utf8"));
 const relationships = JSON.parse(fs.readFileSync("data/relationships.json", "utf8"));
 const timeline = JSON.parse(fs.readFileSync("data/timeline.json", "utf8"));
+const ecology = JSON.parse(fs.readFileSync("data/ecology.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -32,8 +33,22 @@ for (const item of timeline) {
   if (!Array.isArray(item.sourceIds) || item.sourceIds.length === 0) errors.push(`Timeline item ${item.id}: missing sourceIds`);
   for (const source of item.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Timeline item ${item.id}: unknown source ${source}`);
 }
+const ecologyIds = new Set();
+const ecologyOrders = new Set();
+for (const stage of ecology) {
+  if (!stage.id || !stage.title || !stage.description || !stage.phase) errors.push("Ecology stage missing required identity or content");
+  if (ecologyIds.has(stage.id)) errors.push(`Duplicate ecology stage ID ${stage.id}`);
+  if (ecologyOrders.has(stage.step)) errors.push(`Duplicate ecology stage order ${stage.step}`);
+  ecologyIds.add(stage.id); ecologyOrders.add(stage.step);
+  if (!Array.isArray(stage.entityIds) || stage.entityIds.length === 0) errors.push(`Ecology stage ${stage.id}: missing entityIds`);
+  for (const entityId of stage.entityIds ?? []) if (!ids.has(entityId)) errors.push(`Ecology stage ${stage.id}: unknown entity ${entityId}`);
+  if (!Array.isArray(stage.sourceIds) || stage.sourceIds.length === 0) errors.push(`Ecology stage ${stage.id}: missing sourceIds`);
+  for (const source of stage.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Ecology stage ${stage.id}: unknown source ${source}`);
+  if (!stage.evidenceType || !stage.reviewStatus) errors.push(`Ecology stage ${stage.id}: missing evidence metadata`);
+}
+if (ecology.length !== 6) errors.push(`Expected six Arrakis ecology stages; found ${ecology.length}`);
 if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; found ${timeline.length}`);
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages and ${sources.length} sources; all links resolve and records are unique.`);
