@@ -4,6 +4,7 @@ const sources = JSON.parse(fs.readFileSync("data/sources.json", "utf8"));
 const relationships = JSON.parse(fs.readFileSync("data/relationships.json", "utf8"));
 const timeline = JSON.parse(fs.readFileSync("data/timeline.json", "utf8"));
 const ecology = JSON.parse(fs.readFileSync("data/ecology.json", "utf8"));
+const technology = JSON.parse(fs.readFileSync("data/technology.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -46,9 +47,23 @@ for (const stage of ecology) {
   for (const source of stage.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Ecology stage ${stage.id}: unknown source ${source}`);
   if (!stage.evidenceType || !stage.reviewStatus) errors.push(`Ecology stage ${stage.id}: missing evidence metadata`);
 }
+const technologyIds = new Set();
+const technologyOrders = new Set();
+for (const topic of technology) {
+ if (!topic.id || !topic.title || !topic.description || !topic.category) errors.push("Technology topic missing required identity or content");
+ if (technologyIds.has(topic.id)) errors.push(`Duplicate technology topic ID ${topic.id}`);
+ if (technologyOrders.has(topic.order)) errors.push(`Duplicate technology topic order ${topic.order}`);
+ technologyIds.add(topic.id); technologyOrders.add(topic.order);
+ if (!Array.isArray(topic.entityIds) || topic.entityIds.length === 0) errors.push(`Technology topic ${topic.id}: missing entityIds`);
+ for (const entityId of topic.entityIds ?? []) if (!ids.has(entityId)) errors.push(`Technology topic ${topic.id}: unknown entity ${entityId}`);
+ if (!Array.isArray(topic.sourceIds) || topic.sourceIds.length === 0) errors.push(`Technology topic ${topic.id}: missing sourceIds`);
+ for (const source of topic.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Technology topic ${topic.id}: unknown source ${source}`);
+ if (!Array.isArray(topic.claims) || topic.claims.length === 0 || !topic.caution) errors.push(`Technology topic ${topic.id}: missing claims or caution`);
+}
+if (technology.length !== 6) errors.push(`Expected six technology topics; found ${technology.length}`);
 if (ecology.length !== 6) errors.push(`Expected six Arrakis ecology stages; found ${ecology.length}`);
 if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; found ${timeline.length}`);
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics and ${sources.length} sources; all links resolve and records are unique.`);
