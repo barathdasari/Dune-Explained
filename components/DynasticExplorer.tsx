@@ -9,7 +9,7 @@ const modes: {id:Mode; label:string; description:string; types:string[]}[] = [
   {id:"biological",label:"Biological family",description:"Parentage, siblings and extended family links.",types:["son-of","daughter-of","father-of","mother-of","twin-of","nephew-of","niece-of"]},
   {id:"partnership",label:"Marriage & partnership",description:"Personal partnerships and formal dynastic marriage are shown separately.",types:["partner-of","political-marriage-to","married-to","concubine-of"]},
   {id:"succession",label:"Political succession",description:"House leadership, heir designations and imperial rule—not biological descent.",types:["heir-of","heir-designate-of","leads","rules-through"]},
-  {id:"breeding",label:"Bene Gesserit programme",description:"The Sisterhood's planned breeding relationships; these are not the same as known biological parentage.",types:["breeding-programme-involves","trains"]}
+  {id:"breeding",label:"Bene Gesserit programme",description:"The Sisterhood's planned breeding relationships; these are not the same as known biological parentage.",types:["breeding-programme-involves","unexpected-outcome-of-breeding-programme","trains"]}
 ];
 const positions: Record<string,{x:number;y:number}> = {
   "baron-harkonnen":{x:170,y:90},"feyd-rautha":{x:170,y:235},
@@ -26,7 +26,7 @@ const typeLabels: Record<string,string> = {
   "twin-of":"twin of","nephew-of":"nephew of","niece-of":"niece of",
   "partner-of":"partner of","political-marriage-to":"political marriage to","married-to":"married to","concubine-of":"concubine of",
   "heir-of":"heir of","heir-designate-of":"heir-designate of","leads":"leads","rules-through":"rules through",
-  "breeding-programme-involves":"breeding programme involves","trains":"trains"
+  "breeding-programme-involves":"breeding programme involves","unexpected-outcome-of-breeding-programme":"unexpected outcome of the programme","trains":"trains"
 };
 export default function DynasticExplorer(){
   const [mode,setMode]=useState<Mode>("biological");
