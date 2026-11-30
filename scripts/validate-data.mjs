@@ -6,6 +6,7 @@ const timeline = JSON.parse(fs.readFileSync("data/timeline.json", "utf8"));
 const ecology = JSON.parse(fs.readFileSync("data/ecology.json", "utf8"));
 const technology = JSON.parse(fs.readFileSync("data/technology.json", "utf8"));
 const religion = JSON.parse(fs.readFileSync("data/religion.json", "utf8"));
+const movieGuide = JSON.parse(fs.readFileSync("data/movie-guide.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -74,6 +75,21 @@ for (const topic of religion) {
  for (const source of topic.sourceIds ?? []) if (!sourceIds.has(source)) errors.push(`Religion topic ${topic.id}: unknown source ${source}`);
  if (!Array.isArray(topic.claims) || topic.claims.length === 0 || !topic.caution) errors.push(`Religion topic ${topic.id}: missing claims or caution`);
 }
+const filmIds = new Set();
+for (const film of movieGuide) {
+  if (!film.id || !film.title || !film.year || !film.continuity || !film.intro) errors.push("Movie guide film missing required metadata");
+  if (filmIds.has(film.id)) errors.push(`Duplicate movie guide film ID ${film.id}`);
+  filmIds.add(film.id);
+  if (!Array.isArray(film.scenes) || film.scenes.length === 0) errors.push(`Movie guide film ${film.id}: missing scenes`);
+  const sceneIds = new Set();
+  for (const scene of film.scenes ?? []) {
+    if (!scene.id || !scene.title || !scene.meaning || !scene.lore || !scene.notice) errors.push(`Movie guide film ${film.id}: incomplete scene`);
+    if (sceneIds.has(scene.id)) errors.push(`Movie guide film ${film.id}: duplicate scene ${scene.id}`);
+    sceneIds.add(scene.id);
+    if (scene.spoilerLevel > film.spoilerLevel) errors.push(`Movie guide scene ${scene.id}: spoiler level exceeds film boundary`);
+  }
+}
+if (movieGuide.length !== 2) errors.push(`Expected two initial film guides; found ${movieGuide.length}`);
 if (religion.length !== 6) errors.push(`Expected six religion topics; found ${religion.length}`);
 if (technology.length !== 6) errors.push(`Expected six technology topics; found ${technology.length}`);
 if (ecology.length !== 6) errors.push(`Expected six Arrakis ecology stages; found ${ecology.length}`);
@@ -81,4 +97,4 @@ if (timeline.length !== 6) errors.push(`Expected six core-novel timeline items; 
 if (new Set(entities.map((entity) => entity.id)).size !== entities.length) errors.push("Duplicate entity IDs");
 if (new Set(sources.map((source) => source.id)).size !== sources.length) errors.push("Duplicate source IDs");
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides and ${sources.length} sources; all links resolve and records are unique.`);
