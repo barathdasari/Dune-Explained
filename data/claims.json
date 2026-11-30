@@ -11,7 +11,11 @@
     "location": null,
     "verificationTarget": "Verify the opening chapters describing the fief transfer, spice production and the political value of Arrakis.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "spice-01",
@@ -25,7 +29,11 @@
     "location": null,
     "verificationTarget": "Verify descriptions of spice harvesting, imperial commerce and the political stakes of control of Arrakis.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "spice-02",
@@ -39,7 +47,11 @@
     "location": null,
     "verificationTarget": "Verify the novel’s descriptions of spice effects; avoid asserting uniform outcomes or a precise dosage.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "guild-01",
@@ -53,7 +65,11 @@
     "location": null,
     "verificationTarget": "Verify the Guild’s transport role and the political consequences of its dependence and bargaining position.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "fremen-01",
@@ -67,7 +83,11 @@
     "location": null,
     "verificationTarget": "Verify stillsuit, water discipline and sietch descriptions; distinguish social custom from ecological mechanism.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "worm-01",
@@ -81,7 +101,11 @@
     "location": null,
     "verificationTarget": "Verify direct descriptions of worms, spice blows and ecological connections; do not infer an unshown causal step.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "paul-01",
@@ -95,7 +119,11 @@
     "location": null,
     "verificationTarget": "Verify family introductions and early Atreides household scenes.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "paul-02",
@@ -109,7 +137,11 @@
     "location": null,
     "verificationTarget": "Verify Paul’s visions and reflections on branching possibilities; preserve the novel’s uncertainty.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "jessica-01",
@@ -123,7 +155,11 @@
     "location": null,
     "verificationTarget": "Verify descriptions of her training and the use and limits of the Voice.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "jessica-02",
@@ -137,7 +173,11 @@
     "location": null,
     "verificationTarget": "Verify the novel’s early explanations of Jessica’s choice and the Sisterhood’s breeding design.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "leto-01",
@@ -151,7 +191,11 @@
     "location": null,
     "verificationTarget": "Verify the political discussions around the fief transfer and the Harkonnen attack.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "chani-01",
@@ -165,7 +209,11 @@
     "location": null,
     "verificationTarget": "Verify the novel’s introduction of Chani and the identification of her parentage.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "stilgar-01",
@@ -179,7 +227,11 @@
     "location": null,
     "verificationTarget": "Verify his introduction and the text’s explanation of naib authority and sietch organisation.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "kynes-01",
@@ -193,7 +245,11 @@
     "location": null,
     "verificationTarget": "Verify the character’s role, identity and ecological project through direct passages.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "bene-01",
@@ -207,7 +263,11 @@
     "location": null,
     "verificationTarget": "Verify Sisterhood explanations of the breeding programme; distinguish stated aims from actual control of outcomes.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "mentat-01",
@@ -221,7 +281,11 @@
     "location": null,
     "verificationTarget": "Verify the descriptions of Mentat training and the roles of Thufir Hawat and Piter de Vries.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "shield-01",
@@ -235,7 +299,11 @@
     "location": null,
     "verificationTarget": "Verify the training and combat explanations; do not overgeneralise shield behaviour across every weapon or context.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   },
   {
     "id": "convention-01",
@@ -249,6 +317,10 @@
     "location": null,
     "verificationTarget": "Verify the novel’s explicit references to the Convention and distinguish it from the Butlerian prohibition.",
     "referenceStatus": "Locator needed",
-    "reviewStatus": "Needs citation review"
+    "reviewStatus": "Needs citation review",
+    "editionId": null,
+    "evidenceNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null
   }
 ]
