@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dune-2021",
+    "title": "Dune",
+    "year": 2021,
+    "director": "Denis Villeneuve",
+    "coverage": "Film 1",
+    "spoilerLevel": 1,
+    "continuity": "2021-film-adaptation",
+    "intro": "A noble house is ordered to govern Arrakis, the only known source of the substance that makes interstellar civilisation possible. The transfer is also a political trap.",
+    "watchFor": ["Why control of Arrakis matters more than owning a rich planet", "How the Emperor can weaken a rival without openly attacking it", "The difference between what the Bene Gesserit know and what they can control"],
+    "scenes": [
+      {"id":"gom-jabbar","title":"The Gom Jabbar test","moment":"Paul is tested by Reverend Mother Gaius Helen Mohiam before the Atreides leave Caladan.","meaning":"The test asks whether a person can master an immediate animal response to pain. It introduces the Bene Gesserit's interest in trained human capacities, discipline and long-term breeding plans.","lore":"The Gom Jabbar is a poisoned needle used in a test of humanity. The scene is an adaptation of a larger sequence of Bene Gesserit assessment and political scrutiny.","notice":"The test is not simply a test of courage. The Reverend Mother is assessing Paul while withholding much of the purpose from him.","spoilerLevel":1},
+      {"id":"arrakis-transfer","title":"The handover of Arrakis","moment":"House Atreides replaces House Harkonnen as steward of Arrakis.","meaning":"The assignment looks like an honour but exposes the Atreides to a hostile environment, entrenched enemies and the most valuable resource in the Imperium.","lore":"Arrakis produces melange, or spice. The Spacing Guild depends on it for the prescience associated with safe interstellar navigation, making the planet central to imperial power.","notice":"Stewardship is not the same as secure ownership. The Emperor's political design matters as much as the desert itself.","spoilerLevel":1},
+      {"id":"harvester","title":"The spice harvester and the worm","moment":"A harvesting operation is interrupted by the approach of a massive sandworm.","meaning":"The sequence makes the cost of spice extraction visible: industrial activity in the deep desert can attract a creature that overwhelms machinery and military protection.","lore":"Sandworms are part of Arrakis's ecological system and are closely associated with the desert and the spice cycle. The film gives a dramatic visual account rather than a complete ecological explanation.","notice":"The Fremen's relationship with the desert is not just cultural; it is shaped by generations of practical knowledge about surviving there.","spoilerLevel":1},
+      {"id":"desert-visions","title":"Paul's visions","moment":"Paul experiences fragmented images of Arrakis, the Fremen and possible futures.","meaning":"The visions suggest that Paul's choices may have consequences beyond his immediate survival. They are deliberately incomplete, not a reliable scene-by-scene forecast.","lore":"Prescience is the ability to perceive possible futures. In the novels and films, it has limits and can become entangled with the choices it appears to reveal.","notice":"Do not treat every image in a vision as a fixed prediction. Uncertainty is part of the point.","spoilerLevel":1}
+    ]
+  },
+  {
+    "id": "dune-part-two-2024",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "coverage": "Film 2",
+    "spoilerLevel": 2,
+    "continuity": "2024-film-adaptation",
+    "intro": "Paul and Jessica enter Fremen society while the conflict over Arrakis intensifies. The film explores belonging, belief, political strategy and the danger of becoming the answer people want.",
+    "watchFor": ["The difference between Fremen communities and their competing expectations", "How prophecy can be used politically without being wholly fabricated", "The tension between Paul's personal choices and the future others imagine for him"],
+    "scenes": [
+      {"id":"southern-belief","title":"The southern fundamentalists","moment":"The film shows a stronger messianic expectation among some Fremen communities in the south.","meaning":"Fremen belief is not presented as a single, uniform position. Characters disagree about prophecy, outsiders and the future of their people.","lore":"The Missionaria Protectiva is a Bene Gesserit programme that plants religious preparations among populations for possible future use. It does not mean every element of Fremen belief is simply manufactured or that Fremen lack agency.","notice":"Watch who believes, who doubts and who benefits when a prophecy is treated as political certainty.","spoilerLevel":2},
+      {"id":"riding-the-worm","title":"Riding a sandworm","moment":"Paul undertakes the dangerous Fremen rite of mounting and controlling a sandworm.","meaning":"The scene is a public demonstration of skill, courage and commitment. It also marks a change in how others perceive Paul's place among the Fremen.","lore":"Fremen sandriders use maker hooks to manipulate a worm's segments and influence its movement. The film condenses a complex practice into a highly visual sequence.","notice":"This is not merely an action set piece: it is a social and cultural threshold.","spoilerLevel":2},
+      {"id":"feyd-arena","title":"Feyd-Rautha in the arena","moment":"The Harkonnen succession struggle is displayed through a brutal public spectacle on Giedi Prime.","meaning":"The scene contrasts Harkonnen methods of power with the political and religious structures elsewhere in the story. It also characterises Feyd through the system that rewards him.","lore":"Giedi Prime is the Harkonnen homeworld. The film's black-sun visual treatment is an adaptation choice, not a universal rule about the planet in every continuity.","notice":"Separate the film's striking visual design from facts that the novels explicitly establish.","spoilerLevel":2},
+      {"id":"emperor-confrontation","title":"The confrontation with the Emperor","moment":"The struggle over Arrakis reaches the imperial centre of power.","meaning":"The conflict is no longer only between two Great Houses. It exposes the dependence of the throne on the institutions, resources and political bargains that sustain the Imperium.","lore":"The Emperor, the Landsraad, CHOAM and the Spacing Guild occupy different positions in the imperial order. Their interests overlap, but they are not one unified organisation.","notice":"Track what each faction wants. An alliance in one moment does not mean their long-term interests are identical.","spoilerLevel":2}
+    ]
+  }
+]
