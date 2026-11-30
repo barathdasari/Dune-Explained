@@ -1,0 +1,8 @@
+[
+  {"id":"FH-DUNE-1965","author":"Frank Herbert","title":"Dune","year":1965,"continuity":"frank-herbert-core","type":"novel"},
+  {"id":"FH-MESSIAH-1969","author":"Frank Herbert","title":"Dune Messiah","year":1969,"continuity":"frank-herbert-core","type":"novel"},
+  {"id":"FH-CHILDREN-1976","author":"Frank Herbert","title":"Children of Dune","year":1976,"continuity":"frank-herbert-core","type":"novel"},
+  {"id":"FH-GOD-EMPEROR-1981","author":"Frank Herbert","title":"God Emperor of Dune","year":1981,"continuity":"frank-herbert-core","type":"novel"},
+  {"id":"FH-HERETICS-1984","author":"Frank Herbert","title":"Heretics of Dune","year":1984,"continuity":"frank-herbert-core","type":"novel"},
+  {"id":"FH-CHAPTERHOUSE-1985","author":"Frank Herbert","title":"Chapterhouse: Dune","year":1985,"continuity":"frank-herbert-core","type":"novel"}
+]
