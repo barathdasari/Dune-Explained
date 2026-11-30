@@ -11,7 +11,7 @@ A source-conscious, interconnected guide to the Dune universe.
 ## Current scope
 This branch introduces a Next.js App Router foundation alongside the original `index.html`, which is intentionally preserved.
 
-The starter catalogue contains 25 records across characters, Houses, institutions, a planet, a substance, a people, and a species. It includes a typed relationship graph, an interactive imperial power map, entity search, and type filters.
+The starter catalogue contains 28 records across characters, Houses, institutions, a planet, a substance, a people, and a species. It includes 48 typed relationships, an interactive imperial power map, a layered dynastic explorer, entity search, and type filters.
 
 ## Editorial rules
 - Initial core continuity: Frank Herbert's six novels.
@@ -21,8 +21,8 @@ The starter catalogue contains 25 records across characters, Houses, institution
 - Do not use copyrighted film stills or book illustrations without permission.
 
 ## Validation
-- `npm run validate` checks entity IDs, typed relationship endpoints, and source references.
+- `npm run validate` checks entity IDs, typed relationship endpoints, source references, duplicate relationships, and review metadata.
 - GitHub Actions runs data validation and a Next.js production build on pushes to this feature branch and pull requests to `main`.
 
 ## Next
-Add claim-level edition and page evidence; expand the dynastic and institutional maps; then cover technology, ecology, religion, and chronology with continuity-aware visualizations.
+Add claim-level edition and page evidence; complete the family and succession records; then cover technology, ecology, religion, and chronology with continuity-aware visualizations.
