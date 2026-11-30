@@ -368,5 +368,115 @@
     "sourceIds": [
       "FH-DUNE-1965"
     ]
+  },
+  {
+    "from": "jessica-atreides",
+    "type": "daughter-of",
+    "to": "baron-harkonnen",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "from": "alia-atreides",
+    "type": "daughter-of",
+    "to": "duke-leto",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "alia-atreides",
+    "type": "daughter-of",
+    "to": "jessica-atreides",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "leto-ii-atreides",
+    "type": "son-of",
+    "to": "paul-atreides",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "from": "leto-ii-atreides",
+    "type": "son-of",
+    "to": "chani",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "from": "ghanimah-atreides",
+    "type": "daughter-of",
+    "to": "paul-atreides",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "from": "ghanimah-atreides",
+    "type": "daughter-of",
+    "to": "chani",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "from": "leto-ii-atreides",
+    "type": "twin-of",
+    "to": "ghanimah-atreides",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "from": "paul-atreides",
+    "type": "political-marriage-to",
+    "to": "princess-irulan",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "feyd-rautha",
+    "type": "nephew-of",
+    "to": "baron-harkonnen",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "bene-gesserit",
+    "type": "breeding-programme-involves",
+    "to": "jessica-atreides",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
   }
 ]
