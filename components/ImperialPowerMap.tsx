@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { entities, entityById } from "@/lib/entities";
+import { entityById } from "@/lib/entities";
 import { relationships } from "@/lib/relationships";
 
 const nodes = [
@@ -62,7 +62,7 @@ export default function ImperialPowerMap() {
     <div className="map-legend">{Object.entries(palette).map(([group,color])=><span key={group}><i style={{background:color}}/>{group}</span>)}</div>
     <div className="map-detail">
       <div><small>SELECTED ENTITY</small><h3>{selectedEntity?.name}</h3><p>{selectedEntity?.subtitle}</p><Link href={`/entity/${selected}`}>Open full entry ↗</Link></div>
-      <div><small>DIRECT CONNECTIONS · {linked.length}</small>{linked.length ? linked.map((edge,index)=><div className="map-connection" key={index}><span>{edge.direction==="outbound" ? `${edge.label} →` : `← ${edge.label}`}</span><b>{entityById(edge.otherId)?.name}</b></div>) : <p>No mapped connections yet.</p>}</div>
+      <div><small>DIRECT CONNECTIONS · {linked.length}</small>{linked.length ? linked.map((edge,index)=><div className="map-connection" key={index}><span>{edge.direction==="outbound" ? `${edge.type.replaceAll("-", " ")} →` : `← ${edge.type.replaceAll("-", " ")}`}</span><b>{entityById(edge.otherId)?.name}</b></div>) : <p>No mapped connections yet.</p>}</div>
     </div>
     <p className="map-caveat">CONCEPTUAL MODEL · This is an editorial explanation of selected relationships, not a literal constitutional chart. Labels are simplified; every connection requires passage-level review before being treated as definitive.</p>
   </div>;
