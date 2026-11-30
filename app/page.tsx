@@ -3,6 +3,7 @@ import ImperialPowerMap from "@/components/ImperialPowerMap";
 import DynasticExplorer from "@/components/DynasticExplorer";
 import TimelineExplorer from "@/components/TimelineExplorer";
 import ArrakisEcology from "@/components/ArrakisEcology";
+import TechnologyExplorer from "@/components/TechnologyExplorer";
 import { entities } from "@/lib/entities";
 export default function Home() {
   return <main>
@@ -19,10 +20,11 @@ export default function Home() {
     <section className="dynasty-section" id="dynasties"><div className="section-head"><div><small>03 / BLOODLINES & POWER</small><h2>Dynasties of the <em>Imperium.</em></h2></div><span>FOUR RELATIONSHIP LAYERS</span></div><p className="dynasty-intro">Trace family, marriage, succession and the Bene Gesserit breeding programme without confusing one with another.</p><DynasticExplorer /></section>
     <section className="timeline-section" id="chronology"><div className="section-head"><div><small>04 / THE LONG ARC</small><h2>Six books. <em>Millennia.</em></h2></div><span>CHRONOLOGY EXPLORER</span></div><p className="timeline-intro">Move through the original six novels in story order or compare their real-world publication dates. In-universe intervals are shown only where the novels provide a useful anchor.</p><TimelineExplorer /></section>
     <section className="ecology-section" id="ecology"><div className="section-head"><div><small>05 / THE DESERT MACHINE</small><h2>Arrakis, <em>alive.</em></h2></div><span>INTERACTIVE ECOLOGY MODEL</span></div><p className="ecology-intro">Follow the novel-grounded account of water, sandtrout, pre-spice mass, spice blows, melange, and Fremen adaptation. The sequence is deliberately cautious: it is an explanatory model, not a complete scientific food web.</p><ArrakisEcology /></section>
-    <section className="entries" id="entries"><div className="section-head"><div><small>06 / THE ENCYCLOPEDIA</small><h2>Foundational <em>entries.</em></h2></div><span>{entities.length} INITIAL RECORDS</span></div>
+    <section className="technology-section" id="technology"><div className="section-head"><div><small>06 / THE MACHINE TABOO</small><h2>Human minds. <em>Machine limits.</em></h2></div><span>TECHNOLOGY & LAW EXPLORER</span></div><p className="technology-intro">Understand the Butlerian legacy, Mentats, shields, lasguns, and the Great Convention. These are distinct systems: a prohibition on thinking machines is not a ban on all technology, and a rule of warfare is not a religious taboo.</p><TechnologyExplorer /></section>
+    <section className="entries" id="entries"><div className="section-head"><div><small>07 / THE ENCYCLOPEDIA</small><h2>Foundational <em>entries.</em></h2></div><span>{entities.length} INITIAL RECORDS</span></div>
       <EntryExplorer />
     </section>
-    <section className="editorial" id="editorial"><div><small>07 / EDITORIAL STANDARD</small><h2>Clarity before<br/><em>certainty.</em></h2></div>
+    <section className="editorial" id="editorial"><div><small>08 / EDITORIAL STANDARD</small><h2>Clarity before<br/><em>certainty.</em></h2></div>
       <div><p>Every entry carries a continuity label and a review state. Repetition across fan wikis or adaptations is not sufficient evidence to mark a claim as verified.</p>
       <ul><li><b>Core text</b> — grounded in Frank Herbert's six novels.</li><li><b>Expanded continuity</b> — later licensed novels, kept distinct.</li><li><b>Adaptation</b> — film, television, and game interpretations.</li><li><b>Needs citation review</b> — awaiting precise textual support.</li></ul>
       <p className="muted">These starter records are scaffolding, not a fully audited reference. Page-level citations must be added before claims are promoted to verified.</p></div>
