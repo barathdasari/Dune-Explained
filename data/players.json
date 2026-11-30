@@ -1,0 +1,235 @@
+[
+  {
+    "id": "atreides",
+    "entityId": "house-atreides",
+    "name": "House Atreides",
+    "kind": "House",
+    "position": "A ruling House accepting stewardship of Arrakis",
+    "wants": "Secure its position in the Imperium while preserving the loyalty and reputation that distinguish its rule.",
+    "leverage": "A respected ducal household, military capability, personal loyalties, and the political legitimacy of a Great House.",
+    "pressure": "The Emperor sees its growing influence as a threat; accepting Arrakis exposes the House to a carefully prepared trap.",
+    "tensions": [
+      "House Harkonnen",
+      "House Corrino"
+    ],
+    "filmLens": "The films foreground the family’s honour and the danger hidden inside the Arrakis transfer.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "harkonnen",
+    "entityId": "house-harkonnen",
+    "name": "House Harkonnen",
+    "kind": "House",
+    "position": "The former rulers of Arrakis and Atreides rivals",
+    "wants": "Regain control of Arrakis and preserve the wealth and political standing attached to spice production.",
+    "leverage": "Military force, coercive rule, wealth, and a willingness to exploit imperial alliances.",
+    "pressure": "Its rivalry with the Atreides is entangled with the Emperor’s larger balance-of-power calculations.",
+    "tensions": [
+      "House Atreides",
+      "Fremen"
+    ],
+    "filmLens": "The films depict Harkonnen rule as violent and extractive; the political bargain behind the attack matters as much as battlefield strength.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "corrino",
+    "entityId": "house-corrino",
+    "name": "House Corrino",
+    "kind": "House",
+    "position": "The imperial dynasty holding the throne",
+    "wants": "Preserve imperial supremacy and prevent any Great House from becoming powerful enough to challenge the throne.",
+    "leverage": "The imperial office, Sardaukar forces, and the authority to shape fief assignments and political arrangements.",
+    "pressure": "Imperial power depends on managing the Landsraad; overtly destroying a rival House carries political risk.",
+    "tensions": [
+      "House Atreides",
+      "Landsraad"
+    ],
+    "filmLens": "The Emperor’s intervention reveals that the Arrakis transfer is not a neutral administrative decision.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "fremen",
+    "entityId": "fremen",
+    "name": "Fremen",
+    "kind": "People",
+    "position": "The people of Arrakis’ deep desert",
+    "wants": "Survive, sustain their communities, and pursue their own future for Arrakis; goals and beliefs are not identical across every Fremen.",
+    "leverage": "Deep knowledge of the desert, survival practices, local networks, and the ability to operate where outside forces struggle.",
+    "pressure": "Imperial and Harkonnen extraction threatens their autonomy; outsiders may mistake Fremen agency for a resource to command.",
+    "tensions": [
+      "House Harkonnen",
+      "House Atreides"
+    ],
+    "filmLens": "The films increasingly centre Fremen political and religious differences rather than treating them as a single-minded army.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "bene-gesserit",
+    "entityId": "bene-gesserit",
+    "name": "Bene Gesserit",
+    "kind": "Order",
+    "position": "A disciplined sisterhood operating across noble households",
+    "wants": "Advance long-term institutional designs through training, political influence, information, and a controlled breeding programme.",
+    "leverage": "Access to elite families, trained members, observation, selective intervention, and the Missionaria Protectiva.",
+    "pressure": "Its plans depend on incomplete knowledge and the choices of people it cannot fully control.",
+    "tensions": [
+      "House Atreides",
+      "House Harkonnen",
+      "Fremen"
+    ],
+    "filmLens": "The films hint at the Sisterhood’s long game; its programme is not the same thing as Fremen religious belief.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "spacing-guild",
+    "entityId": "spacing-guild",
+    "name": "Spacing Guild",
+    "kind": "Institution",
+    "position": "The institution central to interstellar transport",
+    "wants": "Protect its specialised role and continued access to the resources on which its navigation depends.",
+    "leverage": "Its control of interstellar transport gives it influence over every power that needs to move people or goods between worlds.",
+    "pressure": "Its importance creates dependence on spice and makes disruption to Arrakis a system-wide concern.",
+    "tensions": [
+      "House Corrino",
+      "CHOAM"
+    ],
+    "filmLens": "The Guild is less visible in the films than its structural importance in the novels might suggest; screen time is not a measure of institutional power.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "paul",
+    "entityId": "paul-atreides",
+    "name": "Paul Atreides",
+    "kind": "Character",
+    "position": "Atreides heir whose survival changes the political equation",
+    "wants": "Initially survive the destruction of his House and protect those close to him; his later aims become entangled with Fremen politics and prescient possibilities.",
+    "leverage": "Elite training, Atreides legitimacy, developing prescience, and relationships with Fremen communities.",
+    "pressure": "His visions do not provide simple freedom of choice; political and religious expectations can turn his identity into an instrument.",
+    "tensions": [
+      "House Corrino",
+      "House Harkonnen",
+      "Bene Gesserit"
+    ],
+    "filmLens": "The films show his changing relationship to power and prophecy; do not treat the films’ character emphasis as identical to the novels’ interior narration.",
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "jessica",
+    "entityId": "jessica-atreides",
+    "name": "Lady Jessica",
+    "kind": "Character",
+    "position": "Bene Gesserit-trained member of the Atreides household",
+    "wants": "Protect Paul and navigate the collision between loyalty to House Atreides and her training and obligations to the Sisterhood.",
+    "leverage": "Bene Gesserit training, observation, the Voice, and intimate knowledge of the Atreides family.",
+    "pressure": "Her decision to bear a son disrupts the Sisterhood’s intended breeding plan and places her between competing loyalties.",
+    "tensions": [
+      "Bene Gesserit",
+      "House Harkonnen"
+    ],
+    "filmLens": "The films give Jessica’s religious and political agency a distinct emphasis; compare that portrayal with the novel rather than assuming equivalence.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "baron",
+    "entityId": "baron-harkonnen",
+    "name": "Baron Vladimir Harkonnen",
+    "kind": "Character",
+    "position": "Head of House Harkonnen",
+    "wants": "Destroy the Atreides threat, consolidate Harkonnen power, and secure succession on his terms.",
+    "leverage": "Wealth, coercion, political calculation, and command over Harkonnen forces.",
+    "pressure": "His plan depends on imperial cooperation and on managing ambitious people within his own House.",
+    "tensions": [
+      "Duke Leto Atreides",
+      "Feyd-Rautha"
+    ],
+    "filmLens": "The films emphasise his cruelty; the strategic alliance with the Emperor explains why the attack is more than a private feud.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "shaddam",
+    "entityId": "shaddam-corrino",
+    "name": "Shaddam IV",
+    "kind": "Character",
+    "position": "Padishah Emperor at the opening of Dune",
+    "wants": "Keep the throne secure and contain the growing influence of House Atreides without provoking a unified response from the Great Houses.",
+    "leverage": "Imperial authority and the Sardaukar, deployed through political concealment and alliance.",
+    "pressure": "The Landsraad constrains the throne; the Emperor must manage appearances as well as force.",
+    "tensions": [
+      "Duke Leto Atreides",
+      "Landsraad"
+    ],
+    "filmLens": "His role makes the Arrakis handover legible as a calculated political move, not simply a change of management.",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "stilgar",
+    "entityId": "stilgar",
+    "name": "Stilgar",
+    "kind": "Character",
+    "position": "A Fremen naib and community leader",
+    "wants": "Protect his people and uphold the practical and social responsibilities of Fremen leadership.",
+    "leverage": "Local authority, knowledge of desert conditions, and the trust earned through leadership.",
+    "pressure": "The arrival of Paul and the spread of messianic expectation create tensions between judgement, custom, and belief.",
+    "tensions": [
+      "Paul Atreides",
+      "Fremen community"
+    ],
+    "filmLens": "The films make visible the tension between Stilgar’s personal judgement and the religious meaning he comes to attach to Paul.",
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "reviewStatus": "Needs citation review"
+  },
+  {
+    "id": "chani",
+    "entityId": "chani",
+    "name": "Chani",
+    "kind": "Character",
+    "position": "Fremen woman whose life intersects with Paul’s rise",
+    "wants": "Her priorities are grounded in Fremen life, personal relationships, and the consequences of political change on Arrakis.",
+    "leverage": "Local knowledge, personal agency, and a perspective shaped by the people who bear the costs of imperial struggle.",
+    "pressure": "Paul’s expanding political and religious role puts pressure on intimate relationships and Fremen autonomy.",
+    "tensions": [
+      "Paul Atreides",
+      "Imperial power"
+    ],
+    "filmLens": "The films’ version of Chani has a notably distinct perspective and arc; do not project it uncritically onto the novels.",
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "reviewStatus": "Needs citation review"
+  }
+]
