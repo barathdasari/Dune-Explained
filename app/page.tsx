@@ -10,6 +10,7 @@ import GlossaryExplorer from "@/components/GlossaryExplorer";
 import PlayerExplorer from "@/components/PlayerExplorer";
 import AdaptationExplorer from "@/components/AdaptationExplorer";
 import { entities } from "@/lib/entities";
+import AudioAtmosphere from "@/components/AudioAtmosphere";
 export default function Home() {
   return <main>
     <section className="hero"><div className="hero-kicker">A FIELD GUIDE TO THE IMPERIUM · CORE TEXT EDITION</div>
@@ -18,6 +19,7 @@ export default function Home() {
       <a className="cta" href="#entries">Explore the archive ↘</a>
       <div className="hero-orb" aria-hidden="true"></div><small className="hero-note">IMPERIAL ARCHIVE / PUBLIC EDITION / FICTIONAL FRAME</small>
     </section>
+    <AudioAtmosphere />
     <section className="intro"><div><small>01 / ORIENT YOURSELF</small><h2>Start with the<br/><em>systems.</em></h2></div>
       <p>Dune is not just a story about a desert planet. It is a connected system of ecology, economics, religion, technology, and political power. This archive is designed to explain those connections—not simply list names. The first edition focuses on Frank Herbert's six novels; later novels and screen adaptations will be labelled separately.</p>
     </section>
