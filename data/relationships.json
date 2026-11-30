@@ -290,26 +290,6 @@
     ]
   },
   {
-    "from": "choam",
-    "type": "economic-system-of",
-    "to": "house-atreides",
-    "continuity": "Frank Herbert core",
-    "reviewStatus": "needs-citation-review",
-    "sourceIds": [
-      "FH-DUNE-1965"
-    ]
-  },
-  {
-    "from": "choam",
-    "type": "economic-system-of",
-    "to": "house-harkonnen",
-    "continuity": "Frank Herbert core",
-    "reviewStatus": "needs-citation-review",
-    "sourceIds": [
-      "FH-DUNE-1965"
-    ]
-  },
-  {
     "from": "spacing-guild",
     "type": "depends-on",
     "to": "spice-melange",
@@ -353,6 +333,36 @@
     "from": "fremen",
     "type": "interact-with",
     "to": "sandworms",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "house-atreides",
+    "type": "has-economic-interests-in",
+    "to": "choam",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "house-harkonnen",
+    "type": "has-economic-interests-in",
+    "to": "choam",
+    "continuity": "Frank Herbert core",
+    "reviewStatus": "needs-citation-review",
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "from": "house-corrino",
+    "type": "has-economic-interests-in",
+    "to": "choam",
     "continuity": "Frank Herbert core",
     "reviewStatus": "needs-citation-review",
     "sourceIds": [
