@@ -10,6 +10,7 @@ const movieGuide = JSON.parse(fs.readFileSync("data/movie-guide.json", "utf8"));
 const glossary = JSON.parse(fs.readFileSync("data/glossary.json", "utf8"));
 const players = JSON.parse(fs.readFileSync("data/players.json", "utf8"));
 const adaptationComparisons = JSON.parse(fs.readFileSync("data/adaptation-comparisons.json", "utf8"));
+const claims = JSON.parse(fs.readFileSync("data/claims.json", "utf8"));
 const ids = new Set(entities.map((entity) => entity.id));
 const sourceIds = new Set(sources.map((source) => source.id));
 const errors = [];
@@ -139,5 +140,19 @@ for (const item of adaptationComparisons) {
 }
 for (const filmId of ["dune-2021","dune-part-two-2024"]) if (!adaptationComparisons.some(item => item.filmId === filmId)) errors.push(`Missing adaptation comparisons for ${filmId}`);
 
+
+const claimIds = new Set();
+for (const claim of claims) {
+  if (!claim.id || !claim.entityId || !claim.claim || !claim.continuity || !claim.sourceId || !claim.verificationTarget) errors.push("Claim evidence record missing required fields");
+  if (claimIds.has(claim.id)) errors.push(`Duplicate claim ID ${claim.id}`);
+  claimIds.add(claim.id);
+  if (!ids.has(claim.entityId)) errors.push(`Claim ${claim.id}: unknown entity ${claim.entityId}`);
+  if (!sourceIds.has(claim.sourceId)) errors.push(`Claim ${claim.id}: unknown source ${claim.sourceId}`);
+  if (claim.continuity !== "Frank Herbert core") errors.push(`Claim ${claim.id}: unsupported continuity label`);
+  if (claim.referenceStatus !== "Locator needed" || claim.reviewStatus !== "Needs citation review") errors.push(`Claim ${claim.id}: must remain unverified until edition-specific locator review`);
+  for (const field of ["edition","chapter","page","location"]) if (claim[field] !== null) errors.push(`Claim ${claim.id}: do not populate ${field} without edition-level verification`);
+}
+if (claims.length < 15) errors.push(`Expected at least 15 claim-level evidence records; found ${claims.length}`);
+
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles, ${adaptationComparisons.length} adaptation comparisons and ${sources.length} sources; all links resolve and records are unique.`);
+console.log(`Validated ${entities.length} entities, ${relationships.length} typed relationships, ${timeline.length} timeline items, ${ecology.length} ecology stages, ${technology.length} technology topics, ${religion.length} religion topics, ${movieGuide.length} film guides, ${glossary.length} glossary terms, ${players.length} player profiles, ${adaptationComparisons.length} adaptation comparisons, ${claims.length} claim records and ${sources.length} sources; all links resolve and records are unique.`);
