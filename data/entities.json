@@ -552,7 +552,8 @@
       "jessica-atreides",
       "paul-atreides",
       "feyd-rautha",
-      "princess-irulan"
+      "princess-irulan",
+      "missionaria-protectiva"
     ],
     "sources": [
       "FH-DUNE-1965",
@@ -875,6 +876,94 @@
     ],
     "sources": [
       "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "missionaria-protectiva",
+    "name": "Missionaria Protectiva",
+    "kind": "Bene Gesserit programme",
+    "subtitle": "A system for planting and adapting religious legends among populations",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Missionaria Protectiva is a Bene Gesserit programme that seeds or adapts religious expectations and survival legends in societies where the Sisterhood may later need protection or influence. Its existence helps explain how Jessica and Paul encounter a receptive religious framework on Arrakis; it does not mean every Fremen belief was invented by the Sisterhood.",
+    "sections": [
+      {
+        "heading": "Purpose and method",
+        "body": "The programme works through cultural preparation and the strategic use of belief. The exact history and scope of its operations should be established from passages in the novels, not assumed to be identical across every world."
+      },
+      {
+        "heading": "Arrakis",
+        "body": "Bene Gesserit legends on Arrakis create conditions that can be interpreted by Jessica and Paul. That does not erase Fremen agency, prior religious life, or the independent development of local belief."
+      }
+    ],
+    "related": [
+      "bene-gesserit",
+      "fremen",
+      "paul-atreides",
+      "jessica-atreides"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "lisan-al-gaib",
+    "name": "Lisan al-Gaib",
+    "kind": "Religious title / prophecy",
+    "subtitle": "A messianic figure in Fremen religious expectation",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Lisan al-Gaib is a term embedded in Fremen messianic expectation and becomes associated with Paul. The title's use is shaped by the intersection of planted Bene Gesserit legends, Fremen interpretation, and events that Paul himself cannot fully control.",
+    "sections": [
+      {
+        "heading": "Prophetic framework",
+        "body": "The prophecy is not a simple prediction written solely for Paul. It belongs to a larger cultural and religious setting, and its meanings shift as people interpret events."
+      },
+      {
+        "heading": "Political consequence",
+        "body": "Paul's association with the expected figure helps mobilise religious and political power. Treating the prophecy as a straightforward proof of divine destiny ignores the novel's examination of manipulation, belief, and consequence."
+      }
+    ],
+    "related": [
+      "fremen",
+      "paul-atreides",
+      "missionaria-protectiva",
+      "bene-gesserit"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "kwisatz-haderach",
+    "name": "Kwisatz Haderach",
+    "kind": "Bene Gesserit concept",
+    "subtitle": "The anticipated culmination of the Sisterhood's breeding programme",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Kwisatz Haderach is the figure the Bene Gesserit seek through generations of selective breeding and training. Paul becomes associated with the outcome, but the Sisterhood's programme, Fremen messianic expectation, and Paul's prescient experience are related yet distinct phenomena.",
+    "sections": [
+      {
+        "heading": "The Sisterhood's design",
+        "body": "The Bene Gesserit anticipate a male figure able to access forms of ancestral memory and awareness unavailable to their Reverend Mothers. The precise limits and mechanics should be tied to passages in the novels."
+      },
+      {
+        "heading": "Paul and the unexpected",
+        "body": "Paul's emergence is not simply the programme proceeding exactly as planned. Jessica's choice and the timing of events disrupt the intended breeding design. Do not equate the Kwisatz Haderach label with every aspect of Paul's later political or religious role."
+      }
+    ],
+    "related": [
+      "bene-gesserit",
+      "paul-atreides",
+      "jessica-atreides",
+      "missionaria-protectiva"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969",
+      "FH-CHILDREN-1976"
     ]
   }
 ]
