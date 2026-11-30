@@ -105,6 +105,9 @@ for (const film of movieGuide) {
     if (sceneIds.has(scene.id)) errors.push(`Movie guide film ${film.id}: duplicate scene ${scene.id}`);
     sceneIds.add(scene.id);
     if (scene.spoilerLevel > film.spoilerLevel) errors.push(`Movie guide scene ${scene.id}: spoiler level exceeds film boundary`);
+    if (!Array.isArray(scene.relatedEntityIds) || scene.relatedEntityIds.length === 0) errors.push(`Movie guide scene ${scene.id}: missing relatedEntityIds`);
+    for (const entityId of scene.relatedEntityIds ?? []) if (!ids.has(entityId)) errors.push(`Movie guide scene ${scene.id}: unknown related entity ${entityId}`);
+    if (!scene.novelContext) errors.push(`Movie guide scene ${scene.id}: missing optional novel context copy`);
   }
 }
 if (movieGuide.length !== 2) errors.push(`Expected two initial film guides; found ${movieGuide.length}`);
