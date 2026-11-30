@@ -1,0 +1,126 @@
+[
+  {
+    "id": "jihad",
+    "order": 1,
+    "title": "The Butlerian Jihad",
+    "category": "Historical rupture",
+    "description": "A foundational conflict whose legacy shapes the Imperium's relationship with machine intelligence. The novels give it immense cultural and religious weight; this overview does not invent a complete history of the war.",
+    "claims": [
+      "The Jihad is invoked as the origin of the anti-thinking-machine order.",
+      "The Orange Catholic Bible's commandment is central to the taboo.",
+      "Later franchise chronologies and detailed war narratives are not silently imported."
+    ],
+    "entityIds": [
+      "butlerian-jihad",
+      "thinking-machines"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ],
+    "caution": "Do not reduce the Jihad to a simple one-line ban on all computers or treat later expanded-universe accounts as Frank Herbert's own text."
+  },
+  {
+    "id": "prohibition",
+    "order": 2,
+    "title": "Thinking machines and the prohibition",
+    "category": "Machine cognition",
+    "description": "The taboo concerns machines made in the likeness of a human mind. The Imperium remains technologically sophisticated, so the distinction between machine intelligence and other machinery is essential.",
+    "claims": [
+      "The prohibition is not equivalent to rejecting all mechanical devices.",
+      "Human skill and specialised training fill some roles associated with computation.",
+      "Avoid asserting a complete technical definition of artificial intelligence beyond what the novels state."
+    ],
+    "entityIds": [
+      "thinking-machines",
+      "butlerian-jihad",
+      "mentat"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "The novels' terminology predates modern AI categories. Do not map it one-to-one onto contemporary software, machine learning, or robotics."
+  },
+  {
+    "id": "mentats",
+    "order": 3,
+    "title": "Mentats: trained human computation",
+    "category": "Human discipline",
+    "description": "Mentats are trained human specialists whose analytical and computational abilities are valued in a society that rejects thinking machines. They are people with judgement, training, and limitations—not literal silicon replacements.",
+    "claims": [
+      "Mentat training is a social institution and discipline.",
+      "Their capabilities should not be treated as identical across all individuals or situations.",
+      "The novels distinguish human mentation from machine intelligence."
+    ],
+    "entityIds": [
+      "mentat",
+      "thinking-machines"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "Avoid reducing Mentats to calculators. Their human judgement, conditioning, and political roles matter."
+  },
+  {
+    "id": "shields",
+    "order": 4,
+    "title": "Shields and the slow blade",
+    "category": "Defensive technology",
+    "description": "Personal shields alter combat doctrine. The slow blade can penetrate a shield, so the technology changes the value of close-combat training rather than making hand weapons obsolete.",
+    "claims": [
+      "Shield behaviour is speed-sensitive in the novel's combat descriptions.",
+      "The slow blade is a tactical response to shield protection.",
+      "A shield does not make its wearer invulnerable."
+    ],
+    "entityIds": [
+      "personal-shield"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "Do not infer a complete physics model, exact speed threshold, or universal performance specification from the literary description."
+  },
+  {
+    "id": "lasgun-shield",
+    "order": 5,
+    "title": "Lasgun–shield interaction",
+    "category": "Weapons hazard",
+    "description": "A lasgun beam meeting a shield can trigger a catastrophic atomic-like explosion. The novels describe the outcome as unpredictable; a simple diagram that assigns the blast to only one side is misleading.",
+    "claims": [
+      "The interaction is a major tactical hazard.",
+      "The explosion is described as atomic-like, not as an ordinary weapon impact.",
+      "The exact outcome and location are not presented as a reliable predictable effect."
+    ],
+    "entityIds": [
+      "lasgun",
+      "personal-shield",
+      "great-convention"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "Do not say every lasgun strike on every shield always produces an identical explosion, or that the blast necessarily originates at the shield generator."
+  },
+  {
+    "id": "convention",
+    "order": 6,
+    "title": "The Great Convention",
+    "category": "Political restraints",
+    "description": "The Great Convention helps structure the rules of conflict among the Great Houses, including constraints around atomics. It belongs to political and military order, not to the Butlerian ban on thinking machines.",
+    "claims": [
+      "The Convention constrains warfare among Houses.",
+      "The use of atomics against human targets carries severe political consequences.",
+      "Its rules should be distinguished from the Great Houses' informal customs and from the anti-machine taboo."
+    ],
+    "entityIds": [
+      "great-convention",
+      "house-atreides",
+      "house-harkonnen",
+      "house-corrino"
+    ],
+    "sourceIds": [
+      "FH-DUNE-1965"
+    ],
+    "caution": "This is an overview, not a complete legal code. Clause-by-clause claims require direct passage citations."
+  }
+]
