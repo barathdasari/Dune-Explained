@@ -78,3 +78,17 @@
 .audio-error{color:#d7a27c}
 @media(max-width:700px){.audio-dock{width:90vw;padding:16px;margin:0 auto 30px}.audio-main{align-items:flex-start;flex-direction:column}.audio-controls{width:100%;justify-content:space-between}.audio-cue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.audio-now strong{font-size:20px}}
 @media(max-width:420px){.audio-cue-grid{grid-template-columns:1fr}.audio-cue{min-height:88px}}
+
+
+/* Official licensed-platform soundtrack embeds */
+.official-score{border-top:1px solid #62583f;margin-top:22px;padding-top:20px}
+.official-score>h3{font:10px "DM Mono";letter-spacing:.15em;color:#d1b276;margin:0 0 8px}
+.official-score-intro{font:11px/1.65 Manrope;color:#aaa99c;margin:0 0 15px}
+.official-album{padding:15px;margin:12px 0;background:#1d201a;border:1px solid #414337}
+.official-album-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:10px}
+.official-album-heading strong{font:19px "Playfair Display";font-weight:500;color:#eee5d4}
+.official-album-heading span{font:9px "DM Mono";color:#aaa99c}
+.official-album iframe{display:block;border:0;border-radius:9px;max-width:100%}
+.official-track-guide{font:10px/1.7 Manrope;color:#c5bda9;margin:12px 0 7px}
+.official-album>a{font:9px "DM Mono";color:#d4b77e;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.official-album{padding:10px}.official-album-heading{align-items:flex-start;flex-direction:column;gap:4px}.official-album iframe{height:352px}}
