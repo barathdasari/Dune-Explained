@@ -241,7 +241,7 @@
   },
   {
     "from": "bene-gesserit",
-    "type": "breeding-programme-involves",
+    "type": "unexpected-outcome-of-breeding-programme",
     "to": "paul-atreides",
     "continuity": "Frank Herbert core",
     "reviewStatus": "needs-citation-review",
