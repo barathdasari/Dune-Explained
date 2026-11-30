@@ -55,54 +55,47 @@
   </script>
 
   <style>
-    /* Sun-Bleached Arrakeen Limestone & Desert Parchment Light Base */
+    /* Sun-Bleached Arrakeen Limestone & Collector's Art-Book Parchment Base */
     body {
-      background-color: #f6efe2;
-      color: #2d1c0f;
+      background-color: #f4ece0;
+      color: #1c1209;
       overflow-x: hidden;
       background-image:
-        radial-gradient(circle at 74% 8%, rgba(255, 253, 245, 0.96) 0%, rgba(251, 224, 173, 0.65) 22%, transparent 48%),
-        linear-gradient(180deg, #f3d5a5 0%, #f5e2c3 18%, #f6efe2 38%, #f2e7d5 75%, #ece0cb 100%);
+        radial-gradient(circle at 76% 6%, rgba(255, 252, 244, 0.96) 0%, rgba(248, 219, 168, 0.58) 24%, transparent 50%),
+        linear-gradient(180deg, #efd2a2 0%, #f3dfc0 17%, #f4ece0 36%, #efe4d2 75%, #e8dac4 100%);
       background-repeat: no-repeat;
     }
 
-    /* Subtle Wind-Rippled Desert Sand & Architectural Survey Grid */
+    /* Architectural Survey Grid & Subtle Topographic Hairlines */
     .imperial-grid {
       background-image: 
-        repeating-linear-gradient(
-          -12deg,
-          rgba(124, 50, 6, 0.025) 0px,
-          rgba(124, 50, 6, 0.025) 1px,
-          transparent 1px,
-          transparent 26px
-        ),
-        linear-gradient(to right, rgba(45, 28, 15, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(45, 28, 15, 0.04) 1px, transparent 1px);
-      background-size: auto, 64px 64px, 64px 64px;
+        linear-gradient(to right, rgba(45, 28, 15, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(45, 28, 15, 0.035) 1px, transparent 1px);
+      background-size: 72px 72px;
     }
 
-    /* Subtle 35mm Cinema Grain / Parchment Fiber Texture */
+    /* Subtle 35mm Cinema Grain / Cotton-Rag Paper Fiber Texture */
     .cinema-grain {
       background-image: repeating-radial-gradient(
         circle at 20% 30%,
-        rgba(45, 28, 15, 0.016) 0,
-        rgba(45, 28, 15, 0.016) 1px,
+        rgba(45, 28, 15, 0.015) 0,
+        rgba(45, 28, 15, 0.015) 1px,
         transparent 1px,
         transparent 3px
       );
       background-size: 6px 6px;
     }
 
-    /* Sunlit Alabaster & Travertine Sandstone Monoliths */
+    /* Collector's Edition Monolith Dossier Panels */
     .glass-panel {
-      background: linear-gradient(165deg, rgba(253, 249, 242, 0.90) 0%, rgba(244, 234, 217, 0.94) 100%);
+      background: linear-gradient(170deg, rgba(252, 248, 241, 0.94) 0%, rgba(244, 235, 220, 0.96) 100%);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(158, 67, 11, 0.20);
-      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.85), 0 14px 32px -14px rgba(69, 44, 25, 0.16);
+      border: 1px solid rgba(133, 64, 18, 0.22);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.9), 0 16px 36px -16px rgba(45, 28, 15, 0.16);
     }
 
-    /* Corner Registration Ticks for Film Dossier Frames */
+    /* IMAX Viewfinder Corner Registration Marks */
     .film-frame {
       position: relative;
     }
@@ -110,33 +103,33 @@
     .film-frame::after {
       content: '';
       position: absolute;
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       pointer-events: none;
-      border-color: rgba(158, 67, 11, 0.55);
-      transition: all 0.4s ease;
+      border-color: rgba(133, 64, 18, 0.6);
+      transition: all 0.35s ease;
     }
     .film-frame::before {
       top: -1px;
       left: -1px;
-      border-top: 1px solid;
-      border-left: 1px solid;
+      border-top: 1.5px solid;
+      border-left: 1.5px solid;
     }
     .film-frame::after {
       bottom: -1px;
       right: -1px;
-      border-bottom: 1px solid;
-      border-right: 1px solid;
+      border-bottom: 1.5px solid;
+      border-right: 1.5px solid;
     }
 
     .glass-panel-hover {
-      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.45s ease, box-shadow 0.45s ease;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease, box-shadow 0.4s ease;
     }
 
     .glass-panel-hover:hover {
       transform: translateY(-2px);
-      border-color: rgba(158, 67, 11, 0.52);
-      box-shadow: 0 20px 38px -15px rgba(69, 44, 25, 0.22), 0 0 24px -6px rgba(194, 94, 20, 0.16);
+      border-color: rgba(158, 67, 11, 0.55);
+      box-shadow: 0 22px 40px -16px rgba(45, 28, 15, 0.22);
     }
 
     /* Wide-Tracked Film Title Treatment */
@@ -146,18 +139,9 @@
       letter-spacing: 0.2em;
     }
 
-    /* Planetary Orb Glows */
-    .planet-orb {
-      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    /* Slow Eclipse & Canopus Sun Halo Rotation */
-    @keyframes eclipseSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    .animate-eclipse-slow {
-      animation: eclipseSpin 60s linear infinite;
+    /* Archival Photographic Plate Color Grading */
+    .cinema-plate-img {
+      filter: sepia(0.18) contrast(1.06) brightness(0.98);
     }
 
     /* Custom Sunlit Sandstone Scrollbar */
@@ -219,14 +203,14 @@
 
         <!-- Action Buttons -->
         <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Atmospheric Soundscape Toggle -->
+          <!-- Dune Background Theme Score Toggle -->
           <button
             id="atmos-audio-btn"
             class="inline-flex items-center gap-2 px-3 py-2 rounded-sm bg-sand-200/80 hover:bg-sand-200 border border-obsidian-950/15 hover:border-spice-500/50 text-obsidian-900 font-mono text-[10px] tracking-[0.18em] uppercase transition-all cursor-pointer"
-            title="Toggle ambient desert wind & monolithic sub-bass score drone"
+            title="Toggle Dune Background Theme Score"
           >
             <span id="atmos-indicator" class="w-1.5 h-1.5 rounded-full bg-obsidian-700"></span>
-            <span class="hidden sm:inline">Atmos:</span>
+            <span class="hidden sm:inline">Score:</span>
             <span id="atmos-status">Off</span>
           </button>
 
@@ -340,6 +324,28 @@
                   MONOPOLY
                 </span>
               </div>
+
+              <!-- Production Plate: Deep Desert Erg Reconnaissance -->
+              <figure class="relative mb-5 rounded-sm overflow-hidden border border-obsidian-950/18 bg-[#e6d7bf] group">
+                <div class="relative h-44 sm:h-48 overflow-hidden">
+                  <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Desert_Dune.jpg?width=900"
+                    onerror="this.onerror=null;this.src='https://placehold.co/800x360/e2d0b5/7c3206?text=ARRAKIS+DEEP+ERG+SECTOR+01';"
+                    alt="Deep desert sand dunes of the Liwa Oasis filming location for Arrakis"
+                    class="w-full h-full object-cover cinema-plate-img group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <!-- Subtle Optical Reticle Overlay -->
+                  <div class="pointer-events-none absolute inset-0 border border-sand-100/20 m-2.5 flex items-end justify-between p-2">
+                    <span class="font-mono text-[8px] tracking-[0.24em] text-sand-100/90 bg-obsidian-950/75 px-2 py-0.5 uppercase">
+                      LAT 23.13° N // ERG SECTOR
+                    </span>
+                  </div>
+                </div>
+                <figcaption class="px-3 py-1.5 bg-obsidian-950 text-sand-100 font-mono text-[9px] tracking-[0.2em] uppercase flex items-center justify-between gap-2">
+                  <span class="truncate">PLATE I // ARRAKIS DEEP DESERT ERG</span>
+                  <span class="text-spice-300 flex-shrink-0">UNIT PHOTOGRAPHY</span>
+                </figcaption>
+              </figure>
 
               <div class="space-y-5 text-sm text-obsidian-800 font-normal">
                 <p class="leading-relaxed">
@@ -662,775 +668,360 @@
   </div>
 
   <!-- TOAST NOTIFICATION CONTAINER -->
-  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-sm glass-panel border border-spice-500/50 font-mono text-xs tracking-wider text-obsidian-950 shadow-xl">
-  </div>
-          <div>
-            <span class="font-dune font-bold tracking-[0.26em] text-xs sm:text-sm text-sand-100 block leading-none">
-              D U N E
-            </span>
-            <span class="font-display font-light text-[9px] sm:text-[10px] tracking-[0.32em] text-spice-300/90 uppercase block mt-1.5">
-              ARRAKIS ARCHIVES
-            </span>
-          </div>
-        </a>
-
-        <!-- Desktop Section Links -->
-        <nav class="hidden lg:flex items-center gap-7 font-display text-[11px] font-normal tracking-[0.24em] uppercase text-sand-300">
-          <a href="#primer" class="hover:text-sand-100 transition-colors py-2">Primer</a>
-          <a href="#atlas" class="hover:text-sand-100 transition-colors py-2">Star Atlas</a>
-          <a href="#codex" class="hover:text-sand-100 transition-colors py-2">Codex</a>
-          <a href="#power" class="hover:text-sand-100 transition-colors py-2">Imperium</a>
-          <a href="#timeline" class="hover:text-sand-100 transition-colors py-2">Chronology</a>
-        </nav>
-
-        <!-- Action Buttons -->
-        <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Atmospheric Soundscape Toggle -->
-          <button
-            id="atmos-audio-btn"
-            class="inline-flex items-center gap-2 px-3 py-2 rounded-sm bg-obsidian-950/90 hover:bg-obsidian-800 border border-sand-200/20 hover:border-spice-400/50 text-sand-200 font-mono text-[10px] tracking-[0.18em] uppercase transition-all cursor-pointer"
-            title="Toggle ambient desert wind & monolithic sub-bass score drone"
-          >
-            <span id="atmos-indicator" class="w-1.5 h-1.5 rounded-full bg-sand-400"></span>
-            <span class="hidden sm:inline">Atmos:</span>
-            <span id="atmos-status">Off</span>
-          </button>
-
-          <button
-            id="open-github-modal-btn"
-            class="inline-flex items-center gap-2 px-3 py-2 rounded-sm bg-spice-500/10 hover:bg-spice-500/20 border border-spice-400/40 text-spice-300 font-display text-[10px] font-medium tracking-[0.18em] uppercase transition-all cursor-pointer"
-            title="Instructions for hosting this single-file app on GitHub Pages"
-          >
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-            </svg>
-            <span class="hidden sm:inline">Deploy</span>
-          </button>
-
-          <!-- Mobile Menu Toggle -->
-          <button
-            id="mobile-menu-btn"
-            class="lg:hidden p-2 rounded-sm border border-sand-200/20 text-sand-200 hover:border-spice-400/50"
-            aria-label="Toggle Navigation"
-          >
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-              <path stroke-linecap="square" stroke-linejoin="miter" d="M4 7h16M4 12h16M4 17h16" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Dropdown Menu -->
-      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-3 border-t border-sand-200/15 space-y-1">
-        <a href="#primer" class="block px-3 py-2.5 font-display text-[11px] uppercase tracking-[0.24em] text-sand-200 hover:bg-spice-500/10 hover:text-spice-300">01 // Universe Primer</a>
-        <a href="#atlas" class="block px-3 py-2.5 font-display text-[11px] uppercase tracking-[0.24em] text-sand-200 hover:bg-spice-500/10 hover:text-spice-300">02 // Planetary Atlas</a>
-        <a href="#codex" class="block px-3 py-2.5 font-display text-[11px] uppercase tracking-[0.24em] text-sand-200 hover:bg-spice-500/10 hover:text-spice-300">03 // Lore Codex</a>
-        <a href="#power" class="block px-3 py-2.5 font-display text-[11px] uppercase tracking-[0.24em] text-sand-200 hover:bg-spice-500/10 hover:text-spice-300">04 // Balance of Power</a>
-        <a href="#timeline" class="block px-3 py-2.5 font-display text-[11px] uppercase tracking-[0.24em] text-sand-200 hover:bg-spice-500/10 hover:text-spice-300">05 // Chronology</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content Wrapper -->
-  <main class="relative z-10">
-
-    <!-- HERO SECTION: SUNLIT ARRAKIS DUNES, CANOPUS SUN & CINEMA TITLE -->
-    <section class="relative pt-14 pb-28 sm:pt-24 sm:pb-36 overflow-hidden">
-      <!-- Blazing Canopus Sun Disc & Atmospheric Mirage Rings -->
-      <div class="pointer-events-none absolute top-6 right-[8%] sm:right-[16%] w-64 h-64 sm:w-96 sm:h-96 rounded-full bg-gradient-to-br from-[#fff7df] via-[#f7c87e]/65 to-transparent blur-md opacity-90"></div>
-      <div class="pointer-events-none absolute -top-6 right-[4%] sm:right-[12%] w-80 h-80 sm:w-[29rem] sm:h-[29rem] rounded-full border border-[#fff3d1]/35"></div>
-
-      <div class="relative z-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="grid lg:grid-cols-12 gap-12 items-center">
-          <!-- Left Column: Theatrical Title Lockup over Sunlit Desert Sky -->
-          <div class="lg:col-span-7 space-y-7">
-            <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-sm bg-obsidian-950/85 border border-obsidian-950/35 text-spice-300 font-mono text-[10px] tracking-[0.24em] uppercase shadow-md">
-              <span class="w-1.5 h-1.5 rounded-full bg-spice-400 animate-pulse"></span>
-              <span>ARRAKIS SECTOR // YEAR 10,191 A.G.</span>
-            </div>
-
-            <!-- Iconic Crescent-Lettered Film-Inspired Title SVG in Scorched Canyon Bronze -->
-            <div class="space-y-4">
-              <svg viewBox="0 0 640 110" class="w-full max-w-lg h-auto overflow-visible drop-shadow-[0_2px_12px_rgba(255,235,195,0.45)]" aria-label="DUNE">
-                <defs>
-                  <linearGradient id="duneSandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#170d06" />
-                    <stop offset="55%" stop-color="#331d0e" />
-                    <stop offset="100%" stop-color="#5c3315" />
-                  </linearGradient>
-                </defs>
-                <!-- D (Crescent Eclipse Form) -->
-                <path d="M12 18 H56 C88 18 106 34 106 55 C106 76 88 92 56 92 H12 V82 H54 C80 82 94 70 94 55 C94 40 80 28 54 28 H12 Z" fill="url(#duneSandGrad)" />
-                <!-- U (Sculpted Basin Form) -->
-                <path d="M168 18 H180 V60 C180 75 191 83 212 83 C233 83 244 75 244 60 V18 H256 V61 C256 82 240 93 212 93 C184 93 168 82 168 61 Z" fill="url(#duneSandGrad)" />
-                <!-- N (Minimalist Diagonal Monolith) -->
-                <path d="M322 92 V18 H333 L402 77 V18 H414 V92 H403 L334 33 V92 Z" fill="url(#duneSandGrad)" />
-                <!-- E (Crescent Horizon Bar) -->
-                <path d="M568 28 H514 C495 28 484 38 483 50 H556 V60 H483 C484 72 495 82 514 82 H568 V92 H512 C486 92 470 77 470 55 C470 33 486 18 512 18 H568 Z" fill="url(#duneSandGrad)" />
-                <!-- Orbital Canopus Sun Dot Accent -->
-                <circle cx="596" cy="55" r="5.5" fill="#7c2d0c" />
-              </svg>
-
-              <h1 class="font-display font-medium text-lg sm:text-2xl lg:text-[26px] tracking-[0.22em] sm:tracking-[0.28em] uppercase text-obsidian-950 leading-relaxed drop-shadow-[0_1px_8px_rgba(255,238,204,0.45)]">
-                A Feudal Cosmos Forged in <span class="text-[#6b2809] font-bold">Sand &amp; Spice</span>
-              </h1>
-            </div>
-
-            <p class="text-sm sm:text-base text-obsidian-950/90 font-normal leading-relaxed max-w-2xl border-l-2 border-obsidian-950/60 pl-4 sm:pl-5 bg-[#f7d8a3]/35 backdrop-blur-[2px] py-2 pr-3 rounded-r-sm">
-              Twenty millennia beyond Earth, humanity has abolished thinking machines and reverted to an interstellar feudal empire. Every dynasty, monastic order, and guild war pivots on a single desert world—<strong class="text-obsidian-950 font-semibold">Arrakis</strong>—and the psychoactive melange buried beneath its dunes.
-            </p>
-
-            <div class="flex flex-wrap gap-4 pt-2">
-              <a href="#atlas" class="px-6 py-3.5 rounded-sm bg-obsidian-950 hover:bg-[#331d0e] text-sand-100 font-display font-semibold text-xs tracking-[0.24em] uppercase shadow-lg transition-colors duration-300">
-                Enter Star Atlas
-              </a>
-              <a href="#codex" class="px-6 py-3.5 rounded-sm bg-obsidian-950/85 hover:bg-obsidian-950 border border-obsidian-950/40 text-sand-100 font-display font-normal text-xs tracking-[0.24em] uppercase shadow-lg transition-all duration-300">
-                Imperial Codex
-              </a>
-            </div>
-          </div>
-
-          <!-- Right Column: Carved Sandstone Monolith Dossier Card -->
-          <div class="lg:col-span-5">
-            <div class="glass-panel film-frame rounded-sm p-6 sm:p-8 relative overflow-hidden">
-              <!-- Subtle Background Eclipse Graphic -->
-              <div class="w-56 h-56 rounded-full border border-spice-400/15 absolute -top-20 -right-20 pointer-events-none"></div>
-              <div class="w-40 h-40 rounded-full border border-sand-200/15 absolute -top-12 -right-12 pointer-events-none"></div>
-
-              <div class="flex items-center justify-between border-b border-sand-200/15 pb-4 mb-5">
-                <div>
-                  <p class="font-mono text-[10px] uppercase tracking-[0.25em] text-spice-300">Strategic Substance // 001</p>
-                  <h2 class="font-display text-lg sm:text-xl font-medium tracking-[0.18em] uppercase text-sand-100 mt-1">The Spice Melange</h2>
-                </div>
-                <span class="px-2.5 py-1 rounded-sm bg-spice-500/20 text-spice-300 font-mono text-[10px] tracking-[0.2em] border border-spice-400/40">
-                  MONOPOLY
-                </span>
-              </div>
-
-              <div class="space-y-5 text-sm text-sand-200 font-light">
-                <p class="leading-relaxed">
-                  Harvested exclusively from the deep ergs of <strong class="text-sand-100 font-medium">Arrakis</strong>, melange extends human vitality, awakens latent prescient sight, and allows Spacing Guild Navigators to fold space across light-years.
-                </p>
-
-                <!-- Key Metrics Grid -->
-                <div class="grid grid-cols-2 gap-3 pt-1">
-                  <div class="p-3.5 rounded-sm bg-obsidian-950/90 border border-spice-300/15">
-                    <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-sand-400 block">Origin Cycle</span>
-                    <span class="font-display text-xs font-medium tracking-[0.12em] uppercase text-spice-300 mt-1.5 block">Shai-Hulud</span>
-                  </div>
-                  <div class="p-3.5 rounded-sm bg-obsidian-950/90 border border-spice-300/15">
-                    <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-sand-400 block">Physiological Mark</span>
-                    <span class="font-display text-xs font-medium tracking-[0.12em] uppercase text-ibad-400 mt-1.5 block">Eyes of Ibad</span>
-                  </div>
-                  <div class="p-3.5 rounded-sm bg-obsidian-950/90 border border-spice-300/15">
-                    <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-sand-400 block">Trade Directorate</span>
-                    <span class="font-display text-xs font-medium tracking-[0.12em] uppercase text-sand-100 mt-1.5 block">CHOAM Cartel</span>
-                  </div>
-                  <div class="p-3.5 rounded-sm bg-obsidian-950/90 border border-spice-300/15">
-                    <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-sand-400 block">Synthetic Substitute</span>
-                    <span class="font-display text-xs font-medium tracking-[0.12em] uppercase text-spice-300 mt-1.5 block">None (10k Yrs)</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Sweeping Multi-Layered Arrakis Sand Dunes Silhouette Transition -->
-      <div class="pointer-events-none absolute inset-x-0 bottom-0 w-full overflow-hidden leading-none">
-        <svg viewBox="0 0 1440 190" preserveAspectRatio="none" class="w-full h-24 sm:h-36 lg:h-44 block">
-          <!-- Distant Sunlit Ridge -->
-          <path d="M0,115 C260,55 480,145 760,85 C1040,25 1250,95 1440,65 L1440,190 L0,190 Z" fill="#b86b2b" opacity="0.72" />
-          <!-- Midground Wind-Carved Erg -->
-          <path d="M0,135 C320,165 540,70 890,115 C1150,148 1310,95 1440,110 L1440,190 L0,190 Z" fill="#5e3214" opacity="0.88" />
-          <!-- Foreground Shadowed Dune Crest -->
-          <path d="M0,158 C220,118 490,175 820,138 C1110,106 1290,152 1440,136 L1440,190 L0,190 Z" fill="#1e120a" />
-        </svg>
-      </div>
-    </section>
-
-    <!-- SECTION 1: NEWCOMER PRIMER (3 CORE RULES OF THE UNIVERSE) -->
-    <section id="primer" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-sand-200/15">
-      <div class="mb-12">
-        <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-spice-400">01 // Foundational Worldbuilding</span>
-        <h2 class="dune-heading text-xl sm:text-3xl font-light text-sand-100 mt-2">Three Pillars of the Known Universe</h2>
-        <p class="text-sand-400 text-sm sm:text-base font-light mt-3 max-w-2xl leading-relaxed">
-          Why a starfaring empire wages war with blades instead of computers comes down to three uncompromising historical and ecological laws.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Pillar 1 -->
-        <article class="glass-panel glass-panel-hover film-frame rounded-sm p-7 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 rounded-sm bg-obsidian-950 border border-spice-400/35 flex items-center justify-center text-spice-300 font-dune text-xs mb-6">
-              I
-            </div>
-            <h3 class="font-display text-sm sm:text-base font-medium tracking-[0.18em] uppercase text-sand-100 mb-3">No Thinking Machines</h3>
-            <p class="text-sm text-sand-300 font-light leading-relaxed">
-              Following a catastrophic war against artificial intelligence known as the <strong class="text-sand-100 font-medium">Butlerian Jihad</strong>, humanity outlawed all computers and autonomous machines. Specialized human orders—Mentats and Guild Navigators—evolved to replace silicon minds.
-            </p>
-          </div>
-          <div class="mt-7 pt-4 border-t border-sand-200/10 font-mono text-[10px] tracking-[0.18em] uppercase text-spice-400">
-            Mandate // Orange Catholic Bible
-          </div>
-        </article>
-
-        <!-- Pillar 2 -->
-        <article class="glass-panel glass-panel-hover film-frame rounded-sm p-7 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 rounded-sm bg-obsidian-950 border border-spice-400/35 flex items-center justify-center text-spice-300 font-dune text-xs mb-6">
-              II
-            </div>
-            <h3 class="font-display text-sm sm:text-base font-medium tracking-[0.18em] uppercase text-sand-100 mb-3">Shields &amp; Blade Mastery</h3>
-            <p class="text-sm text-sand-300 font-light leading-relaxed">
-              Personal Holtzman force-shields deflect high-velocity projectiles, rendering firearms obsolete in duels. Striking a shield with a lasgun triggers a subatomic detonation—reviving disciplined, slow-blade hand-to-hand fencing.
-            </p>
-          </div>
-          <div class="mt-7 pt-4 border-t border-sand-200/10 font-mono text-[10px] tracking-[0.18em] uppercase text-spice-400">
-            Hazard // Shield Harmonics Draw Worms
-          </div>
-        </article>
-
-        <!-- Pillar 3 -->
-        <article class="glass-panel glass-panel-hover film-frame rounded-sm p-7 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 rounded-sm bg-obsidian-950 border border-spice-400/35 flex items-center justify-center text-spice-300 font-dune text-xs mb-6">
-              III
-            </div>
-            <h3 class="font-display text-sm sm:text-base font-medium tracking-[0.18em] uppercase text-sand-100 mb-3">Ecological Determinism</h3>
-            <p class="text-sm text-sand-300 font-light leading-relaxed">
-              Planets in <em>Dune</em> are living systems that forge culture and religion. Absolute water scarcity shapes every Fremen ritual and stillsuit design, while giant sandworms generate oxygen and guard the spice cycle beneath the sands.
-            </p>
-          </div>
-          <div class="mt-7 pt-4 border-t border-sand-200/10 font-mono text-[10px] tracking-[0.18em] uppercase text-spice-400">
-            Science // Imperial Planetology
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- SECTION 2: INTERACTIVE PLANETARY ATLAS -->
-    <section id="atlas" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-sand-200/15">
-      <div class="mb-12">
-        <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-spice-400">02 // Imperial Cartography</span>
-        <h2 class="dune-heading text-xl sm:text-3xl font-light text-sand-100 mt-2">Worlds of the Known Universe</h2>
-        <p class="text-sand-400 text-sm sm:text-base font-light mt-3 max-w-2xl leading-relaxed">
-          Select a planetary system below to inspect its biosphere, ruling Great House, strategic exports, and geopolitical significance.
-        </p>
-      </div>
-
-      <!-- Planet Selector Pills -->
-      <div id="planet-tabs" class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Select a planet">
-        <!-- Populated dynamically via JS -->
-      </div>
-
-      <!-- Active Planet Readout Panel -->
-      <div id="planet-display" class="glass-panel film-frame rounded-sm p-6 sm:p-8 lg:p-10">
-        <!-- Populated dynamically via JS -->
-      </div>
-    </section>
-
-    <!-- SECTION 3: INTERACTIVE LORE CODEX & ENCYCLOPEDIA -->
-    <section id="codex" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-sand-200/15">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-spice-400">03 // Fandom Encyclopedia</span>
-          <h2 class="dune-heading text-xl sm:text-3xl font-light text-sand-100 mt-2">The Imperial Lore Codex</h2>
-          <p class="text-sand-400 text-sm sm:text-base font-light mt-3 max-w-xl leading-relaxed">
-            Filter by Great House, esoteric order, desert ecology, or warfare technology—or search directly across the archival records.
-          </p>
-        </div>
-
-        <!-- Search Input -->
-        <div class="w-full md:w-80 relative">
-          <input
-            type="text"
-            id="codex-search"
-            placeholder="SEARCH ARCHIVES..."
-            class="w-full pl-10 pr-4 py-3 rounded-sm bg-obsidian-900/95 border border-sand-200/20 focus:border-spice-400 focus:outline-none font-mono text-xs tracking-wider text-sand-100 placeholder-sand-400"
-          />
-          <svg class="w-4 h-4 text-sand-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-            <circle cx="11" cy="11" r="8" />
-            <path stroke-linecap="square" d="M21 21l-4.35-4.35" />
-          </svg>
-        </div>
-      </div>
-
-      <!-- Category Filter Tabs -->
-      <div id="codex-filters" class="flex flex-wrap gap-2 mb-8">
-        <button data-category="all" class="codex-filter-btn active px-4 py-2.5 rounded-sm font-display text-[10px] font-semibold uppercase tracking-[0.22em] bg-sand-100 text-obsidian-950 transition-all cursor-pointer">
-          All Entries
-        </button>
-        <button data-category="houses" class="codex-filter-btn px-4 py-2.5 rounded-sm font-display text-[10px] font-medium uppercase tracking-[0.22em] bg-obsidian-900 text-sand-300 border border-sand-200/15 hover:border-spice-400/50 transition-all cursor-pointer">
-          Great Houses
-        </button>
-        <button data-category="orders" class="codex-filter-btn px-4 py-2.5 rounded-sm font-display text-[10px] font-medium uppercase tracking-[0.22em] bg-obsidian-900 text-sand-300 border border-sand-200/15 hover:border-spice-400/50 transition-all cursor-pointer">
-          Orders &amp; Guilds
-        </button>
-        <button data-category="ecology" class="codex-filter-btn px-4 py-2.5 rounded-sm font-display text-[10px] font-medium uppercase tracking-[0.22em] bg-obsidian-900 text-sand-300 border border-sand-200/15 hover:border-spice-400/50 transition-all cursor-pointer">
-          Fremen &amp; Ecology
-        </button>
-        <button data-category="tech" class="codex-filter-btn px-4 py-2.5 rounded-sm font-display text-[10px] font-medium uppercase tracking-[0.22em] bg-obsidian-900 text-sand-300 border border-sand-200/15 hover:border-spice-400/50 transition-all cursor-pointer">
-          Tech &amp; Warfare
-        </button>
-      </div>
-
-      <!-- Codex Cards Grid -->
-      <div id="codex-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Populated dynamically via JS -->
-      </div>
-
-      <!-- Empty Search State -->
-      <div id="codex-empty" class="hidden glass-panel film-frame rounded-sm p-12 text-center">
-        <p class="font-display text-sm uppercase tracking-[0.24em] text-sand-200">No archival records match your query.</p>
-        <p class="text-sm text-sand-400 font-light mt-2">Clear your search filter or select another classification.</p>
-        <button id="reset-codex-btn" class="mt-5 px-5 py-2.5 rounded-sm bg-spice-500/15 border border-spice-400/40 text-spice-300 font-display text-[10px] uppercase tracking-[0.22em] hover:bg-spice-500/25 cursor-pointer">
-          Reset Codex Filters
-        </button>
-      </div>
-    </section>
-
-    <!-- SECTION 4: TRIPOD OF POWER (INTERACTIVE FACTION MATRIX) -->
-    <section id="power" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-sand-200/15">
-      <div class="mb-12">
-        <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-spice-400">04 // Political Architecture</span>
-        <h2 class="dune-heading text-xl sm:text-3xl font-light text-sand-100 mt-2">The Imperial Balance of Power</h2>
-        <p class="text-sand-400 text-sm sm:text-base font-light mt-3 max-w-2xl leading-relaxed">
-          Stability in the Corrino Imperium depends on a tense standoff between three overt pillars and two covert orders. Select a power bloc to inspect its leverage and vulnerabilities.
-        </p>
-      </div>
-
-      <div class="grid lg:grid-cols-12 gap-6 items-start">
-        <!-- Faction Buttons List -->
-        <div id="faction-selector" class="lg:col-span-5 space-y-3">
-          <!-- Populated dynamically via JS -->
-        </div>
-
-        <!-- Faction Analysis Panel -->
-        <div id="faction-detail" class="lg:col-span-7 glass-panel film-frame rounded-sm p-6 sm:p-8">
-          <!-- Populated dynamically via JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: CHRONOLOGY OF THE KNOWN UNIVERSE -->
-    <section id="timeline" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-sand-200/15">
-      <div class="mb-12">
-        <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-spice-400">05 // Historical Epochs</span>
-        <h2 class="dune-heading text-xl sm:text-3xl font-light text-sand-100 mt-2">Chronology: Before &amp; After Guild</h2>
-        <p class="text-sand-400 text-sm sm:text-base font-light mt-3 max-w-2xl leading-relaxed">
-          Imperial calendars reset to Year 0 A.G. (After Guild) upon the Spacing Guild’s founding monopoly over interstellar spacefolding.
-        </p>
-      </div>
-
-      <div id="timeline-container" class="relative border-l border-spice-400/35 ml-3 sm:ml-6 space-y-8 pl-6 sm:pl-10">
-        <!-- Populated dynamically via JS -->
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="relative z-10 border-t border-sand-200/15 bg-obsidian-950/95 mt-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-      <div>
-        <div class="flex items-center gap-3">
-          <span class="font-dune font-bold tracking-[0.28em] text-xs text-sand-100">D U N E</span>
-          <span class="text-sand-400/50">//</span>
-          <span class="font-display font-light tracking-[0.26em] text-xs text-spice-300 uppercase">Arrakis Archives</span>
-        </div>
-        <p class="text-xs text-sand-400 font-light mt-2.5 max-w-md leading-relaxed">
-          An unofficial fan-built lore explainer and interactive encyclopedia inspired by Frank Herbert’s <em>Dune</em> universe and its cinematic adaptations. Self-contained single-file architecture ready for GitHub Pages.
-        </p>
-      </div>
-
-      <div class="flex flex-wrap items-center gap-3">
-        <button
-          id="download-html-btn"
-          class="px-4 py-2.5 rounded-sm bg-obsidian-900 hover:bg-obsidian-800 border border-sand-200/20 text-sand-200 font-display text-[10px] tracking-[0.2em] uppercase transition-all cursor-pointer"
-        >
-          Download index.html
-        </button>
-        <button
-          id="footer-github-btn"
-          class="px-4 py-2.5 rounded-sm bg-spice-500/15 hover:bg-spice-500/25 border border-spice-400/40 text-spice-300 font-display text-[10px] tracking-[0.2em] uppercase transition-all cursor-pointer"
-        >
-          GitHub Pages Guide
-        </button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- CODEX ENTRY DETAIL MODAL -->
-  <div id="codex-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/90 backdrop-blur-md" role="dialog" aria-modal="true">
-    <div class="glass-panel film-frame rounded-sm max-w-2xl w-full p-6 sm:p-9 relative border border-spice-400/40 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <button id="close-codex-modal" class="absolute top-5 right-5 p-2 rounded-sm bg-obsidian-950 text-sand-400 hover:text-sand-100 border border-sand-200/20 cursor-pointer" aria-label="Close modal">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-          <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-      <div id="codex-modal-content">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-  </div>
-
-  <!-- GITHUB PAGES HOSTING GUIDE MODAL -->
-  <div id="github-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/90 backdrop-blur-md" role="dialog" aria-modal="true">
-    <div class="glass-panel film-frame rounded-sm max-w-xl w-full p-6 sm:p-9 relative border border-spice-400/40 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <button id="close-github-modal" class="absolute top-5 right-5 p-2 rounded-sm bg-obsidian-950 text-sand-400 hover:text-sand-100 border border-sand-200/20 cursor-pointer" aria-label="Close GitHub guide">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-          <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-
-      <span class="font-mono text-[10px] uppercase tracking-[0.26em] text-spice-400">Static Deployment Protocol</span>
-      <h3 class="font-display text-xl sm:text-2xl font-light tracking-[0.18em] uppercase text-sand-100 mt-1.5">Publish on GitHub Pages</h3>
-      <p class="text-sm text-sand-300 font-light mt-3 leading-relaxed">
-        Because this entire fandom explainer lives in a single self-contained <code class="text-spice-300 font-mono">index.html</code> file with zero build tools required, you can publish it live in under two minutes:
-      </p>
-
-      <ol class="mt-6 space-y-4 text-sm text-sand-300 font-light">
-        <li class="flex gap-3.5">
-          <span class="flex-shrink-0 w-6 h-6 rounded-sm bg-obsidian-950 border border-spice-400/40 text-spice-300 font-mono text-xs flex items-center justify-center">01</span>
-          <div>
-            <strong class="text-sand-100 font-medium block">Create a GitHub Repository</strong>
-            Create a new public repository on GitHub (e.g., <code class="font-mono text-xs text-spice-300">dune-codex</code>).
-          </div>
-        </li>
-        <li class="flex gap-3.5">
-          <span class="flex-shrink-0 w-6 h-6 rounded-sm bg-obsidian-950 border border-spice-400/40 text-spice-300 font-mono text-xs flex items-center justify-center">02</span>
-          <div>
-            <strong class="text-sand-100 font-medium block">Upload <code class="font-mono text-xs text-spice-300">index.html</code></strong>
-            Click <em>Add file &rarr; Upload files</em> in your repository root and commit this <code class="font-mono text-xs text-spice-300">index.html</code> file.
-          </div>
-        </li>
-        <li class="flex gap-3.5">
-          <span class="flex-shrink-0 w-6 h-6 rounded-sm bg-obsidian-950 border border-spice-400/40 text-spice-300 font-mono text-xs flex items-center justify-center">03</span>
-          <div>
-            <strong class="text-sand-100 font-medium block">Enable GitHub Pages</strong>
-            Go to <strong>Settings &rarr; Pages</strong>, select <strong>Deploy from a branch</strong>, choose <code class="font-mono text-xs text-spice-300">main</code> / <code class="font-mono text-xs text-spice-300">/ (root)</code>, and click <strong>Save</strong>.
-          </div>
-        </li>
-      </ol>
-
-      <div class="mt-7 p-4 rounded-sm bg-obsidian-950/95 border border-sand-200/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div class="text-xs text-sand-400 font-light">
-          Customize lore entries anytime by editing <code class="text-spice-300 font-mono">CODEX_DATA</code> inside the script tag.
-        </div>
-        <button id="modal-download-btn" class="flex-shrink-0 px-4 py-2.5 rounded-sm bg-sand-100 hover:bg-spice-300 text-obsidian-950 font-display font-semibold text-[10px] tracking-[0.2em] uppercase cursor-pointer">
-          Download index.html
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOAST NOTIFICATION CONTAINER -->
-  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-sm glass-panel border border-spice-400/50 font-mono text-xs tracking-wider text-sand-100 shadow-2xl">
+  <div id="toast-box" class="fixed bottom-6 right-5 z-50 hidden px-4 py-3 rounded-sm glass-panel border border-spice-500/50 font-mono text-xs tracking-wider text-obsidian-950 shadow-xl">
   </div>
 
   <!-- APPLICATION LOGIC & LORE DATA -->
   <script>
     /**
      * =========================================================================
-     * 1. STRUCTURED UNIVERSE DATA (Easily editable for expanding your fandom!)
+     * BESPOKE PRODUCTION-HOUSE ENGRAVED SEALS & ARCHITECTURAL SCHEMATICS
+     * Inspired by Patrice Vermette's brutalist production design for Dune
      * =========================================================================
      */
+    const PRODUCTION_SEALS = {
+      atreides: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <circle cx="120" cy="65" r="44" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.45" />
+          <circle cx="120" cy="65" r="34" stroke-width="1" opacity="0.7" />
+          <!-- Geometric Atreides Hawk Emblem -->
+          <path d="M120 26 L132 48 L164 44 L138 66 L152 94 L120 78 L88 94 L102 66 L76 44 L108 48 Z" stroke-width="1.35" fill="rgba(158, 67, 11, 0.08)" />
+          <path d="M120 26 V98 M96 58 H144" stroke-width="0.75" opacity="0.55" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">HOUSE ATREIDES // CALADAN SEAL</text>
+        </svg>`,
+      harkonnen: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Brutalist Black-Sun Monolith Geometry -->
+          <polygon points="120,22 162,65 120,108 78,65" stroke-width="1.3" fill="rgba(45, 28, 15, 0.08)" />
+          <polygon points="120,35 149,65 120,95 91,65" stroke-width="0.9" />
+          <circle cx="120" cy="65" r="14" fill="currentColor" opacity="0.85" />
+          <path d="M54 65 H86 M154 65 H186" stroke-width="1" opacity="0.6" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">HOUSE HARKONNEN // GIEDI MONOLITH</text>
+        </svg>`,
+      corrino: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Padishah Imperial Interlocking Rings & Crown Spire -->
+          <circle cx="106" cy="65" r="28" stroke-width="1.2" />
+          <circle cx="134" cy="65" r="28" stroke-width="1.2" />
+          <polygon points="120,24 128,44 112,44" stroke-width="1.1" fill="rgba(158, 67, 11, 0.14)" />
+          <line x1="120" y1="24" x2="120" y2="104" stroke-width="0.8" opacity="0.55" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">IMPERIAL HOUSE CORRINO // KAITAIN</text>
+        </svg>`,
+      sardaukar: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Sardaukar Twin-Blade Legion Crest -->
+          <path d="M92 96 L142 28 L148 33 L98 100 Z" stroke-width="1.2" fill="rgba(124, 50, 6, 0.12)" />
+          <path d="M148 96 L98 28 L92 33 L142 100 Z" stroke-width="1.2" fill="rgba(124, 50, 6, 0.12)" />
+          <circle cx="120" cy="64" r="18" stroke-width="1.1" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">SARDAUKAR LEGION // SALUSA SECUNDUS</text>
+        </svg>`,
+      guild: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Spacing Guild Fold-Space Astrolabe -->
+          <ellipse cx="120" cy="64" rx="56" ry="20" stroke-width="1.1" />
+          <ellipse cx="120" cy="64" rx="20" ry="42" stroke-width="1.1" />
+          <circle cx="120" cy="64" r="8" fill="rgba(3, 105, 161, 0.25)" stroke-width="1.3" />
+          <line x1="48" y1="64" x2="192" y2="64" stroke-width="0.7" stroke-dasharray="2 2" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">SPACING GUILD // FOLD-SPACE ASTROLABE</text>
+        </svg>`,
+      benegesserit: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Bene Gesserit Voice Harmonic & Gom Jabbar -->
+          <path d="M44 64 Q72 26 96 64 T144 64 T196 64" stroke-width="1.3" />
+          <path d="M44 64 Q72 102 96 64 T144 64 T196 64" stroke-width="0.85" opacity="0.6" />
+          <line x1="120" y1="22" x2="120" y2="104" stroke-width="1.2" />
+          <circle cx="120" cy="64" r="5" fill="currentColor" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">BENE GESSERIT // THE VOICE HARMONIC</text>
+        </svg>`,
+      fremen: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Crysknife & Sietch Water-Ring -->
+          <path d="M120 22 C132 45 130 72 120 98 C110 72 108 45 120 22 Z" stroke-width="1.3" fill="rgba(158, 67, 11, 0.1)" />
+          <circle cx="120" cy="62" r="32" stroke-width="0.9" stroke-dasharray="4 3" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">SIETCH TABR // CRYSKNIFE &amp; WATER RING</text>
+        </svg>`,
+      sandworm: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Shai-Hulud Three-Lobed Maw Schematic -->
+          <circle cx="120" cy="64" r="38" stroke-width="1.3" />
+          <circle cx="120" cy="64" r="28" stroke-width="0.85" stroke-dasharray="2 2" />
+          <path d="M120 26 L120 64 M153 83 L120 64 M87 83 L120 64" stroke-width="1.3" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">SHAI-HULUD // MAW SEGMENTATION</text>
+        </svg>`,
+      holtzman: `
+        <svg viewBox="0 0 240 130" class="w-full h-full" fill="none" stroke="currentColor">
+          <rect x="8" y="8" width="224" height="114" stroke-width="0.75" opacity="0.35" />
+          <!-- Holtzman Shield & Stillsuit Blueprint -->
+          <polygon points="120,24 156,44 156,84 120,104 84,84 84,44" stroke-width="1.2" fill="rgba(3, 105, 161, 0.08)" />
+          <polygon points="120,36 144,50 144,78 120,92 96,78 96,50" stroke-width="0.85" />
+          <circle cx="120" cy="64" r="6" fill="currentColor" />
+          <text x="120" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="2.5" fill="currentColor" stroke="none" opacity="0.75">HOLTZMAN EFFECT // FIELD SCHEMATIC</text>
+        </svg>`
+    };
 
-    const WORLDS_DATA = [
+    /**
+     * =========================================================================
+     * 1. PLANETARY ATLAS DATA & INTERACTIVE RENDERER
+     * =========================================================================
+     */
+    const PLANETS_DATA = [
       {
         id: 'arrakis',
-        name: 'Arrakis (Dune)',
-        system: 'Canopus Star System',
-        classification: 'Hyper-Arid Desert World',
-        ruler: 'House Harkonnen / House Atreides / Fremen',
-        export: 'Spice Melange (Sole Source)',
+        name: 'Arrakis',
+        subtitle: 'Dune // The Desert Crucible',
+        starSystem: 'Canopus (Alpha Carinae)',
         gravity: '0.91 G',
-        hazardLevel: 98,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #fbbf24, #d97706 55%, #451a03 95%)',
-        ringColor: 'rgba(251, 191, 36, 0.35)',
-        summary: 'The third planet of Canopus is an unbroken expanse of ergs, salt pans, and rocky escarpments devoid of open bodies of water. Despite lethal temperatures and colossal sandworms, Arrakis is the geopolitical linchpin of human civilization because its sands produce the geriatric spice melange.',
-        keyFeatures: [
-          'Coriolis storms capable of scouring metal and flesh down to bone.',
-          'Deep desert basins patrolled by territorial sandworms (Shai-Hulud) up to 400 meters long.',
-          'Hidden subterranean Fremen sietches preserving vast moisture reservoirs for future terraforming.'
+        hazard: 'Extreme // Coriolis Storms & Sandworms',
+        ruler: 'House Atreides / House Harkonnen (10,191 A.G.)',
+        exportGoods: 'Spice Melange',
+        climate: 'Hyper-Arid Global Desert',
+        moons: 2,
+        axialTilt: '23.4°',
+        orbitColor: '#9e430b',
+        sealKey: 'fremen',
+        plateUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=900',
+        plateFallback: 'https://placehold.co/800x400/e2d0b5/7c3206?text=ARRAKIS+RECON+SECTOR',
+        plateCaption: 'PLATE 01 // WADI RUM ERG (ARRAKIS UNIT)',
+        summary: 'Known across the Imperium simply as Dune, Arrakis is a waterless wasteland of towering ergs, shield-wall escarpments, and polar ice caps. Despite its lethal climate, it is the single most valuable planet in humanity’s dominion—the sole natural source of the geriatric spice melange.',
+        notes: [
+          'Home to the Fremen, desert-hardened nomads who preserve moisture via closed-loop stillsuits.',
+          'Giant sandworms (Shai-Hulud) patrol the open desert and attack any rhythmic vibration, including Holtzman shields.',
+          'Possession of the Arrakis fiefdom can enrich a Great House beyond measure—or serve as an Imperial trap.'
         ]
       },
       {
         id: 'caladan',
         name: 'Caladan',
-        system: 'Delta Pavonis System',
-        classification: 'Oceanic & Temperate Biosphere',
+        subtitle: 'Oceanic Ancestral Fief',
+        starSystem: 'Delta Pavonis',
+        gravity: '0.98 G',
+        hazard: 'Low // Pelagic Monsoons',
         ruler: 'House Atreides (26 Generations)',
-        export: 'Pundi Rice, Wines, Naval & Air Tactics',
-        gravity: '1.00 G',
-        hazardLevel: 18,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #38bdf8, #0284c7 55%, #082f49 95%)',
-        ringColor: 'rgba(56, 189, 248, 0.35)',
-        summary: 'A lush, rain-swept world dominated by vast oceans, misty fjords, and fertile river deltas. For ten millennia, Caladan nurtured House Atreides’ tradition of honorable governance, close loyalty between rulers and citizens, and mastery of sea-and-air warfare.',
-        keyFeatures: [
-          'Abundant surface water and mild weather that contrast sharply with Arrakis.',
-          'Ancestral Castle Caladan perched above dramatic coastal cliffs.',
-          'Population famed for unwavering devotion to Duke Leto Atreides.'
+        exportGoods: 'Pundi Rice, Whale Fur, Wines',
+        climate: 'Temperate Global Ocean & Archipelagos',
+        moons: 1,
+        axialTilt: '14.2°',
+        orbitColor: '#0369a1',
+        sealKey: 'atreides',
+        plateUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Stadlandet_Norway.jpg?width=900',
+        plateFallback: 'https://placehold.co/800x400/d4dfe6/075985?text=CALADAN+COASTAL+SECTOR',
+        plateCaption: 'PLATE 02 // STADLANDET FJORDS (CALADAN UNIT)',
+        summary: 'A lush, storm-swept world of endless oceans, mist-shrouded fjords, and terraced rice paddies. For ten millennia, Caladan nurtured House Atreides, fostering an honorable maritime culture built on loyalty, air-and-sea power, and deep ecological abundance.',
+        notes: [
+          'Abundant surface water makes Caladan the exact ecological opposite of Arrakis.',
+          'Castle Caladan overlooks the Sea of Fog, serving as the ancestral seat of Duke Leto Atreides.',
+          'Relinquished by House Atreides in 10,191 A.G. upon receiving the Emperor’s mandate over Arrakis.'
         ]
       },
       {
         id: 'giedi-prime',
         name: 'Giedi Prime',
-        system: '36 Ophiuchi B',
-        classification: 'Industrialized & Ecologically Depleted',
+        subtitle: 'Industrial Hegemony World',
+        starSystem: '36 Ophiuchi B',
+        gravity: '1.12 G',
+        hazard: 'High // Petrochemical Smog & Black-Sun Radiation',
         ruler: 'House Harkonnen',
-        export: 'Heavy Manufacturing, Whale Fur, Synthetic Goods',
-        gravity: '1.08 G',
-        hazardLevel: 76,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #a8a29e, #44403c 55%, #0c0a09 95%)',
-        ringColor: 'rgba(168, 162, 158, 0.3)',
-        summary: 'Dimly lit by a low-output sun and shrouded in industrial smog, Giedi Prime reflects centuries of ruthless Harkonnen resource extraction. Its society operates through surveillance, gladiatorial spectacle, and absolute authoritarian control.',
-        keyFeatures: [
-          'Colossal brutalist megacities surrounded by stripped mining wastelands.',
-          'Gladiatorial arenas used to condition soldiers and terrorize subjects.',
-          'Industrial output rivals entire sectors of the Landsraad.'
+        exportGoods: 'Heavy Machinery, Whale Fur, Synthetic Textiles',
+        climate: 'Depleted Industrial Wasteland',
+        moons: 1,
+        axialTilt: '31.8°',
+        orbitColor: '#2d1c0f',
+        sealKey: 'harkonnen',
+        plateUrl: '',
+        plateFallback: '',
+        plateCaption: 'ARCHITECTURAL SURVEY // BARONY OF HARKO',
+        summary: 'Stripped of forests and oceans through centuries of ruthless strip-mining, Giedi Prime is a brutalist expanse of oil-slicked plains, colossal slag heaps, and monolithic fortress-cities ruled through fear and gladiatorial spectacle by Baron Vladimir Harkonnen.',
+        notes: [
+          'Lit by an infrared-heavy sun that drains outdoor scenes of color into stark monochrome.',
+          'Economy relies on slave labor, heavy manufacturing, and stockpiled spice reserves.',
+          'Seat of House Harkonnen’s centuries-long Kanly blood feud against House Atreides.'
         ]
       },
       {
         id: 'kaitain',
         name: 'Kaitain',
-        system: 'Alpha Piscium',
-        classification: 'Imperial Capital World',
-        ruler: 'House Corrino (Padishah Emperor)',
-        export: 'Imperial Law, Diplomacy, Ceremonial Splendor',
-        gravity: '0.98 G',
-        hazardLevel: 24,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #fde68a, #b45309 55%, #292524 95%)',
-        ringColor: 'rgba(253, 230, 138, 0.35)',
-        summary: 'Following the nuclear devastation of Salusa Secundus, House Corrino relocated the Golden Lion Throne to Kaitain. Engineered for orbital weather control and architectural grandeur, Kaitain hosts the Imperial Court and Landsraad assemblies.',
-        keyFeatures: [
-          'Monumental marble palaces and manicured gardens showcasing Imperial wealth.',
-          'Hub of diplomatic espionage among Great House envoys.',
-          'Protected by elite garrisons of the Emperor’s Sardaukar legions.'
-        ]
-      },
-      {
-        id: 'ix',
-        name: 'Ix',
-        system: 'Alkalurops System',
-        classification: 'Subterranean Technocratic World',
-        ruler: 'House Vernius',
-        export: 'No-Ships, Subspace Comms, Precision Machinery',
-        gravity: '1.02 G',
-        hazardLevel: 52,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #818cf8, #4338ca 55%, #1e1b4b 95%)',
-        ringColor: 'rgba(129, 140, 248, 0.35)',
-        summary: 'Named after the Roman numeral nine for its planetary orbit, Ix builds the most advanced mechanical devices in the Imperium inside vast cavern complexes, constantly skirting the religious boundaries of the Butlerian Jihad.',
-        keyFeatures: [
-          'Subsurface cities hollowed beneath pristine planetary surface ecosystems.',
-          'Primary supplier of Guild heighliner components and navigation consoles.',
-          'Frequently investigated by the Bene Gesserit and Landsraad for tech heresy.'
+        subtitle: 'Seat of the Golden Lion Throne',
+        starSystem: 'Alpha Piscium',
+        gravity: '1.00 G',
+        hazard: 'Political // Court Intrigue & Assassins',
+        ruler: 'House Corrino (Padishah Emperor Shaddam IV)',
+        exportGoods: 'Imperial Decrees, Luxury Arts, Diplomacy',
+        climate: 'Engineered Garden Temperate',
+        moons: 3,
+        axialTilt: '21.0°',
+        orbitColor: '#b45309',
+        sealKey: 'corrino',
+        plateUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tomba_Brion_02.jpg?width=900',
+        plateFallback: 'https://placehold.co/800x400/e2d0b5/592203?text=KAITAIN+IMPERIAL+COURT',
+        plateCaption: 'PLATE 04 // TOMBA BRION SANCTUARY (KAITAIN UNIT)',
+        summary: 'Following the atomic devastation of Salusa Secundus, House Corrino relocated the Imperial capital to Kaitain—a manicured world of marble colonnades, reflecting pools, and gilded ceremonial courts where Landsraad envoys jockey for favor.',
+        notes: [
+          'Weather-control satellites maintain perpetual spring across the Imperial capital.',
+          'Beneath its serene geometric architecture, Kaitain is a viper’s nest of Bene Gesserit and Landsraad espionage.',
+          'Houses the Imperial Court of Padishah Emperor Shaddam IV.'
         ]
       },
       {
         id: 'salusa-secundus',
         name: 'Salusa Secundus',
-        system: 'Gamma Waiping',
-        classification: 'Irradiated Prison & Training World',
+        subtitle: 'Irradiated Prison & Training World',
+        starSystem: 'Gamma Waiping',
+        gravity: '1.08 G',
+        hazard: 'Severe // Atomic Fallout & Hostile Fauna',
         ruler: 'House Corrino (Imperial Crown Fief)',
-        export: 'Sardaukar Warrior-Fanatics',
-        gravity: '1.12 G',
-        hazardLevel: 94,
-        orbGradient: 'radial-gradient(circle at 30% 30%, #f87171, #991b1b 55%, #1c1917 95%)',
-        ringColor: 'rgba(248, 113, 113, 0.35)',
-        summary: 'Once the vibrant seat of House Corrino, Salusa Secundus was reduced to a toxic, storm-lashed wasteland during an ancient renegade atomic strike. The Emperor repurposed its brutal climate into a secret crucible that forges the feared Sardaukar.',
-        keyFeatures: [
-          'Extreme survival mortality rates breed unmatched military ferocity.',
-          'Official designation as an Imperial prison masks its role as a military academy.',
-          'Parallels Arrakis in proving that harsh environments forge resilient warriors.'
+        exportGoods: 'Sardaukar Warrior Legions',
+        climate: 'Scorched Radioactive Badlands',
+        moons: 2,
+        axialTilt: '27.6°',
+        orbitColor: '#7c3206',
+        sealKey: 'sardaukar',
+        plateUrl: '',
+        plateFallback: '',
+        plateCaption: 'IMPERIAL RESTRICTED DOSSIER // GAMMA WAIPING',
+        summary: 'Once the vibrant seat of House Corrino, Salusa Secundus was reduced to a glassed, radioactive wasteland during an ancient renegade atomic strike. The Emperor repurposed the scarred planet into a secret crucible that forges the feared Sardaukar terror troops.',
+        notes: [
+          'Extreme survival mortality rates breed unmatched fanaticism and lethal close-quarters skill.',
+          'Official designation as an Imperial prison masks its true purpose as a military breeding ground.',
+          'Parallels Arrakis in proving that harsh environments forge the deadliest warriors.'
+        ]
+      },
+      {
+        id: 'ix',
+        name: 'Ix',
+        subtitle: 'Subterranean Techno-Guild Confederation',
+        starSystem: 'Alkalurops',
+        gravity: '0.96 G',
+        hazard: 'Moderate // Butlerian Scrutiny',
+        ruler: 'House Vernius & Ixian Technocracy',
+        exportGoods: 'No-Ships, Heighliner Drives, Navigation Instruments',
+        climate: 'Subterranean Cavern Megacities',
+        moons: 1,
+        axialTilt: '18.5°',
+        orbitColor: '#075985',
+        sealKey: 'guild',
+        plateUrl: '',
+        plateFallback: '',
+        plateCaption: 'TECHNICAL SCHEMATIC // IXIAN CAVERN FOUNDRIES',
+        summary: 'Named after the Roman numeral for the ninth planet of Alkalurops, Ix is the foremost industrial and scientific innovator in the Imperium—constantly skirting the edge of the Butlerian Jihad’s ban on thinking machines inside vast subterranean manufactories.',
+        notes: [
+          'Constructs the colossal Heighliner starships operated by the Spacing Guild.',
+          'Maintains close diplomatic and technological ties with House Atreides.',
+          'Its engineers continually push the legal limits of mechanical calculation.'
         ]
       }
     ];
 
-    const CODEX_DATA = [
-      {
-        id: 'house-atreides',
-        title: 'House Atreides',
-        category: 'houses',
-        tag: 'Great House // Hawk Emblem',
-        summary: 'An ancient noble lineage tracing its heritage to classical Earth, renowned for principled leadership, loyalty, and rising influence in the Landsraad.',
-        details: 'Led by Duke Leto Atreides, House Atreides gained immense political prestige through fair governance on Caladan and the cultivation of elite military commanders like Duncan Idaho and Gurney Halleck. Their growing popularity alarmed Emperor Shaddam IV, prompting the fatal assignment of Arrakis as a planetary fief.'
-      },
-      {
-        id: 'house-harkonnen',
-        title: 'House Harkonnen',
-        category: 'houses',
-        tag: 'Great House // Griffin Emblem',
-        summary: 'Wealthy, ruthless industrial magnates who held the lucrative spice-mining contract on Arrakis for eighty years prior to the Atreides takeover.',
-        details: 'Guided by Baron Vladimir Harkonnen’s cunning and cruelty, the family amassed staggering reserves of melange and Solaris through brutal exploitation of Arrakis. Their centuries-old blood feud (kanly) with House Atreides forms the central political spark of the Arrakis crisis.'
-      },
-      {
-        id: 'bene-gesserit',
-        title: 'The Bene Gesserit Sisterhood',
-        category: 'orders',
-        tag: 'Esoteric Matriarchal Order',
-        summary: 'A secretive, exclusively female order mastering hyper-awareness, body chemistry, Voice modulation, and multi-generational genetic planning.',
-        details: 'Operating as Truthsayers, advisors, and consorts across every Great House, the Sisterhood subtly steers human history toward stability. Through their Missionaria Protectiva, they seed tailored religious legends on primitive worlds—including Arrakis—to protect future Sisters.'
-      },
-      {
-        id: 'spacing-guild',
-        title: 'The Spacing Guild',
-        category: 'orders',
-        tag: 'Interstellar Transport Monopoly',
-        summary: 'The neutral organization holding an absolute monopoly on faster-than-light travel via massive heighliner vessels and spice-mutated Navigators.',
-        details: 'Because thinking machines are forbidden, Guild Navigators immerse themselves in concentrated melange gas to gain limited prescience, peering slightly into the future to chart safe paths through folded space without colliding with celestial bodies.'
-      },
-      {
-        id: 'fremen',
-        title: 'The Fremen of Arrakis',
-        category: 'ecology',
-        tag: 'Indigenous Desert Society',
-        summary: 'Hardened desert dwellers organized into autonomous sietch communities, possessing unmatched guerrilla warfare skills and water-discipline.',
-        details: 'Long underestimated by Imperial census takers as scattered nomads, millions of Fremen inhabit the deep southern latitudes. Guided by ecological visions of transforming Arrakis into a green paradise, they ride giant sandworms and wield sacred crysknives ground from worm teeth.'
-      },
-      {
-        id: 'shai-hulud',
-        title: 'Sandworms (Shai-Hulud)',
-        category: 'ecology',
-        tag: 'Apex Desert Megafauna',
-        summary: 'Colossal, fiercely territorial desert leviathans revered as divine embodiments of the desert by the Fremen and central to spice creation.',
-        details: 'Sandworms are drawn to rhythmic vibrations on open sand and fatally poisoned by water. Their larval stage, the sandtrout, encapsulates free water beneath the crust; metabolic reactions in this cycle produce pre-spice masses that erupt to the surface and bake into melange.'
-      },
-      {
-        id: 'mentats',
-        title: 'Order of Mentats',
-        category: 'orders',
-        tag: 'Human Computers',
-        summary: 'Specially conditioned logicians trained from childhood to absorb vast datasets, detect subtle patterns, and compute probabilities without machines.',
-        details: 'Developed after the Butlerian Jihad banned electronic computers, Mentats serve Great Houses as master strategists and spymasters. Many amplify their cognitive speed with sapho juice, which stains their lips a distinctive ruby red.'
-      },
-      {
-        id: 'stillsuit',
-        title: 'Fremen Stillsuit',
-        category: 'tech',
-        tag: 'Closed-Loop Survival Gear',
-        summary: 'A full-body micro-sandwich garment engineered to reclaim and filter body moisture from sweat, breath, and waste.',
-        details: 'Powered by the wearer’s own physical movement—heel pumps and breathing motion—a properly fitted Fremen stillsuit limits total daily water loss to less than a thimbleful even in scorching equatorial heat.'
-      },
-      {
-        id: 'holtzman-shield',
-        title: 'Holtzman Body Shield',
-        category: 'tech',
-        tag: 'Kinetic Defense Field',
-        summary: 'A personal energy barrier generated by the Holtzman effect that blocks fast-moving objects while permitting slow-moving blades to penetrate.',
-        details: 'Shields reshaped Imperial combat into an art of measured feints and slow lethal thrusts. On Arrakis, however, activating a Holtzman shield in the open desert drives nearby sandworms into a destructive frenzy.'
+    let activePlanetId = PLANETS_DATA[0].id;
+
+    function drawOrbitalAstrolabe(planet) {
+      const canvas = document.getElementById('orbital-astrolabe-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      const rect = canvas.getBoundingClientRect();
+      const width = Math.max(rect.width, 160);
+      const height = Math.max(rect.height, 120);
+
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+      ctx.scale(dpr, dpr);
+
+      const cx = width * 0.5;
+      const cy = height * 0.52;
+      const baseR = Math.min(width, height) * 0.22;
+
+      ctx.clearRect(0, 0, width, height);
+
+      // Outer survey crosshair
+      ctx.strokeStyle = 'rgba(45, 28, 15, 0.16)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(12, cy);
+      ctx.lineTo(width - 12, cy);
+      ctx.moveTo(cx, 12);
+      ctx.lineTo(cx, height - 12);
+      ctx.stroke();
+
+      // Elliptical orbital tracks
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(-0.26);
+      ctx.strokeStyle = 'rgba(158, 67, 11, 0.35)';
+      ctx.setLineDash([3, 3]);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, baseR * 2.1, baseR * 0.78, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Moons along orbit
+      for (let m = 0; m < planet.moons; m++) {
+        const angle = 0.65 + m * 2.3;
+        const mx = Math.cos(angle) * baseR * 2.1;
+        const my = Math.sin(angle) * baseR * 0.78;
+        ctx.fillStyle = '#2d1c0f';
+        ctx.beginPath();
+        ctx.arc(mx, my, 3.2, 0, Math.PI * 2);
+        ctx.fill();
       }
-    ];
+      ctx.restore();
 
-    const FACTIONS_MATRIX = [
-      {
-        id: 'corrino',
-        name: 'House Corrino (The Golden Lion Throne)',
-        role: 'Executive Sovereign',
-        share: 'Controls the Sardaukar & Majority CHOAM Shares',
-        leverage: 'Commands the ferocious Sardaukar army and holds sovereign authority to grant or revoke planetary fiefdoms.',
-        vulnerability: 'Fears a united coalition of Landsraad Great Houses, which collectively outnumber Imperial forces if provoked openly.',
-        allies: 'Temporarily conspires in secret with House Harkonnen to eliminate the rising threat of House Atreides.'
-      },
-      {
-        id: 'landsraad',
-        name: 'The Landsraad (Assembly of Great Houses)',
-        role: 'Aristocratic Balance',
-        share: 'Collective Planetary Governance & Family Atomics',
-        leverage: 'Bound by the Great Convention, the Houses maintain mutual defense treaties and deter unilateral Imperial tyranny.',
-        vulnerability: 'Fractured by ancient blood feuds (kanly), economic rivalry, and dependence on Guild transport.',
-        allies: 'Rallies behind charismatic reformers like Duke Leto Atreides when Imperial overreach becomes visible.'
-      },
-      {
-        id: 'guild-choam',
-        name: 'Spacing Guild & CHOAM Cartel',
-        role: 'Economic & Logistical Spine',
-        share: '100% Interstellar Transit & Galactic Commerce',
-        leverage: 'Can strand any planet or army simply by refusing heighliner transport, effectively isolating rebellious factions.',
-        vulnerability: 'Totally addicted to and dependent upon uninterrupted spice melange exports from Arrakis.',
-        allies: 'Maintains strict political neutrality—until someone threatens to destroy the spice cycle itself.'
-      },
-      {
-        id: 'bene-gesserit-matrix',
-        name: 'The Bene Gesserit & Bene Tleilax',
-        role: 'Shadow Architects',
-        share: 'Genetic Engineering, Espionage & Conditioning',
-        leverage: 'Shapes dynastic marriages, detects deception through Truthsense, and manipulates planetary religions.',
-        vulnerability: 'Operates from the shadows; direct public exposure of their breeding program would trigger a Landsraad crusade.',
-        allies: 'Plays every major house simultaneously while guarding long-term human survival.'
-      }
-    ];
+      // Planetary sphere with terminator shadow
+      const sphereGrad = ctx.createRadialGradient(
+        cx - baseR * 0.35,
+        cy - baseR * 0.35,
+        baseR * 0.15,
+        cx,
+        cy,
+        baseR
+      );
+      sphereGrad.addColorStop(0, '#fbf6ed');
+      sphereGrad.addColorStop(0.45, planet.orbitColor);
+      sphereGrad.addColorStop(1, '#1c1108');
 
-    const TIMELINE_DATA = [
-      {
-        era: 'c. 200 – 108 B.G.',
-        title: 'The Butlerian Jihad & The Great Convention',
-        badge: 'PRE-GUILD ERA',
-        description: 'Humanity wages a generational crusade against thinking machines and machine-dependent rulers. Victory establishes the foundational commandment forbidding artificial minds, spurring the rise of Mentats, the Bene Gesserit, and strict prohibitions against nuclear weapons on human targets.'
-      },
-      {
-        era: '0 A.G.',
-        title: 'Founding of the Spacing Guild & CHOAM',
-        badge: 'CALENDAR RESET',
-        description: 'Discovery of melange-enhanced prescient navigation enables safe faster-than-light spacefolding. The Spacing Guild claims a total transport monopoly, CHOAM organizes interstellar trade, and House Corrino consolidates the Padishah Imperium.'
-      },
-      {
-        era: '10,191 A.G.',
-        title: 'The Arrakis Fief Transfer',
-        badge: 'THE CRISIS BEGINS',
-        description: 'Emperor Shaddam IV strips House Harkonnen of its lucrative stewardship over Arrakis and awards the desert planet to House Atreides—orchestrating a trap to destroy Duke Leto with covert Sardaukar assistance.'
-      },
-      {
-        era: '10,193 A.G.',
-        title: 'The Desert Uprising & Ascension of Muad’Dib',
-        badge: 'IMPERIAL UPHEAVAL',
-        description: 'Surviving the Harkonnen-Sardaukar betrayal, Paul Atreides and Lady Jessica unite the Fremen tribes. Harnessing sandworms, atomics, and leverage over the spice cycle, Paul topples Emperor Shaddam IV and claims the throne.'
-      },
-      {
-        era: '13,724 A.G.',
-        title: 'The God Emperor & The Golden Path',
-        badge: 'DEEP FUTURE',
-        description: 'To save humanity from stagnation and prescient extinction, Leto II merges with sandtrout biology and rules for 3,500 years, enforcing an enforced peace that builds an unstoppable human urge to expand.'
-      },
-      {
-        era: '15,229+ A.G.',
-        title: 'The Great Scattering',
-        badge: 'UNBOUND HORIZON',
-        description: 'Following the end of Leto II’s reign, trillions of humans surge outward into uncharted galaxies carrying new technologies—ensuring humanity can never again be centralized or extinguished by a single threat.'
-      }
-    ];
+      ctx.fillStyle = sphereGrad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, baseR, 0, Math.PI * 2);
+      ctx.fill();
 
-    /**
-     * =========================================================================
-     * 2. INTERACTIVE UI RENDERERS
-     * =========================================================================
-     */
+      ctx.strokeStyle = 'rgba(28, 17, 8, 0.55)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
 
-    let activePlanetId = 'arrakis';
-    let activeCodexCategory = 'all';
-    let codexSearchQuery = '';
-    let activeFactionId = 'corrino';
+      // Telemetry corner labels
+      ctx.fillStyle = 'rgba(45, 28, 15, 0.72)';
+      ctx.font = '9px "JetBrains Mono", monospace';
+      ctx.fillText(`TILT ${planet.axialTilt}`, 10, 16);
+      ctx.fillText(`MOONS: 0${planet.moons}`, 10, height - 10);
+    }
 
-    // Render Planetary Atlas Tabs & Active Planet Card
     function renderAtlas() {
-      const tabsContainer = document.getElementById('planet-tabs');
-      const displayContainer = document.getElementById('planet-display');
-      if (!tabsContainer || !displayContainer) return;
+      const tabsEl = document.getElementById('planet-tabs');
+      const displayEl = document.getElementById('planet-display');
+      if (!tabsEl || !displayEl) return;
 
-      tabsContainer.innerHTML = WORLDS_DATA.map(planet => {
+      // Render selector tabs
+      tabsEl.innerHTML = PLANETS_DATA.map(planet => {
         const isActive = planet.id === activePlanetId;
         return `
           <button
-            onclick="selectPlanet('${planet.id}')"
+            type="button"
             role="tab"
             aria-selected="${isActive}"
-            class="px-4 py-2.5 rounded-sm font-display text-[10px] tracking-[0.22em] uppercase transition-all duration-300 cursor-pointer ${
+            data-planet-id="${planet.id}"
+            class="planet-tab-btn px-4 py-2.5 rounded-sm font-display text-[11px] uppercase tracking-[0.2em] transition-all cursor-pointer ${
               isActive
-                ? 'bg-obsidian-950 text-sand-100 font-semibold shadow-md'
-                : 'glass-panel text-obsidian-800 font-medium hover:text-obsidian-950 hover:border-spice-500/50'
+                ? 'bg-obsidian-950 text-sand-100 font-semibold shadow-sm'
+                : 'bg-[#fbf6ed] text-obsidian-800 font-medium border border-obsidian-950/15 hover:border-spice-500/50'
             }"
           >
             ${planet.name}
@@ -1438,73 +1029,118 @@
         `;
       }).join('');
 
-      const current = WORLDS_DATA.find(p => p.id === activePlanetId) || WORLDS_DATA[0];
+      tabsEl.querySelectorAll('.planet-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activePlanetId = btn.getAttribute('data-planet-id');
+          renderAtlas();
+        });
+      });
 
-      displayContainer.innerHTML = `
-        <div class="grid lg:grid-cols-12 gap-8 items-center">
-          <!-- Visual Planet Sphere Representation -->
-          <div class="lg:col-span-4 flex flex-col items-center justify-center py-4">
-            <div class="relative w-44 h-44 sm:w-52 sm:h-52 flex items-center justify-center">
-              <!-- Orbital Ring -->
-              <div class="absolute inset-0 rounded-full border border-dashed animate-eclipse-slow" style="border-color: rgba(158, 67, 11, 0.35);"></div>
-              <div class="absolute inset-3 rounded-full border" style="border-color: rgba(45, 28, 15, 0.16);"></div>
-              <!-- Planet Sphere -->
-              <div
-                class="planet-orb w-32 h-32 sm:w-36 sm:h-36 rounded-full shadow-xl"
-                style="background: ${current.orbGradient}; box-shadow: 0 12px 35px ${current.ringColor};"
-              ></div>
-            </div>
-            <span class="font-mono text-[10px] uppercase tracking-[0.28em] text-obsidian-700 mt-5">
-              ${current.system}
-            </span>
-          </div>
+      const planet = PLANETS_DATA.find(p => p.id === activePlanetId) || PLANETS_DATA[0];
+      const sealMarkup = PRODUCTION_SEALS[planet.sealKey] || PRODUCTION_SEALS.atreides;
 
-          <!-- Planet Lore & Telemetry -->
-          <div class="lg:col-span-8 space-y-6">
-            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-obsidian-950/12 pb-4">
-              <div>
-                <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[0.2em] uppercase text-obsidian-950">${current.name}</h3>
-                <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-spice-500 font-semibold mt-1.5">${current.classification}</p>
+      const visualPlateHtml = planet.plateUrl
+        ? `
+          <figure class="rounded-sm overflow-hidden border border-obsidian-950/20 bg-sand-200/75">
+            <div class="relative h-48 sm:h-52 overflow-hidden">
+              <img
+                src="${planet.plateUrl}"
+                onerror="this.onerror=null;this.src='${planet.plateFallback}';"
+                alt="${planet.name} surface reconnaissance plate"
+                class="w-full h-full object-cover cinema-plate-img"
+              />
+              <div class="pointer-events-none absolute inset-0 border border-sand-100/25 m-2.5 flex items-end justify-between p-2">
+                <span class="font-mono text-[8px] tracking-[0.22em] text-sand-100 bg-obsidian-950/80 px-2 py-0.5 uppercase">
+                  ${planet.starSystem}
+                </span>
               </div>
-              <div class="text-right">
-                <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-obsidian-700 block">Biosphere Hazard</span>
-                <div class="flex items-center gap-2.5 mt-1.5">
-                  <div class="w-24 h-1.5 bg-sand-200 overflow-hidden border border-obsidian-950/15">
-                    <div class="h-full bg-gradient-to-r from-spice-600 to-spice-400" style="width: ${current.hazardLevel}%"></div>
-                  </div>
-                  <span class="font-mono text-xs font-semibold text-obsidian-900">${current.hazardLevel}%</span>
+            </div>
+            <figcaption class="px-3 py-1.5 bg-obsidian-950 text-sand-100 font-mono text-[9px] tracking-[0.18em] uppercase truncate">
+              ${planet.plateCaption}
+            </figcaption>
+          </figure>
+        `
+        : `
+          <div class="rounded-sm border border-obsidian-950/20 bg-sand-200/65 p-4 flex flex-col justify-between">
+            <div class="h-40 text-obsidian-900">
+              ${sealMarkup}
+            </div>
+            <div class="mt-2 pt-2 border-t border-obsidian-950/12 font-mono text-[9px] tracking-[0.18em] uppercase text-spice-600 text-center">
+              ${planet.plateCaption}
+            </div>
+          </div>
+        `;
+
+      displayEl.innerHTML = `
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Visual & Telemetry Column -->
+          <div class="lg:col-span-5 space-y-4 min-w-0">
+            ${visualPlateHtml}
+
+            <!-- Live Orbital Astrolabe & Telemetry Box -->
+            <div class="grid grid-cols-12 gap-3 items-center p-3.5 rounded-sm bg-sand-200/70 border border-obsidian-950/12">
+              <div class="col-span-6 h-28">
+                <canvas id="orbital-astrolabe-canvas" class="w-full h-full block"></canvas>
+              </div>
+              <div class="col-span-6 space-y-2.5 min-w-0">
+                <div>
+                  <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Primary Star</span>
+                  <span class="font-mono text-xs font-medium text-obsidian-950 break-words block">${planet.starSystem}</span>
+                </div>
+                <div>
+                  <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Surface Gravity</span>
+                  <span class="font-mono text-xs font-semibold text-spice-600 block">${planet.gravity}</span>
+                </div>
+                <div>
+                  <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Biosphere</span>
+                  <span class="font-mono text-[11px] text-obsidian-900 break-words block">${planet.climate}</span>
                 </div>
               </div>
             </div>
+          </div>
+
+          <!-- Right Editorial & Strategic Breakdown Column -->
+          <div class="lg:col-span-7 space-y-6 min-w-0">
+            <div class="border-b border-obsidian-950/12 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h3 class="font-display text-2xl sm:text-3xl font-medium tracking-[0.22em] uppercase text-obsidian-950 break-words">
+                  ${planet.name}
+                </h3>
+                <span class="px-2.5 py-1 rounded-sm bg-spice-500/12 border border-spice-500/35 font-mono text-[10px] font-semibold tracking-[0.18em] uppercase text-spice-600">
+                  ${planet.hazard}
+                </span>
+              </div>
+              <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-spice-600 mt-1.5">
+                ${planet.subtitle}
+              </p>
+            </div>
 
             <p class="text-sm sm:text-base text-obsidian-800 font-normal leading-relaxed">
-              ${current.summary}
+              ${planet.summary}
             </p>
 
-            <!-- Telemetry Badges -->
-            <div class="grid sm:grid-cols-3 gap-3">
-              <div class="p-3.5 rounded-sm bg-sand-200/75 border border-obsidian-950/10">
-                <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Ruling Power</span>
-                <span class="text-xs sm:text-sm font-semibold text-obsidian-950 mt-1.5 block">${current.ruler}</span>
+            <!-- Ruling Power & Exports Grid -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/12 min-w-0">
+                <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-obsidian-700 block">Ruling Power</span>
+                <span class="font-sans text-sm font-semibold text-obsidian-950 mt-1 block break-words">${planet.ruler}</span>
               </div>
-              <div class="p-3.5 rounded-sm bg-sand-200/75 border border-obsidian-950/10">
-                <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Primary Export</span>
-                <span class="text-xs sm:text-sm font-semibold text-spice-600 mt-1.5 block">${current.export}</span>
-              </div>
-              <div class="p-3.5 rounded-sm bg-sand-200/75 border border-obsidian-950/10">
-                <span class="font-mono text-[9px] uppercase tracking-[0.2em] text-obsidian-700 block">Surface Gravity</span>
-                <span class="text-xs sm:text-sm font-semibold text-obsidian-950 mt-1.5 block">${current.gravity}</span>
+              <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/12 min-w-0">
+                <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-obsidian-700 block">Primary Exports</span>
+                <span class="font-sans text-sm font-semibold text-spice-600 mt-1 block break-words">${planet.exportGoods}</span>
               </div>
             </div>
 
-            <!-- Planetary Highlights -->
-            <div class="pt-1">
-              <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-obsidian-700 block mb-2.5">Archival Field Notes //</span>
-              <ul class="space-y-2">
-                ${current.keyFeatures.map(feat => `
-                  <li class="flex items-start gap-3 text-xs sm:text-sm text-obsidian-800 font-normal">
-                    <span class="text-spice-500 text-[10px] mt-1">&#9670;</span>
-                    <span>${feat}</span>
+            <!-- Archival Field Notes -->
+            <div>
+              <h4 class="font-mono text-[10px] uppercase tracking-[0.24em] text-obsidian-700 mb-3">
+                Archival Field Notes //
+              </h4>
+              <ul class="space-y-2.5">
+                ${planet.notes.map(note => `
+                  <li class="flex items-start gap-3 text-sm text-obsidian-800 leading-relaxed">
+                    <span class="text-spice-500 font-bold mt-0.5">&diams;</span>
+                    <span class="min-w-0 break-words">${note}</span>
                   </li>
                 `).join('')}
               </ul>
@@ -1512,78 +1148,164 @@
           </div>
         </div>
       `;
+
+      drawOrbitalAstrolabe(planet);
     }
 
-    function selectPlanet(planetId) {
-      activePlanetId = planetId;
-      renderAtlas();
-    }
-
-    // Render Lore Codex Cards
-    function renderCodex() {
-      const grid = document.getElementById('codex-grid');
-      const emptyState = document.getElementById('codex-empty');
-      if (!grid || !emptyState) return;
-
-      const filtered = CODEX_DATA.filter(item => {
-        const matchesCat = activeCodexCategory === 'all' || item.category === activeCodexCategory;
-        const q = codexSearchQuery.trim().toLowerCase();
-        const matchesQuery =
-          !q ||
-          item.title.toLowerCase().includes(q) ||
-          item.tag.toLowerCase().includes(q) ||
-          item.summary.toLowerCase().includes(q) ||
-          item.details.toLowerCase().includes(q);
-        return matchesCat && matchesQuery;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState.classList.remove('hidden');
-        return;
+    /**
+     * =========================================================================
+     * 2. IMPERIAL LORE CODEX DATA & SEARCHABLE ENCYCLOPEDIA
+     * =========================================================================
+     */
+    const CODEX_DATA = [
+      {
+        id: 'house-atreides',
+        title: 'House Atreides',
+        category: 'houses',
+        categoryLabel: 'Great House',
+        classification: 'Landsraad Major',
+        sealKey: 'atreides',
+        excerpt: 'Noble rulers of oceanic Caladan whose popular standing among the Landsraad threatens Emperor Shaddam IV.',
+        details: 'Tracing their lineage to ancient Greece on Old Terra, House Atreides governs through loyalty, fairness, and disciplined military excellence rather than terror. Led by Duke Leto Atreides, Lady Jessica, and young Paul Atreides, the House accepts the stewardship of Arrakis knowing it is a trap laid by the Emperor and Baron Harkonnen.',
+        motto: '“Here I am, here I remain.”'
+      },
+      {
+        id: 'house-harkonnen',
+        title: 'House Harkonnen',
+        category: 'houses',
+        categoryLabel: 'Great House',
+        classification: 'Industrial Barony',
+        sealKey: 'harkonnen',
+        excerpt: 'Ruthless industrial magnates of Giedi Prime who grew immensely wealthy harvesting spice on Arrakis for eighty years.',
+        details: 'Governed by the calculating Baron Vladimir Harkonnen and his brutal nephews Glossu Rabban and Feyd-Rautha, House Harkonnen views governance as pure extraction. Their ancient blood feud (Kanly) with House Atreides culminates in the treacherous night assault on Arrakeen.',
+        motto: '“My desert. My Arrakis. My Dune.”'
+      },
+      {
+        id: 'house-corrino',
+        title: 'House Corrino & Sardaukar',
+        category: 'houses',
+        categoryLabel: 'Imperial Dynasty',
+        classification: 'Golden Lion Throne',
+        sealKey: 'corrino',
+        excerpt: 'The ruling dynasty of the Known Universe for ten millennia, backed by the fanatical Sardaukar legions.',
+        details: 'Since the Battle of Corrin ended the Butlerian Jihad, House Corrino has occupied the Golden Lion Throne. Padishah Emperor Shaddam IV maintains supremacy by playing Great Houses against one another and deploying his covert Sardaukar shock troops—warriors hardened on the prison world Salusa Secundus.',
+        motto: '“The Padishah Emperor commands; the Landsraad obeys.”'
+      },
+      {
+        id: 'bene-gesserit',
+        title: 'Bene Gesserit Sisterhood',
+        category: 'orders',
+        categoryLabel: 'Esoteric Order',
+        classification: 'Shadow Matriarchy',
+        sealKey: 'benegesserit',
+        excerpt: 'An ancient sisterhood of political advisors, truthsayers, and genetic architects shaping humanity’s bloodlines.',
+        details: 'Through rigorous prana-bindu nerve and muscle control, Bene Gesserit sisters master “The Voice”—an vocal modulation capable of compelling instant obedience. Across ninety generations, their secret breeding program seeks to produce the Kwisatz Haderach, a male Reverend Mother able to bridge space and time.',
+        motto: '“I must not fear. Fear is the mind-killer.”'
+      },
+      {
+        id: 'spacing-guild',
+        title: 'The Spacing Guild',
+        category: 'orders',
+        categoryLabel: 'Transport Monopoly',
+        classification: 'Fold-Space Cartel',
+        sealKey: 'guild',
+        excerpt: 'Holder of an absolute monopoly over interstellar travel, relying on mutated Navigators immersed in spice gas.',
+        details: 'By saturating themselves in melange vapor inside pressurized tanks, Guild Navigators attain limited prescience—allowing them to plot safe fold-space trajectories for colossal Heighliner starships without using forbidden computers. Because they depend entirely on spice, the Guild is secretly hostage to whoever controls Arrakis.',
+        motto: '“The spice must flow.”'
+      },
+      {
+        id: 'mentats',
+        title: 'Order of Mentats',
+        category: 'orders',
+        categoryLabel: 'Cognitive Order',
+        classification: 'Human Computers',
+        sealKey: 'guild',
+        excerpt: 'Scholars conditioned from childhood to perform superhuman logical computation, probability analysis, and memory recall.',
+        details: 'Created after the Butlerian Jihad outlawed thinking machines, Mentats like Thufir Hawat and Piter de Vries serve Great Houses as master strategists and spymasters. Many stain their lips crimson by drinking juice extracted from the sapho root of Ecaz to amplify mental velocity.',
+        motto: '“It is by will alone I set my mind in motion.”'
+      },
+      {
+        id: 'fremen-culture',
+        title: 'The Fremen of Arrakis',
+        category: 'ecology',
+        categoryLabel: 'Desert Civilization',
+        classification: 'Sietch Tribes',
+        sealKey: 'fremen',
+        excerpt: 'Fierce, blue-eyed desert dwellers who number in the millions across the deep southern ergs of Arrakis.',
+        details: 'Underestimated by Imperial census takers as scattered scavengers, the Fremen are an organized, deeply spiritual warrior society living in hidden rock caverns (sietches). Water is their sacred currency, and their secret dream—guided by Imperial Planetologist Liet-Kynes—is to terraform Arrakis into a green paradise.',
+        motto: '“Bless the Maker and His water.”'
+      },
+      {
+        id: 'shai-hulud',
+        title: 'Shai-Hulud (Sandworms)',
+        category: 'ecology',
+        categoryLabel: 'Apex Megafauna',
+        classification: 'Spice Cycle Engine',
+        sealKey: 'sandworm',
+        excerpt: 'Colossal subterranean leviathans reaching over 400 meters in length, revered by the Fremen as embodiments of the divine.',
+        details: 'Sandworms are territorial apex organisms drawn to any rhythmic vibration across the sands. Their larval sandtrout stage sequesters Arrakis’s free water underground, creating the arid biosphere while generating pre-spice masses that erupt into melange blows—and producing the oxygen breathed across the planet.',
+        motto: '“Walk without rhythm, and you won’t attract the worm.”'
+      },
+      {
+        id: 'holtzman-shields',
+        title: 'Holtzman Shields & Lasguns',
+        category: 'tech',
+        categoryLabel: 'Warfare Tech',
+        classification: 'Defensive Field',
+        sealKey: 'holtzman',
+        excerpt: 'Personal kinetic force-fields that block fast-moving projectiles while permitting slow-moving blades to penetrate.',
+        details: 'Powered by the subatomic Holtzman effect, body shields have transformed Imperial warfare into an art of close-quarters fencing where the defender’s momentum is turned against them. Firing a continuous-wave lasgun beam at an active shield triggers an unpredictable pseudo-atomic explosion fatal to both attacker and target.',
+        motto: '“The slow blade penetrates the shield.”'
+      },
+      {
+        id: 'stillsuits-thumpers',
+        title: 'Stillsuits & Sand Thumpers',
+        category: 'tech',
+        categoryLabel: 'Survival Engineering',
+        classification: 'Fremen Gear',
+        sealKey: 'fremen',
+        excerpt: 'Masterworks of desert survival engineering designed to reclaim body moisture and summon sandworms across the erg.',
+        details: 'A Fremen-crafted stillsuit is a micro-sandwich fabric powered by the wearer’s walking and breathing motions; it recycles sweat and breath into potable water stored in catchpockets, limiting daily moisture loss to less than a thimbleful. Paired with spring-driven thumpers and maker hooks, Fremen ride Shai-Hulud across the deep desert.',
+        motto: '“A person’s flesh is his own; the water belongs to the tribe.”'
       }
+    ];
 
-      emptyState.classList.add('hidden');
-      grid.innerHTML = filtered.map(item => `
-        <article
-          onclick="openCodexModal('${item.id}')"
-          class="glass-panel glass-panel-hover film-frame rounded-sm p-6 flex flex-col justify-between cursor-pointer group"
-        >
-          <div>
-            <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-spice-500 font-semibold block">
-              ${item.tag}
-            </span>
-            <h3 class="font-display text-base sm:text-lg font-semibold tracking-[0.14em] uppercase text-obsidian-950 mt-2 group-hover:text-spice-600 transition-colors">
-              ${item.title}
-            </h3>
-            <p class="text-sm text-obsidian-800 font-normal mt-3 leading-relaxed">
-              ${item.summary}
-            </p>
-          </div>
+    let activeCodexCategory = 'all';
+    let codexSearchQuery = '';
 
-          <div class="mt-6 pt-4 border-t border-obsidian-950/10 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-spice-600 font-semibold">
-            <span>Open Dossier</span>
-            <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
-          </div>
-        </article>
-      `).join('');
-    }
-
-    function openCodexModal(id) {
-      const item = CODEX_DATA.find(entry => entry.id === id);
+    function openCodexModal(entry) {
       const modal = document.getElementById('codex-modal');
       const content = document.getElementById('codex-modal-content');
-      if (!item || !modal || !content) return;
+      if (!modal || !content) return;
+
+      const sealMarkup = PRODUCTION_SEALS[entry.sealKey] || PRODUCTION_SEALS.atreides;
 
       content.innerHTML = `
-        <span class="font-mono text-[10px] uppercase tracking-[0.25em] text-spice-500 font-semibold">${item.tag}</span>
-        <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[0.18em] uppercase text-obsidian-950 mt-2">${item.title}</h3>
-        <div class="mt-5 p-4 rounded-sm bg-sand-200/85 border border-spice-500/25 text-sm text-obsidian-950 font-normal leading-relaxed">
-          ${item.summary}
-        </div>
-        <div class="mt-6 space-y-3 text-sm sm:text-base text-obsidian-800 font-normal leading-relaxed">
-          <h4 class="font-mono text-[10px] uppercase tracking-[0.24em] text-obsidian-700 font-semibold">Archival Commentary //</h4>
-          <p>${item.details}</p>
+        <div class="space-y-5 pr-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="px-2.5 py-1 rounded-sm bg-spice-500/12 border border-spice-500/35 font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-spice-600">
+              ${entry.categoryLabel}
+            </span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-obsidian-700">
+              // ${entry.classification}
+            </span>
+          </div>
+
+          <h3 class="font-display text-xl sm:text-2xl font-medium tracking-[0.2em] uppercase text-obsidian-950">
+            ${entry.title}
+          </h3>
+
+          <div class="h-36 rounded-sm bg-sand-200/75 border border-obsidian-950/15 p-3 text-obsidian-900">
+            ${sealMarkup}
+          </div>
+
+          <p class="text-sm sm:text-base text-obsidian-800 leading-relaxed">
+            ${entry.details}
+          </p>
+
+          <blockquote class="p-4 rounded-sm bg-sand-200/80 border-l-2 border-spice-500 font-display text-xs sm:text-sm italic tracking-[0.08em] text-obsidian-950">
+            ${entry.motto}
+          </blockquote>
         </div>
       `;
 
@@ -1591,94 +1313,247 @@
       modal.classList.add('flex');
     }
 
-    // Render Tripod of Power Matrix
-    function renderPowerMatrix() {
-      const selector = document.getElementById('faction-selector');
-      const detail = document.getElementById('faction-detail');
-      if (!selector || !detail) return;
+    function renderCodex() {
+      const gridEl = document.getElementById('codex-grid');
+      const emptyEl = document.getElementById('codex-empty');
+      if (!gridEl || !emptyEl) return;
 
-      selector.innerHTML = FACTIONS_MATRIX.map(faction => {
+      const query = codexSearchQuery.trim().toLowerCase();
+      const filtered = CODEX_DATA.filter(entry => {
+        const matchesCat = activeCodexCategory === 'all' || entry.category === activeCodexCategory;
+        const matchesQuery =
+          !query ||
+          entry.title.toLowerCase().includes(query) ||
+          entry.excerpt.toLowerCase().includes(query) ||
+          entry.details.toLowerCase().includes(query) ||
+          entry.classification.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      gridEl.innerHTML = filtered.map(entry => {
+        const sealMarkup = PRODUCTION_SEALS[entry.sealKey] || PRODUCTION_SEALS.atreides;
+        return `
+          <article
+            data-codex-id="${entry.id}"
+            class="codex-card glass-panel glass-panel-hover film-frame rounded-sm p-6 flex flex-col justify-between cursor-pointer group"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-spice-600">
+                  ${entry.categoryLabel}
+                </span>
+                <span class="font-mono text-[9px] uppercase tracking-[0.18em] text-obsidian-700">
+                  ${entry.classification}
+                </span>
+              </div>
+
+              <!-- Engraved Production Seal Header -->
+              <div class="h-28 mb-4 rounded-sm bg-sand-200/65 border border-obsidian-950/12 p-2.5 text-obsidian-900 group-hover:border-spice-500/40 transition-colors">
+                ${sealMarkup}
+              </div>
+
+              <h3 class="font-display text-base font-semibold tracking-[0.16em] uppercase text-obsidian-950 group-hover:text-spice-600 transition-colors">
+                ${entry.title}
+              </h3>
+
+              <p class="text-sm text-obsidian-800 font-normal leading-relaxed mt-2.5">
+                ${entry.excerpt}
+              </p>
+            </div>
+
+            <div class="mt-6 pt-3.5 border-t border-obsidian-950/10 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-obsidian-700 group-hover:text-spice-600">
+              <span>Inspect Dossier</span>
+              <span>&rarr;</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      gridEl.querySelectorAll('.codex-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const id = card.getAttribute('data-codex-id');
+          const entry = CODEX_DATA.find(item => item.id === id);
+          if (entry) openCodexModal(entry);
+        });
+      });
+    }
+
+    /**
+     * =========================================================================
+     * 3. IMPERIAL BALANCE OF POWER MATRIX & CHRONOLOGY
+     * =========================================================================
+     */
+    const FACTIONS_DATA = [
+      {
+        id: 'corrino',
+        name: 'House Corrino',
+        role: 'Padishah Emperor & Sardaukar Crown',
+        share: 'Imperial Throne',
+        leverage: 'Commands the feared Sardaukar legions, controls CHOAM directorships, and holds legal authority to grant or revoke planetary fiefs across the Imperium.',
+        vulnerability: 'Outnumbered if the Great Houses of the Landsraad ever unite—and wholly reliant on Spacing Guild transport to deploy Sardaukar forces off-world.',
+        doctrine: 'Divide and rule: covertly pit rival Great Houses like Atreides and Harkonnen against one another so none grows strong enough to challenge the Golden Lion Throne.'
+      },
+      {
+        id: 'landsraad',
+        name: 'The Landsraad',
+        role: 'Assembly of the Great Houses',
+        share: 'Planetary Feudal Lords',
+        leverage: 'Collective military and atomic arsenals of thousands of noble Houses, bound by the Great Convention against using atomics on human targets.',
+        vulnerability: 'Fractured by ancient Kanly blood feuds, economic rivalries, and mutual suspicion—making unified rebellion nearly impossible without a charismatic catalyst.',
+        doctrine: 'Preserve House sovereignty and CHOAM profit shares while restraining Imperial overreach through collective deterrence.'
+      },
+      {
+        id: 'guild-choam',
+        name: 'Spacing Guild & CHOAM',
+        role: 'Interstellar Logistics & Commerce',
+        share: 'Economic & Transit Monopoly',
+        leverage: 'Absolute monopoly over fold-space Heighliner transit and interstellar trade taxation; can isolate any rebellious planet from the rest of humanity.',
+        vulnerability: 'Total physiological and operational addiction to Arrakis melange—meaning whoever holds the power to destroy the spice controls the Guild.',
+        doctrine: 'Maintain political neutrality and uninterrupted spice extraction above all ideological or dynastic loyalties.'
+      },
+      {
+        id: 'bene-gesserit',
+        name: 'Bene Gesserit',
+        role: 'Hidden Matriarchal Order',
+        share: 'Covert Influence',
+        leverage: 'Placed as Truthsayers, wives, and concubines inside every major royal court; shapes planetary religions via the Missionaria Protectiva.',
+        vulnerability: 'Operates from the shadows without standing armies, risking exposure if its genetic breeding program produces an uncontrollable Kwisatz Haderach early.',
+        doctrine: 'Guide human evolution across millennia from behind the throne rather than ruling openly.'
+      }
+    ];
+
+    let activeFactionId = FACTIONS_DATA[0].id;
+
+    function renderPowerMatrix() {
+      const selectorEl = document.getElementById('faction-selector');
+      const detailEl = document.getElementById('faction-detail');
+      if (!selectorEl || !detailEl) return;
+
+      selectorEl.innerHTML = FACTIONS_DATA.map(faction => {
         const isActive = faction.id === activeFactionId;
         return `
           <button
-            onclick="selectFaction('${faction.id}')"
-            class="w-full text-left p-4 sm:p-5 rounded-sm transition-all duration-300 cursor-pointer border ${
+            type="button"
+            data-faction-id="${faction.id}"
+            class="faction-btn w-full text-left p-5 rounded-sm transition-all cursor-pointer border ${
               isActive
-                ? 'bg-obsidian-950 border-obsidian-950 shadow-md'
-                : 'glass-panel border-obsidian-950/15 hover:border-spice-500/50'
+                ? 'bg-obsidian-950 text-sand-100 border-obsidian-950 shadow-md'
+                : 'bg-[#fbf6ed] text-obsidian-950 border-obsidian-950/15 hover:border-spice-500/50'
             }"
           >
-            <span class="font-mono text-[9px] uppercase tracking-[0.24em] ${isActive ? 'text-spice-300' : 'text-spice-600 font-semibold'}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-display text-sm font-semibold tracking-[0.18em] uppercase">${faction.name}</span>
+              <span class="font-mono text-[9px] uppercase tracking-[0.18em] ${isActive ? 'text-spice-300' : 'text-spice-600'}">
+                ${faction.share}
+              </span>
+            </div>
+            <p class="font-mono text-[11px] mt-1.5 ${isActive ? 'text-sand-300' : 'text-obsidian-700'}">
               ${faction.role}
-            </span>
-            <h3 class="font-display text-sm sm:text-base font-semibold tracking-[0.14em] uppercase ${isActive ? 'text-sand-100' : 'text-obsidian-950'} mt-1">
-              ${faction.name}
-            </h3>
+            </p>
           </button>
         `;
       }).join('');
 
-      const active = FACTIONS_MATRIX.find(f => f.id === activeFactionId) || FACTIONS_MATRIX[0];
+      selectorEl.querySelectorAll('.faction-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFactionId = btn.getAttribute('data-faction-id');
+          renderPowerMatrix();
+        });
+      });
 
-      detail.innerHTML = `
+      const faction = FACTIONS_DATA.find(f => f.id === activeFactionId) || FACTIONS_DATA[0];
+      detailEl.innerHTML = `
         <div class="space-y-6">
           <div class="border-b border-obsidian-950/12 pb-4">
-            <span class="px-2.5 py-1 rounded-sm bg-sand-200 border border-spice-500/35 font-mono text-[10px] font-semibold tracking-[0.18em] text-spice-600 uppercase">
-              ${active.share}
-            </span>
-            <h3 class="font-display text-lg sm:text-xl font-semibold tracking-[0.16em] uppercase text-obsidian-950 mt-3">${active.name}</h3>
+            <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-spice-600 font-semibold">${faction.share}</span>
+            <h3 class="font-display text-xl sm:text-2xl font-medium tracking-[0.2em] uppercase text-obsidian-950 mt-1">
+              ${faction.name}
+            </h3>
+            <p class="font-mono text-xs text-obsidian-700 mt-1">${faction.role}</p>
           </div>
 
           <div class="grid sm:grid-cols-2 gap-4">
-            <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/10">
-              <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-spice-600 font-semibold block mb-2">
-                Primary Leverage
+            <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/12">
+              <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-ibad-400 block mb-2">
+                Strategic Leverage
               </span>
-              <p class="text-sm text-obsidian-800 font-normal leading-relaxed">${active.leverage}</p>
+              <p class="text-sm text-obsidian-800 leading-relaxed">${faction.leverage}</p>
             </div>
-
-            <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/10">
-              <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-ibad-400 font-semibold block mb-2">
-                Critical Vulnerability
+            <div class="p-4 rounded-sm bg-sand-200/75 border border-obsidian-950/12">
+              <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-spice-600 block mb-2">
+                Core Vulnerability
               </span>
-              <p class="text-sm text-obsidian-800 font-normal leading-relaxed">${active.vulnerability}</p>
+              <p class="text-sm text-obsidian-800 leading-relaxed">${faction.vulnerability}</p>
             </div>
           </div>
 
-          <div class="p-4 rounded-sm bg-sand-200/55 border border-obsidian-950/10">
-            <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-obsidian-700 font-semibold block mb-1.5">
-              Strategic Posture &amp; Alignments
+          <div class="p-4 rounded-sm bg-spice-500/10 border border-spice-500/30">
+            <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-spice-600 block mb-1.5">
+              Grand Doctrine
             </span>
-            <p class="text-sm text-obsidian-800 font-normal leading-relaxed">${active.allies}</p>
+            <p class="text-sm text-obsidian-950 font-medium leading-relaxed">${faction.doctrine}</p>
           </div>
         </div>
       `;
     }
 
-    function selectFaction(id) {
-      activeFactionId = id;
-      renderPowerMatrix();
-    }
+    const TIMELINE_DATA = [
+      {
+        era: '~200 – 108 B.G.',
+        title: 'The Butlerian Jihad',
+        desc: 'Humanity rises against thinking machines and conscious AI, culminating in the Great Revolt and the commandment: “Thou shalt not make a machine in the likeness of a human mind.”'
+      },
+      {
+        era: '88 B.G.',
+        title: 'Battle of Corrin & Rise of House Corrino',
+        desc: 'The victorious human coalition establishes the Corrino Imperium and the Landsraad, while the fateful rift between House Atreides and House Harkonnen begins.'
+      },
+      {
+        era: '0 A.G.',
+        title: 'Spacing Guild Monopoly Established',
+        desc: 'Discovery of spice-assisted fold-space navigation allows the Spacing Guild to monopolize interstellar travel, resetting the Imperial calendar to After Guild (A.G.).'
+      },
+      {
+        era: '10,111 – 10,191 A.G.',
+        title: 'Harkonnen Stewardship of Arrakis',
+        desc: 'House Harkonnen holds the quasi-fief of Arrakis for eighty years, amassing staggering wealth through brutal spice-mining quotas while persecuting the native Fremen.'
+      },
+      {
+        era: '10,191 A.G.',
+        title: 'The Arrakis Mandate & Fall of Arrakeen',
+        desc: 'Emperor Shaddam IV transfers Arrakis to Duke Leto Atreides as part of a covert conspiracy with Baron Harkonnen, driving Paul Atreides and Lady Jessica into the deep desert.'
+      },
+      {
+        era: '10,193 A.G.',
+        title: 'Revolt of Muad’Dib',
+        desc: 'United under Paul-Muad’Dib, the Fremen ride Shai-Hulud through the Shield Wall to defeat the Sardaukar legions and seize control of the spice cycle and the Imperium.'
+      }
+    ];
 
-    // Render Historical Timeline
     function renderTimeline() {
       const container = document.getElementById('timeline-container');
       if (!container) return;
 
-      container.innerHTML = TIMELINE_DATA.map(event => `
+      container.innerHTML = TIMELINE_DATA.map(item => `
         <div class="relative">
-          <!-- Timeline Node Marker -->
-          <span class="absolute -left-[31px] sm:-left-[47px] top-2 w-3 h-3 rotate-45 bg-sand-100 border-2 border-spice-500 shadow-sm"></span>
-          
-          <div class="glass-panel film-frame rounded-sm p-6 sm:p-7">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-              <span class="font-mono text-xs font-semibold tracking-[0.24em] text-spice-600 uppercase">${event.era}</span>
-              <span class="px-2.5 py-0.5 rounded-sm bg-sand-200 border border-obsidian-950/12 font-mono text-[9px] font-medium tracking-[0.22em] text-obsidian-800">
-                ${event.badge}
-              </span>
-            </div>
-            <h3 class="font-display text-base sm:text-lg font-semibold tracking-[0.16em] uppercase text-obsidian-950">${event.title}</h3>
-            <p class="text-sm text-obsidian-800 font-normal mt-2.5 leading-relaxed">${event.description}</p>
+          <span class="w-3 h-3 rounded-full bg-spice-500 border-2 border-[#f4ece0] absolute -left-[30px] sm:-left-[46px] top-1.5 shadow-sm"></span>
+          <div class="glass-panel film-frame rounded-sm p-5 sm:p-6">
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.24em] text-spice-600">
+              ${item.era}
+            </span>
+            <h3 class="font-display text-base sm:text-lg font-semibold tracking-[0.16em] uppercase text-obsidian-950 mt-1">
+              ${item.title}
+            </h3>
+            <p class="text-sm text-obsidian-800 font-normal leading-relaxed mt-2">
+              ${item.desc}
+            </p>
           </div>
         </div>
       `).join('');
@@ -1686,7 +1561,7 @@
 
     /**
      * =========================================================================
-     * 3. WIND-SWEPT DESERT SAND & SPICE PARTICLE CANVAS + CINEMA AUDIO
+     * AMBIENT WIND-BLOWN DESERT SAND & SPICE PARTICLE SIMULATION
      * =========================================================================
      */
     function initSpiceCanvas() {
@@ -1698,64 +1573,63 @@
       let width = 0;
       let height = 0;
       let particles = [];
-      const pointer = { x: -1000, y: -1000 };
+      const pointer = { x: -9999, y: -9999, active: false };
 
-      function resizeCanvas() {
-        width = window.innerWidth;
-        height = window.innerHeight;
-        canvas.width = width;
-        canvas.height = height;
-
-        const count = Math.min(85, Math.floor((width * height) / 17000));
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(75, Math.max(28, Math.floor(width / 22)));
         particles = Array.from({ length: count }, (_, idx) => {
           const isSandStreak = idx % 3 !== 0;
           return {
             x: Math.random() * width,
             y: Math.random() * height,
-            r: isSandStreak ? Math.random() * 1.3 + 0.5 : Math.random() * 2.1 + 0.8,
-            len: isSandStreak ? Math.random() * 14 + 6 : 0,
-            vx: isSandStreak ? Math.random() * 1.4 + 0.65 : Math.random() * 0.55 + 0.2,
-            vy: (Math.random() - 0.52) * 0.3,
-            alpha: isSandStreak ? Math.random() * 0.35 + 0.14 : Math.random() * 0.65 + 0.25,
+            vx: isSandStreak ? 0.55 + Math.random() * 0.95 : 0.25 + Math.random() * 0.45,
+            vy: -0.08 + Math.random() * 0.22,
+            r: isSandStreak ? 0.8 + Math.random() * 0.7 : 1.2 + Math.random() * 1.4,
+            len: 10 + Math.random() * 22,
+            alpha: 0.16 + Math.random() * 0.34,
             isSandStreak
           };
         });
       }
 
-      window.addEventListener('resize', resizeCanvas);
-      window.addEventListener('mousemove', e => {
+      window.addEventListener('resize', resize);
+      window.addEventListener('pointermove', e => {
         pointer.x = e.clientX;
         pointer.y = e.clientY;
-      });
-      window.addEventListener('touchmove', e => {
-        if (e.touches && e.touches[0]) {
-          pointer.x = e.touches[0].clientX;
-          pointer.y = e.touches[0].clientY;
-        }
+        pointer.active = true;
       }, { passive: true });
+      window.addEventListener('pointerleave', () => {
+        pointer.active = false;
+      });
 
-      resizeCanvas();
+      resize();
 
       function animate() {
         ctx.clearRect(0, 0, width, height);
 
-        for (const p of particles) {
-          // Steady Arrakis desert wind drift
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
           p.x += p.vx;
           p.y += p.vy;
 
-          // Interactive sand swirl around cursor/touch
-          const dx = p.x - pointer.x;
-          const dy = p.y - pointer.y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < 120 && dist > 0) {
-            p.x += (dx / dist) * 1.1;
-            p.y += (dy / dist) * 1.1;
+          if (pointer.active) {
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < 14400 && distSq > 1) {
+              const dist = Math.sqrt(distSq);
+              const force = (120 - dist) / 120;
+              p.x += (dx / dist) * force * 1.6;
+              p.y += (dy / dist) * force * 1.6;
+            }
           }
 
-          if (p.x > width + 20) p.x = -20;
-          if (p.y > height + 15) p.y = -15;
-          if (p.y < -15) p.y = height + 15;
+          if (p.x > width + 30) p.x = -30;
+          if (p.x < -30) p.x = width + 30;
+          if (p.y > height + 20) p.y = -20;
+          if (p.y < -20) p.y = height + 20;
 
           if (p.isSandStreak) {
             // Wind-blown warm ochre desert sand wisp
@@ -1780,102 +1654,373 @@
       animate();
     }
 
-    // Optional Atmospheric Desert Wind & Monolithic Drone (Pure Web Audio API)
+    /**
+     * =========================================================================
+     * DUNE BACKGROUND THEME SCORE ENGINE (WEB AUDIO API)
+     * Synthesizes an atmospheric D-Hijaz (Phrygian Dominant) solo vocal/duduk
+     * theme over monolith sub-bass drones, choir swells, distant war-drums,
+     * and canyon reverb—running cleanly in the background with no player UI.
+     * =========================================================================
+     */
     function initFilmAudio() {
-      const btn = document.getElementById('atmos-audio-btn');
+      const headerBtn = document.getElementById('atmos-audio-btn');
       const statusEl = document.getElementById('atmos-status');
       const indicatorEl = document.getElementById('atmos-indicator');
-      if (!btn || !statusEl || !indicatorEl) return;
 
       let audioCtx = null;
       let masterGain = null;
+      let reverbNode = null;
       let isPlaying = false;
+      let userMuted = false;
+      let phraseTimer = null;
+      let pulseTimer = null;
+      let phraseIndex = 0;
 
-      btn.addEventListener('click', () => {
-        try {
-          if (!audioCtx) {
-            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-            audioCtx = new AudioContextClass();
+      // D Hijaz / Phrygian Dominant frequencies (D, Eb, F#, G, A, Bb, C, D5)
+      const NOTES = {
+        D3: 146.83,
+        A3: 220.00,
+        D4: 293.66,
+        Eb4: 311.13,
+        Fs4: 369.99,
+        G4: 392.00,
+        A4: 440.00,
+        Bb4: 466.16,
+        C5: 523.25,
+        D5: 587.33
+      };
 
-            masterGain = audioCtx.createGain();
-            masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
-            masterGain.connect(audioCtx.destination);
+      // Evocative solo vocal / duduk call-and-response motifs inspired by the Dune film score
+      const THEME_PHRASES = [
+        [
+          { freq: NOTES.D4, dur: 1.5, slide: 0.08 },
+          { freq: NOTES.Eb4, dur: 1.1, slide: 0.14 },
+          { freq: NOTES.Fs4, dur: 1.8, slide: 0.16 },
+          { freq: NOTES.G4, dur: 1.2, slide: 0.12 },
+          { freq: NOTES.A4, dur: 2.6, slide: 0.18 },
+          { freq: NOTES.Bb4, dur: 1.4, slide: 0.14 },
+          { freq: NOTES.A4, dur: 1.5, slide: 0.14 },
+          { freq: NOTES.Fs4, dur: 1.7, slide: 0.15 },
+          { freq: NOTES.Eb4, dur: 1.3, slide: 0.14 },
+          { freq: NOTES.D4, dur: 3.0, slide: 0.20 }
+        ],
+        [
+          { freq: NOTES.A4, dur: 1.6, slide: 0.12 },
+          { freq: NOTES.Bb4, dur: 1.3, slide: 0.14 },
+          { freq: NOTES.D5, dur: 2.4, slide: 0.22 },
+          { freq: NOTES.C5, dur: 1.3, slide: 0.14 },
+          { freq: NOTES.Bb4, dur: 1.5, slide: 0.14 },
+          { freq: NOTES.A4, dur: 2.1, slide: 0.16 },
+          { freq: NOTES.G4, dur: 1.3, slide: 0.12 },
+          { freq: NOTES.Fs4, dur: 1.8, slide: 0.15 },
+          { freq: NOTES.D4, dur: 3.2, slide: 0.22 }
+        ],
+        [
+          { freq: NOTES.D4, dur: 1.8, slide: 0.10 },
+          { freq: NOTES.A4, dur: 2.2, slide: 0.24 },
+          { freq: NOTES.Bb4, dur: 1.4, slide: 0.14 },
+          { freq: NOTES.A4, dur: 1.6, slide: 0.14 },
+          { freq: NOTES.Fs4, dur: 1.9, slide: 0.16 },
+          { freq: NOTES.G4, dur: 1.2, slide: 0.12 },
+          { freq: NOTES.Eb4, dur: 1.6, slide: 0.15 },
+          { freq: NOTES.D4, dur: 3.4, slide: 0.22 }
+        ]
+      ];
 
-            // Deep Sub-Bass Monolith Drone (D1 + A1 fifth)
-            const osc1 = audioCtx.createOscillator();
-            osc1.type = 'sawtooth';
-            osc1.frequency.setValueAtTime(36.71, audioCtx.currentTime);
-
-            const osc2 = audioCtx.createOscillator();
-            osc2.type = 'sine';
-            osc2.frequency.setValueAtTime(55.0, audioCtx.currentTime);
-
-            const droneFilter = audioCtx.createBiquadFilter();
-            droneFilter.type = 'lowpass';
-            droneFilter.frequency.setValueAtTime(115, audioCtx.currentTime);
-
-            const droneGain = audioCtx.createGain();
-            droneGain.gain.setValueAtTime(0.22, audioCtx.currentTime);
-
-            osc1.connect(droneFilter);
-            osc2.connect(droneFilter);
-            droneFilter.connect(droneGain);
-            droneGain.connect(masterGain);
-
-            osc1.start();
-            osc2.start();
-
-            // Filtered Desert Wind Noise
-            const bufferSize = audioCtx.sampleRate * 3;
-            const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
-            const data = noiseBuffer.getChannelData(0);
-            for (let i = 0; i < bufferSize; i++) {
-              data[i] = Math.random() * 2 - 1;
-            }
-
-            const noiseSource = audioCtx.createBufferSource();
-            noiseSource.buffer = noiseBuffer;
-            noiseSource.loop = true;
-
-            const windFilter = audioCtx.createBiquadFilter();
-            windFilter.type = 'bandpass';
-            windFilter.frequency.setValueAtTime(320, audioCtx.currentTime);
-            windFilter.Q.setValueAtTime(3.5, audioCtx.currentTime);
-
-            const windGain = audioCtx.createGain();
-            windGain.gain.setValueAtTime(0.08, audioCtx.currentTime);
-
-            noiseSource.connect(windFilter);
-            windFilter.connect(windGain);
-            windGain.connect(masterGain);
-            noiseSource.start();
-          }
-
-          if (audioCtx.state === 'suspended') {
-            audioCtx.resume();
-          }
-
-          isPlaying = !isPlaying;
-          const now = audioCtx.currentTime;
-
-          if (isPlaying) {
-            masterGain.gain.cancelScheduledValues(now);
-            masterGain.gain.exponentialRampToValueAtTime(0.35, now + 1.5);
-            statusEl.textContent = 'On';
+      function updateStatusUI(active) {
+        isPlaying = active;
+        if (statusEl) statusEl.textContent = active ? 'On' : 'Off';
+        if (indicatorEl) {
+          if (active) {
             indicatorEl.classList.remove('bg-obsidian-700');
             indicatorEl.classList.add('bg-spice-500', 'animate-pulse');
-            showToast('Atmospheric desert score drone enabled.');
           } else {
-            masterGain.gain.cancelScheduledValues(now);
-            masterGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.0);
-            statusEl.textContent = 'Off';
             indicatorEl.classList.remove('bg-spice-500', 'animate-pulse');
             indicatorEl.classList.add('bg-obsidian-700');
           }
-        } catch (err) {
-          showToast('Audio synthesis unavailable in this browser environment.');
         }
-      });
+      }
+
+      // Create synthetic desert-canyon impulse response for lush cinematic space
+      function createCanyonReverb(ctx) {
+        const rate = ctx.sampleRate;
+        const length = Math.floor(rate * 3.4);
+        const impulse = ctx.createBuffer(2, length, rate);
+        for (let ch = 0; ch < 2; ch++) {
+          const channelData = impulse.getChannelData(ch);
+          for (let i = 0; i < length; i++) {
+            const decay = Math.pow(1 - i / length, 2.4);
+            channelData[i] = (Math.random() * 2 - 1) * decay;
+          }
+        }
+        const convolver = ctx.createConvolver();
+        convolver.buffer = impulse;
+        return convolver;
+      }
+
+      function buildAudioGraph() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass || audioCtx) return;
+
+        audioCtx = new AudioContextClass();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+        masterGain.connect(audioCtx.destination);
+
+        // Warm canyon reverb bus
+        reverbNode = createCanyonReverb(audioCtx);
+        const reverbFilter = audioCtx.createBiquadFilter();
+        reverbFilter.type = 'lowpass';
+        reverbFilter.frequency.setValueAtTime(1600, audioCtx.currentTime);
+
+        const reverbWet = audioCtx.createGain();
+        reverbWet.gain.setValueAtTime(0.48, audioCtx.currentTime);
+
+        reverbNode.connect(reverbFilter);
+        reverbFilter.connect(reverbWet);
+        reverbWet.connect(masterGain);
+
+        // 1. Monolith Sub-Bass Brass Drone (D1 + A1 + D2)
+        const droneFrequencies = [
+          { freq: 36.71, type: 'sawtooth', gain: 0.22 },
+          { freq: 55.00, type: 'triangle', gain: 0.16 },
+          { freq: 73.42, type: 'sine', gain: 0.14 }
+        ];
+
+        const droneFilter = audioCtx.createBiquadFilter();
+        droneFilter.type = 'lowpass';
+        droneFilter.frequency.setValueAtTime(110, audioCtx.currentTime);
+        droneFilter.Q.setValueAtTime(1.8, audioCtx.currentTime);
+
+        // Slow LFO breathing on the monolith drone filter
+        const droneLfo = audioCtx.createOscillator();
+        droneLfo.type = 'sine';
+        droneLfo.frequency.setValueAtTime(0.09, audioCtx.currentTime);
+        const droneLfoGain = audioCtx.createGain();
+        droneLfoGain.gain.setValueAtTime(32, audioCtx.currentTime);
+        droneLfo.connect(droneLfoGain);
+        droneLfoGain.connect(droneFilter.frequency);
+        droneLfo.start();
+
+        droneFrequencies.forEach(cfg => {
+          const osc = audioCtx.createOscillator();
+          osc.type = cfg.type;
+          osc.frequency.setValueAtTime(cfg.freq, audioCtx.currentTime);
+          const g = audioCtx.createGain();
+          g.gain.setValueAtTime(cfg.gain, audioCtx.currentTime);
+          osc.connect(g);
+          g.connect(droneFilter);
+          osc.start();
+        });
+
+        droneFilter.connect(masterGain);
+
+        // 2. Ethereal Bene Gesserit Choir Pad (D3, A3, Eb4, Fs4)
+        const choirNotes = [NOTES.D3, NOTES.A3, NOTES.Eb4, NOTES.Fs4];
+        const choirFilter = audioCtx.createBiquadFilter();
+        choirFilter.type = 'lowpass';
+        choirFilter.frequency.setValueAtTime(680, audioCtx.currentTime);
+
+        const choirGain = audioCtx.createGain();
+        choirGain.gain.setValueAtTime(0.055, audioCtx.currentTime);
+
+        choirNotes.forEach((f, idx) => {
+          const osc = audioCtx.createOscillator();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(f, audioCtx.currentTime);
+          osc.detune.setValueAtTime((idx - 1.5) * 6, audioCtx.currentTime);
+          osc.connect(choirFilter);
+          osc.start();
+        });
+
+        choirFilter.connect(choirGain);
+        choirGain.connect(masterGain);
+        choirGain.connect(reverbNode);
+
+        // 3. Soft Coriolis Desert Wind Bed
+        const windLen = audioCtx.sampleRate * 4;
+        const windBuffer = audioCtx.createBuffer(1, windLen, audioCtx.sampleRate);
+        const windData = windBuffer.getChannelData(0);
+        for (let i = 0; i < windLen; i++) {
+          windData[i] = Math.random() * 2 - 1;
+        }
+        const windSrc = audioCtx.createBufferSource();
+        windSrc.buffer = windBuffer;
+        windSrc.loop = true;
+
+        const windFilter = audioCtx.createBiquadFilter();
+        windFilter.type = 'bandpass';
+        windFilter.frequency.setValueAtTime(340, audioCtx.currentTime);
+        windFilter.Q.setValueAtTime(4.0, audioCtx.currentTime);
+
+        const windGain = audioCtx.createGain();
+        windGain.gain.setValueAtTime(0.045, audioCtx.currentTime);
+
+        windSrc.connect(windFilter);
+        windFilter.connect(windGain);
+        windGain.connect(masterGain);
+        windSrc.start();
+      }
+
+      // Play an expressive solo duduk / wailing female voice phrase in D Hijaz
+      function scheduleThemePhrase() {
+        if (!audioCtx || !isPlaying || userMuted) return;
+
+        const phrase = THEME_PHRASES[phraseIndex % THEME_PHRASES.length];
+        phraseIndex++;
+
+        const now = audioCtx.currentTime + 0.1;
+        const totalDur = phrase.reduce((acc, n) => acc + n.dur, 0);
+
+        const leadOsc1 = audioCtx.createOscillator();
+        const leadOsc2 = audioCtx.createOscillator();
+        leadOsc1.type = 'sawtooth';
+        leadOsc2.type = 'triangle';
+
+        // Vocal vibrato LFO
+        const vibrato = audioCtx.createOscillator();
+        vibrato.type = 'sine';
+        vibrato.frequency.setValueAtTime(5.1, now);
+        const vibratoDepth = audioCtx.createGain();
+        vibratoDepth.gain.setValueAtTime(4.2, now);
+        vibrato.connect(vibratoDepth);
+        vibratoDepth.connect(leadOsc1.frequency);
+        vibratoDepth.connect(leadOsc2.frequency);
+
+        // Warm vocal/duduk formant filter
+        const formantFilter = audioCtx.createBiquadFilter();
+        formantFilter.type = 'lowpass';
+        formantFilter.frequency.setValueAtTime(920, now);
+        formantFilter.Q.setValueAtTime(2.6, now);
+
+        const leadGain = audioCtx.createGain();
+        leadGain.gain.setValueAtTime(0.0001, now);
+
+        leadOsc1.connect(formantFilter);
+        leadOsc2.connect(formantFilter);
+        formantFilter.connect(leadGain);
+        leadGain.connect(masterGain);
+        if (reverbNode) leadGain.connect(reverbNode);
+
+        let cursor = now;
+        phrase.forEach((step, idx) => {
+          if (idx === 0) {
+            leadOsc1.frequency.setValueAtTime(step.freq, cursor);
+            leadOsc2.frequency.setValueAtTime(step.freq * 1.002, cursor);
+            leadGain.gain.exponentialRampToValueAtTime(0.115, cursor + 0.45);
+          } else {
+            leadOsc1.frequency.exponentialRampToValueAtTime(step.freq, cursor + step.slide);
+            leadOsc2.frequency.exponentialRampToValueAtTime(step.freq * 1.002, cursor + step.slide);
+            leadGain.gain.setTargetAtTime(0.105, cursor, 0.12);
+          }
+          cursor += step.dur;
+        });
+
+        // Graceful breath release at end of phrase
+        leadGain.gain.setTargetAtTime(0.0001, cursor - 0.6, 0.35);
+
+        leadOsc1.start(now);
+        leadOsc2.start(now);
+        vibrato.start(now);
+
+        const stopTime = cursor + 1.2;
+        leadOsc1.stop(stopTime);
+        leadOsc2.stop(stopTime);
+        vibrato.stop(stopTime);
+
+        // Schedule next phrase after a cinematic desert pause
+        phraseTimer = setTimeout(scheduleThemePhrase, (totalDur + 4.5) * 1000);
+      }
+
+      // Distant Arrakis war-drum / sand-thumper pulse
+      function scheduleDistantDrum() {
+        if (!audioCtx || !isPlaying || userMuted) return;
+
+        const now = audioCtx.currentTime + 0.05;
+        const drumOsc = audioCtx.createOscillator();
+        drumOsc.type = 'sine';
+        drumOsc.frequency.setValueAtTime(64, now);
+        drumOsc.frequency.exponentialRampToValueAtTime(28, now + 0.55);
+
+        const drumGain = audioCtx.createGain();
+        drumGain.gain.setValueAtTime(0.0001, now);
+        drumGain.gain.exponentialRampToValueAtTime(0.18, now + 0.03);
+        drumGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.1);
+
+        drumOsc.connect(drumGain);
+        drumGain.connect(masterGain);
+        if (reverbNode) drumGain.connect(reverbNode);
+
+        drumOsc.start(now);
+        drumOsc.stop(now + 1.2);
+
+        pulseTimer = setTimeout(scheduleDistantDrum, 6400);
+      }
+
+      function startBackgroundScore() {
+        if (userMuted) return;
+        buildAudioGraph();
+        if (!audioCtx) return;
+
+        const resumeAndFadeIn = () => {
+          if (!audioCtx || userMuted) return;
+          const now = audioCtx.currentTime;
+          masterGain.gain.cancelScheduledValues(now);
+          masterGain.gain.exponentialRampToValueAtTime(0.55, now + 1.8);
+
+          if (!isPlaying) {
+            updateStatusUI(true);
+            clearTimeout(phraseTimer);
+            clearTimeout(pulseTimer);
+            phraseTimer = setTimeout(scheduleThemePhrase, 600);
+            pulseTimer = setTimeout(scheduleDistantDrum, 1800);
+          }
+        };
+
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().then(resumeAndFadeIn).catch(() => {});
+        } else {
+          resumeAndFadeIn();
+        }
+      }
+
+      function stopBackgroundScore() {
+        clearTimeout(phraseTimer);
+        clearTimeout(pulseTimer);
+        if (audioCtx && masterGain) {
+          const now = audioCtx.currentTime;
+          masterGain.gain.cancelScheduledValues(now);
+          masterGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.8);
+        }
+        updateStatusUI(false);
+      }
+
+      // Header Score On/Off Toggle
+      if (headerBtn) {
+        headerBtn.addEventListener('click', e => {
+          e.stopPropagation();
+          if (isPlaying) {
+            userMuted = true;
+            stopBackgroundScore();
+          } else {
+            userMuted = false;
+            startBackgroundScore();
+          }
+        });
+      }
+
+      // Attempt immediate background playback, and unlock seamlessly on first gesture if browser blocks autoplay
+      startBackgroundScore();
+      const unlockEvents = ['pointerdown', 'keydown', 'touchstart'];
+      const handleFirstGesture = () => {
+        if (!userMuted && (!audioCtx || audioCtx.state === 'suspended' || !isPlaying)) {
+          startBackgroundScore();
+        }
+        if (audioCtx && audioCtx.state === 'running') {
+          unlockEvents.forEach(evt => window.removeEventListener(evt, handleFirstGesture));
+        }
+      };
+      unlockEvents.forEach(evt => window.addEventListener(evt, handleFirstGesture, { passive: true }));
     }
 
     /**
