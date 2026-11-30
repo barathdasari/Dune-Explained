@@ -168,7 +168,24 @@ export default function AudioAtmosphere() {
       </div>
       {expanded && <div className="audio-library">
         {groups.map((group) => <section key={group}><h3>{group}</h3><div className="audio-cue-grid">{cues.filter((cue) => cue.family === group).map((cue) => <button type="button" key={cue.id} className={selected === cue.id ? "audio-cue selected" : "audio-cue"} onClick={() => { setSelected(cue.id); if (playing) void start(cue.id); }}><strong>{cue.name}</strong><span>{cue.notes}</span><small>{selected === cue.id ? "SELECTED" : "SELECT CUE"}</small></button>)}</div></section>)}
-        <p className="audio-disclaimer">Original, procedurally generated ambience for this archive. These are not recordings, samples, or reproductions of the films’ copyrighted score.</p>
+        <section className="official-score">
+          <h3>THE ORIGINAL FILM SCORES · HANS ZIMMER</h3>
+          <p className="official-score-intro">Official soundtrack albums. Choose a track inside the player; playback and availability are handled by Spotify.</p>
+          <div className="official-album">
+            <div className="official-album-heading"><strong>Dune (2021)</strong><span>22 tracks · 1h 14m</span></div>
+            <iframe title="Dune 2021 official soundtrack by Hans Zimmer on Spotify" src="https://open.spotify.com/embed/album/56k8ay5oE5apR61WIeE4wQ?utm_source=generator&theme=0" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
+            <p className="official-track-guide"><b>Try for:</b> Dream of Arrakis · Bene Gesserit · Gom Jabbar · Visions of Chani · Night on Arrakis · Sandstorm · Stillsuits</p>
+            <a href="https://www.watertower-music.com/release/dune-original-motion-picture-soundtrack/" target="_blank" rel="noreferrer">Official WaterTower tracklist ↗</a>
+          </div>
+          <div className="official-album">
+            <div className="official-album-heading"><strong>Dune: Part Two (2024)</strong><span>25 tracks · 1h 21m</span></div>
+            <iframe title="Dune Part Two official soundtrack by Hans Zimmer on Spotify" src="https://open.spotify.com/embed/album/1PeYjDmxcRNvxLd5mGHuCC?utm_source=generator&theme=0" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
+            <p className="official-track-guide"><b>Try for:</b> The Sietch · Water of Life · Harvester Attack · Worm Ride · Harkonnen Arena · Southern Messiah · The Emperor · Worm Army · Lisan al Gaib</p>
+            <a href="https://hans-zimmer.com/product/dune-part-two/" target="_blank" rel="noreferrer">Hans Zimmer’s official score credits & tracklist ↗</a>
+          </div>
+          <p className="audio-disclaimer">These are official Spotify album embeds, not audio files stored in this repository. Spotify account, region and playback rules may affect availability. Track suggestions are editorial scene associations, not claims that every track is a character-exclusive theme.</p>
+        </section>
+        <p className="audio-disclaimer">The archive’s original generated ambience remains available above as a separate listening mode.</p>
       </div>}
       {unsupported && <p className="audio-error">Audio playback is not supported in this browser.</p>}
     </aside>
