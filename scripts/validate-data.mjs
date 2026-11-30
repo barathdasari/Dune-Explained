@@ -165,7 +165,7 @@ for (const claim of claims) {
   if (claim.editionId !== null && !editionIds.has(claim.editionId)) errors.push(`Claim ${claim.id}: unknown edition ${claim.editionId}`);
   if (claim.referenceStatus === "Locator needed" && (claim.editionId || claim.chapter || claim.page || claim.location)) errors.push(`Claim ${claim.id}: locator fields exist but status is Locator needed`);
   if (claim.referenceStatus !== "Locator needed" && (!claim.editionId || !claim.chapter || (!claim.page && !claim.location))) errors.push(`Claim ${claim.id}: entered locator requires edition, chapter and page or digital location`);
-  if (claim.referenceStatus === "Verified" && (claim.reviewStatus !== "Verified" || !claim.evidenceNote || !claim.reviewedBy || !/^\\d{4}-\\d{2}-\\d{2}$/.test(claim.reviewedAt ?? ""))) errors.push(`Claim ${claim.id}: verified evidence requires review status, evidence note, reviewer and ISO date`);
+  if (claim.referenceStatus === "Verified" && (claim.reviewStatus !== "Verified" || !claim.evidenceNote || !claim.reviewedBy || !/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(claim.reviewedAt ?? ""))) errors.push(`Claim ${claim.id}: verified evidence requires review status, evidence note, reviewer and ISO date`);
   if (claim.reviewStatus === "Verified" && claim.referenceStatus !== "Verified") errors.push(`Claim ${claim.id}: review status cannot be Verified without a verified locator`);
   for (const field of ["editionId","evidenceNote","reviewedBy","reviewedAt"]) if (!(field in claim)) errors.push(`Claim ${claim.id}: missing field ${field}`);
 }
