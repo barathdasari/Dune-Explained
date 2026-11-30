@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="en"><body>
     <header className="topbar"><Link href="/" className="brand">DUNE <span>ENCYCLOPEDIA</span></Link>
-      <nav><a href="/#power">Power map</a><a href="/#dynasties">Dynasties</a><a href="/#entries">Entries</a><a href="/#editorial">Editorial method</a></nav><Search />
+      <nav><a href="/#power">Power map</a><a href="/#dynasties">Dynasties</a><a href="/#chronology">Chronology</a><a href="/#entries">Entries</a><a href="/#editorial">Editorial method</a></nav><Search />
     </header>
     {children}
     <footer className="footer"><b>DUNE ENCYCLOPEDIA</b><span>Independent reference project · Not affiliated with rights holders</span></footer>
