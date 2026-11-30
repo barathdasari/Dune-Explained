@@ -1,7 +1,655 @@
 [
-  {"id":"arrakis","name":"Arrakis","kind":"Planet","subtitle":"The desert world at the centre of the spice economy","continuity":"Frank Herbert core","status":"Needs citation review","summary":"Arrakis is the arid world whose ecology and melange production make it central to imperial politics. Its deserts shape settlement, movement, survival, and power.","sections":[{"heading":"Why it matters","body":"Control of Arrakis means influence over melange, a substance with consequences for commerce, travel, and political authority throughout the Imperium."},{"heading":"Ecology","body":"The planet's aridity and sandworm ecology are tightly connected to the spice narrative. Simplified ecosystem diagrams must be treated as explanatory models, not complete scientific descriptions."}],"related":["spice-melange","fremen","sandworms"],"sources":["FH-DUNE-1965"]},
-  {"id":"spice-melange","name":"Melange (the spice)","kind":"Substance","subtitle":"A substance with biological, economic, and political consequences","continuity":"Frank Herbert core","status":"Needs citation review","summary":"Melange is the rare substance around which major systems of wealth and power are organised. Its effects on human perception and the institutions dependent on it make it more than a commodity.","sections":[{"heading":"Power and dependency","body":"The spice economy links the Great Houses, the Guild, and imperial rule. Distinguish control of production from dependence on distribution and access."},{"heading":"Human effects","body":"The novels associate melange with longevity and heightened perception. Specific claims about dosage or predictable physiological outcomes require direct textual citations."}],"related":["arrakis","spacing-guild"],"sources":["FH-DUNE-1965","FH-MESSIAH-1969"]},
-  {"id":"fremen","name":"Fremen","kind":"People","subtitle":"The people of the deep desert","continuity":"Frank Herbert core","status":"Needs citation review","summary":"The Fremen are the desert people of Arrakis. Their culture, survival practices, and relationship with the planet are central to the political and ecological transformation in the first novel.","sections":[{"heading":"Culture and survival","body":"Fremen practices respond to water scarcity and the dangers of the open desert. Avoid reducing a diverse people to a single custom."},{"heading":"Political role","body":"Fremen agency is essential to the struggle over Arrakis. They are not merely a resource or army for outside powers."}],"related":["arrakis","sandworms"],"sources":["FH-DUNE-1965"]},
-  {"id":"sandworms","name":"Sandworms","kind":"Species","subtitle":"Enormous desert organisms integral to Arrakis","continuity":"Frank Herbert core","status":"Needs citation review","summary":"Sandworms are among Arrakis's defining lifeforms and are inseparable from the planet's desert ecology and spice narrative.","sections":[{"heading":"Ecological significance","body":"The relationship among sandworms, sand, and spice is easy to oversimplify. A sourced life-cycle diagram must check each causal step against the text."},{"heading":"Human interaction","body":"Fremen knowledge includes practices for navigating a landscape shaped by sandworm behaviour. Separate novel text from adaptation imagery."}],"related":["arrakis","spice-melange","fremen"],"sources":["FH-DUNE-1965"]},
-  {"id":"spacing-guild","name":"Spacing Guild","kind":"Organization","subtitle":"An institution whose navigation role shapes imperial power","continuity":"Frank Herbert core","status":"Needs citation review","summary":"The Spacing Guild is a major institution in the Imperium. Its specialised role in interstellar transport gives it leverage beyond the territorial power of a House.","sections":[{"heading":"Institutional power","body":"Explain the Guild through its function and dependencies, not as a generic shipping company. Keep transport capability, political neutrality, and economic dependence distinct."},{"heading":"Melange dependency","body":"The Guild's navigation is tied to spice. The exact mechanism and wording require direct citations from the novels."}],"related":["spice-melange"],"sources":["FH-DUNE-1965"]}
+  {
+    "id": "arrakis",
+    "name": "Arrakis",
+    "kind": "Planet",
+    "subtitle": "The desert world at the centre of the spice economy",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Arrakis is the arid world whose ecology and melange production make it central to imperial politics. Its deserts shape settlement, movement, survival, and power.",
+    "sections": [
+      {
+        "heading": "Why it matters",
+        "body": "Control of Arrakis means influence over melange, a substance with consequences for commerce, travel, and political authority throughout the Imperium."
+      },
+      {
+        "heading": "Ecology",
+        "body": "The planet's aridity and sandworm ecology are tightly connected to the spice narrative. Simplified ecosystem diagrams must be treated as explanatory models, not complete scientific descriptions."
+      }
+    ],
+    "related": [
+      "spice-melange",
+      "fremen",
+      "sandworms"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "spice-melange",
+    "name": "Melange (the spice)",
+    "kind": "Substance",
+    "subtitle": "A substance with biological, economic, and political consequences",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Melange is the rare substance around which major systems of wealth and power are organised. Its effects on human perception and the institutions dependent on it make it more than a commodity.",
+    "sections": [
+      {
+        "heading": "Power and dependency",
+        "body": "The spice economy links the Great Houses, the Guild, and imperial rule. Distinguish control of production from dependence on distribution and access."
+      },
+      {
+        "heading": "Human effects",
+        "body": "The novels associate melange with longevity and heightened perception. Specific claims about dosage or predictable physiological outcomes require direct textual citations."
+      }
+    ],
+    "related": [
+      "arrakis",
+      "spacing-guild"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "fremen",
+    "name": "Fremen",
+    "kind": "People",
+    "subtitle": "The people of the deep desert",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Fremen are the desert people of Arrakis. Their culture, survival practices, and relationship with the planet are central to the political and ecological transformation in the first novel.",
+    "sections": [
+      {
+        "heading": "Culture and survival",
+        "body": "Fremen practices respond to water scarcity and the dangers of the open desert. Avoid reducing a diverse people to a single custom."
+      },
+      {
+        "heading": "Political role",
+        "body": "Fremen agency is essential to the struggle over Arrakis. They are not merely a resource or army for outside powers."
+      }
+    ],
+    "related": [
+      "arrakis",
+      "sandworms"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "sandworms",
+    "name": "Sandworms",
+    "kind": "Species",
+    "subtitle": "Enormous desert organisms integral to Arrakis",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Sandworms are among Arrakis's defining lifeforms and are inseparable from the planet's desert ecology and spice narrative.",
+    "sections": [
+      {
+        "heading": "Ecological significance",
+        "body": "The relationship among sandworms, sand, and spice is easy to oversimplify. A sourced life-cycle diagram must check each causal step against the text."
+      },
+      {
+        "heading": "Human interaction",
+        "body": "Fremen knowledge includes practices for navigating a landscape shaped by sandworm behaviour. Separate novel text from adaptation imagery."
+      }
+    ],
+    "related": [
+      "arrakis",
+      "spice-melange",
+      "fremen"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "spacing-guild",
+    "name": "Spacing Guild",
+    "kind": "Organization",
+    "subtitle": "An institution whose navigation role shapes imperial power",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Spacing Guild is a major institution in the Imperium. Its specialised role in interstellar transport gives it leverage beyond the territorial power of a House.",
+    "sections": [
+      {
+        "heading": "Institutional power",
+        "body": "Explain the Guild through its function and dependencies, not as a generic shipping company. Keep transport capability, political neutrality, and economic dependence distinct."
+      },
+      {
+        "heading": "Melange dependency",
+        "body": "The Guild's navigation is tied to spice. The exact mechanism and wording require direct citations from the novels."
+      }
+    ],
+    "related": [
+      "spice-melange"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "paul-atreides",
+    "name": "Paul Atreides",
+    "kind": "Character",
+    "subtitle": "Heir of House Atreides whose rise reshapes the Imperium",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Paul is the son of Duke Leto Atreides and Lady Jessica. His training, survival on Arrakis, and growing prescient awareness place him at the centre of the first novel and its political consequences.",
+    "sections": [
+      {
+        "heading": "Formation and training",
+        "body": "Paul receives forms of training associated with his family, the Bene Gesserit, and imperial elite education. The precise abilities and their limits should be tied to specific scenes rather than collapsed into a single label."
+      },
+      {
+        "heading": "Power and consequence",
+        "body": "Paul's rise is not simply a heroic fulfilment narrative. The novels examine the political and religious forces that gather around him, including consequences that resist his own control."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "jessica-atreides",
+      "duke-leto",
+      "arrakis",
+      "fremen",
+      "bene-gesserit"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "jessica-atreides",
+    "name": "Lady Jessica",
+    "kind": "Character",
+    "subtitle": "Bene Gesserit-trained concubine of Duke Leto and mother of Paul",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Jessica is a Bene Gesserit who becomes the mother of Paul Atreides and partner of Duke Leto. Her decisions connect Bene Gesserit breeding designs, Atreides family life, and the events on Arrakis.",
+    "sections": [
+      {
+        "heading": "Bene Gesserit training",
+        "body": "Jessica's training shapes her perception, discipline, and use of the Voice. Do not treat every ability shown in adaptations as identical to the novels."
+      },
+      {
+        "heading": "A consequential choice",
+        "body": "Her decision to bear a son rather than follow the Sisterhood's intended breeding instruction is a major element of the first novel's political and dynastic setup."
+      }
+    ],
+    "related": [
+      "paul-atreides",
+      "duke-leto",
+      "bene-gesserit",
+      "house-atreides"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "id": "duke-leto",
+    "name": "Duke Leto Atreides",
+    "kind": "Character",
+    "subtitle": "Head of House Atreides at the beginning of Dune",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Duke Leto leads House Atreides before the family takes stewardship of Arrakis. His political reputation, obligations, and relationship with his household shape the stakes of the transfer.",
+    "sections": [
+      {
+        "heading": "Leadership",
+        "body": "Leto's authority rests on more than military command: loyalty, reputation, and the obligations of feudal politics matter to the House's position."
+      },
+      {
+        "heading": "Arrakis assignment",
+        "body": "The transfer of Arrakis to Atreides control is presented as a political trap as well as an opportunity. The Emperor's motives and the Harkonnen role must be read together."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "paul-atreides",
+      "jessica-atreides",
+      "house-harkonnen",
+      "shaddam-corrino",
+      "arrakis"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "chani",
+    "name": "Chani",
+    "kind": "Character",
+    "subtitle": "Fremen woman and a central figure in Paul's life",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Chani is a Fremen and the daughter of Liet-Kynes. She becomes Paul's partner and has an important role in the personal and political story of the first two novels.",
+    "sections": [
+      {
+        "heading": "Fremen identity",
+        "body": "Chani's knowledge and place in Fremen society should be explained through the novels, not reduced to a romantic supporting role."
+      },
+      {
+        "heading": "Political and personal stakes",
+        "body": "Her relationship with Paul intersects with dynastic arrangements and the costs of imperial power."
+      }
+    ],
+    "related": [
+      "paul-atreides",
+      "fremen",
+      "liet-kynes",
+      "arrakis"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "stilgar",
+    "name": "Stilgar",
+    "kind": "Character",
+    "subtitle": "Naib who leads a Fremen sietch",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Stilgar is a Fremen leader whose relationship with Paul develops as the Atreides survivor enters Fremen life. His role offers a view of leadership, custom, and political change within the sietch system.",
+    "sections": [
+      {
+        "heading": "Leadership and custom",
+        "body": "Stilgar's authority is grounded in Fremen social structures and practical leadership. Later developments complicate the relationship between personal judgement and institutional or religious expectations."
+      }
+    ],
+    "related": [
+      "fremen",
+      "paul-atreides",
+      "arrakis"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "liet-kynes",
+    "name": "Liet-Kynes",
+    "kind": "Character",
+    "subtitle": "Imperial planetologist on Arrakis and a figure in Fremen society",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Liet-Kynes is the Imperial planetologist assigned to Arrakis and is deeply connected to Fremen life and the planet's long-term ecological transformation project.",
+    "sections": [
+      {
+        "heading": "Science and politics",
+        "body": "Kynes occupies a position between imperial administration and local knowledge. The character's ecological work should be distinguished from later adaptation inventions or simplifications."
+      },
+      {
+        "heading": "Ecological vision",
+        "body": "The transformation of Arrakis is a long-term project shaped by water, climate, and social organisation. It is not a simple engineering switch."
+      }
+    ],
+    "related": [
+      "arrakis",
+      "fremen",
+      "chani",
+      "sandworms"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "id": "gurney-halleck",
+    "name": "Gurney Halleck",
+    "kind": "Character",
+    "subtitle": "Atreides warrior, troubadour, and weapons instructor",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Gurney Halleck is a loyal member of House Atreides known for his martial skill and musical interests. He serves as one of Paul's instructors and remains important to Atreides continuity.",
+    "sections": [
+      {
+        "heading": "Service to House Atreides",
+        "body": "Gurney's loyalty and survival connect the fall of the Atreides household to later resistance and reunion."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "paul-atreides",
+      "duke-leto"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "duncan-idaho",
+    "name": "Duncan Idaho",
+    "kind": "Character",
+    "subtitle": "Swordmaster in the service of House Atreides",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Duncan Idaho is a swordmaster associated with House Atreides. His appearances across the six novels make him one of the saga's recurring figures, with later appearances requiring careful explanation of the mechanism involved.",
+    "sections": [
+      {
+        "heading": "Atreides service",
+        "body": "In the first novel, Duncan is a trusted fighter and agent of the Atreides household."
+      },
+      {
+        "heading": "Recurring role",
+        "body": "Later novels revisit Duncan in ways central to the saga's treatment of memory, identity, and political design. Explain each incarnation in its own chronological and textual context."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "paul-atreides",
+      "duke-leto"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-GOD-EMPEROR-1981",
+      "FH-HERETICS-1984",
+      "FH-CHAPTERHOUSE-1985"
+    ]
+  },
+  {
+    "id": "baron-harkonnen",
+    "name": "Baron Vladimir Harkonnen",
+    "kind": "Character",
+    "subtitle": "Head of House Harkonnen and principal architect of the Atreides trap",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Baron leads House Harkonnen and plays a central role in the political and military operation against House Atreides. His strategies are bound up with the Emperor's intervention and the struggle for Arrakis.",
+    "sections": [
+      {
+        "heading": "Political strategy",
+        "body": "The Baron's power depends on wealth, coercion, calculated alliances, and the use of military force. Avoid flattening the character into a generic villain without explaining the political machinery."
+      }
+    ],
+    "related": [
+      "house-harkonnen",
+      "duke-leto",
+      "shaddam-corrino",
+      "arrakis",
+      "feyd-rautha"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "feyd-rautha",
+    "name": "Feyd-Rautha Harkonnen",
+    "kind": "Character",
+    "subtitle": "Harkonnen heir and a product of dynastic calculation",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Feyd-Rautha is the Baron's chosen heir and a rival figure in the political and genetic designs surrounding the Great Houses and Bene Gesserit.",
+    "sections": [
+      {
+        "heading": "Succession and design",
+        "body": "Feyd's position is shaped by Harkonnen succession politics and the Sisterhood's breeding programme. The novels' stated plans should be distinguished from interpretations of their motives."
+      }
+    ],
+    "related": [
+      "house-harkonnen",
+      "baron-harkonnen",
+      "bene-gesserit"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "shaddam-corrino",
+    "name": "Shaddam IV",
+    "kind": "Character",
+    "subtitle": "Padishah Emperor whose rule is threatened by the Atreides",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Shaddam IV is the Padishah Emperor at the opening of Dune. His political manoeuvres reflect the balance among the throne, the Great Houses, and the military power available to the Corrino dynasty.",
+    "sections": [
+      {
+        "heading": "Imperial balance",
+        "body": "The Emperor's power is constrained by the Landsraad and the need to manage the Great Houses. The Sardaukar are central to his coercive capacity."
+      }
+    ],
+    "related": [
+      "house-corrino",
+      "house-atreides",
+      "house-harkonnen",
+      "sardaukar",
+      "landsraad"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "princess-irulan",
+    "name": "Princess Irulan",
+    "kind": "Character",
+    "subtitle": "Corrino princess and historian whose writings frame parts of the saga",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Irulan is the daughter of Shaddam IV. Her documentary writings appear as epigraphs in the novels, making her both a character within the story and a framing voice for its historical record.",
+    "sections": [
+      {
+        "heading": "Narrative function",
+        "body": "Irulan's epigraphs are not neutral omniscient narration. Their authorship, perspective, and political context matter when evaluating what they say."
+      }
+    ],
+    "related": [
+      "house-corrino",
+      "shaddam-corrino",
+      "paul-atreides"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969"
+    ]
+  },
+  {
+    "id": "house-atreides",
+    "name": "House Atreides",
+    "kind": "House",
+    "subtitle": "The noble house led by Duke Leto",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "House Atreides is a Great House whose transfer to Arrakis sets the first novel's central political crisis in motion. Its reputation for loyalty and leadership is also a source of strategic concern to its rivals.",
+    "sections": [
+      {
+        "heading": "Position in the Imperium",
+        "body": "The Atreides are one of the Great Houses and operate within the feudal structures of the Imperium. Their political legitimacy does not remove their vulnerability to imperial manipulation."
+      }
+    ],
+    "related": [
+      "duke-leto",
+      "paul-atreides",
+      "jessica-atreides",
+      "gurney-halleck",
+      "duncan-idaho",
+      "arrakis"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "house-harkonnen",
+    "name": "House Harkonnen",
+    "kind": "House",
+    "subtitle": "The rival Great House that previously governed Arrakis",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "House Harkonnen is a powerful rival of House Atreides. Its previous control of Arrakis and role in the imperial transfer are central to the first novel's political conflict.",
+    "sections": [
+      {
+        "heading": "Rivalry and control",
+        "body": "The Harkonnen-Atreides conflict is personal, dynastic, and institutional. Explain the political arrangement behind the transfer of Arrakis rather than treating it as a simple battlefield dispute."
+      }
+    ],
+    "related": [
+      "baron-harkonnen",
+      "feyd-rautha",
+      "house-atreides",
+      "arrakis"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "house-corrino",
+    "name": "House Corrino",
+    "kind": "House",
+    "subtitle": "The imperial dynasty that occupies the Golden Lion Throne",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "House Corrino is the imperial house from which Shaddam IV rules. Its authority is maintained within a political order that includes the Great Houses and institutions such as the Guild.",
+    "sections": [
+      {
+        "heading": "Imperial authority",
+        "body": "The throne is powerful but not unconstrained. The Landsraad, military resources, and economic dependencies shape what the Emperor can safely do."
+      }
+    ],
+    "related": [
+      "shaddam-corrino",
+      "princess-irulan",
+      "sardaukar",
+      "landsraad"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "bene-gesserit",
+    "name": "Bene Gesserit",
+    "kind": "Organization",
+    "subtitle": "A sisterhood pursuing long-term political, social, and human-development designs",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Bene Gesserit is an influential sisterhood whose training, information networks, religious engineering, and breeding programme affect political life across the Imperium.",
+    "sections": [
+      {
+        "heading": "Training and disciplines",
+        "body": "The Sisterhood's disciplines include bodily control, observation, and the Voice. These practices have limits and contexts; avoid presenting them as unrestricted supernatural powers."
+      },
+      {
+        "heading": "Long-term programme",
+        "body": "The breeding programme is one strand of a much wider institutional strategy. Its objectives and the consequences of Jessica's choice should be explained with direct textual evidence."
+      }
+    ],
+    "related": [
+      "jessica-atreides",
+      "paul-atreides",
+      "feyd-rautha",
+      "princess-irulan"
+    ],
+    "sources": [
+      "FH-DUNE-1965",
+      "FH-MESSIAH-1969",
+      "FH-CHILDREN-1976"
+    ]
+  },
+  {
+    "id": "mentat",
+    "name": "Mentats",
+    "kind": "Institution",
+    "subtitle": "Human specialists trained for forms of computation and analysis",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "Mentats are trained human analysts whose abilities are valued in a society where advanced forms of artificial intelligence are prohibited or culturally rejected. Their role is part of the Imperium's specialised human institutions.",
+    "sections": [
+      {
+        "heading": "Human computation",
+        "body": "Mentat training should not be described as literal machine equivalence. The novels present a specialised discipline of memory, logic, and analysis, with human limitations."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "bene-gesserit"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "sardaukar",
+    "name": "Sardaukar",
+    "kind": "Military force",
+    "subtitle": "The Emperor's elite military troops",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Sardaukar are the elite military force of the Padishah Emperor. Their reputation is a major component of Corrino power and of the threat facing the Great Houses.",
+    "sections": [
+      {
+        "heading": "Imperial coercive power",
+        "body": "The Sardaukar are not simply a generic imperial army. Their elite status and the political use of their deployment are essential to the Atreides-Harkonnen conflict."
+      }
+    ],
+    "related": [
+      "house-corrino",
+      "shaddam-corrino",
+      "house-atreides",
+      "house-harkonnen"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "landsraad",
+    "name": "Landsraad",
+    "kind": "Institution",
+    "subtitle": "Assembly and political counterweight of the Great Houses",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "The Landsraad represents the collective political interests of the Great Houses and forms part of the balance constraining the Padishah Emperor.",
+    "sections": [
+      {
+        "heading": "Balance of power",
+        "body": "The Landsraad is best understood alongside the throne, CHOAM, and the Spacing Guild. Avoid equating it too neatly with a modern parliament."
+      }
+    ],
+    "related": [
+      "house-atreides",
+      "house-harkonnen",
+      "house-corrino",
+      "shaddam-corrino"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  },
+  {
+    "id": "choam",
+    "name": "CHOAM",
+    "kind": "Institution",
+    "subtitle": "The commercial organisation central to imperial wealth and privilege",
+    "continuity": "Frank Herbert core",
+    "status": "Needs citation review",
+    "summary": "CHOAM is a major commercial institution within the Imperium. Access to its profits and directorships is an important part of the economic incentives shaping noble politics.",
+    "sections": [
+      {
+        "heading": "Commerce and political power",
+        "body": "CHOAM links the economic interests of the Great Houses and the throne. Its structure should be described using the novels' own terms rather than modern corporate analogies alone."
+      }
+    ],
+    "related": [
+      "landsraad",
+      "house-atreides",
+      "house-harkonnen",
+      "house-corrino",
+      "spice-melange"
+    ],
+    "sources": [
+      "FH-DUNE-1965"
+    ]
+  }
 ]
