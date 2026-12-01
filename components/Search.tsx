@@ -1,15 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useMemo,useState } from "react";
 import Link from "next/link";
-import { entities } from "@/lib/entities";
-export default function Search() {
-  const [query, setQuery] = useState("");
-  const matches = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return q ? entities.filter((e) => [e.name,e.kind,e.subtitle,e.summary].join(" ").toLowerCase().includes(q)).slice(0,5) : [];
-  }, [query]);
-  return <div className="search"><label className="sr-only" htmlFor="archive-search">Search entries</label>
-    <input id="archive-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search the archive…" />
-    {query && <div className="search-results">{matches.length ? matches.map((entry) => <Link key={entry.id} href={`/entity/${entry.id}`} onClick={() => setQuery("")}><span>{entry.name}</span><small>{entry.kind}</small></Link>) : <p>No matching entry yet.</p>}</div>}
-  </div>;
-}
+import { filmWikiArticles } from "@/lib/film-wiki";
+export default function Search(){const [query,setQuery]=useState("");const matches=useMemo(()=>{const q=query.trim().toLowerCase();return q?filmWikiArticles.filter(a=>[a.title,a.type,a.category,a.subtitle,a.lead].join(" ").toLowerCase().includes(q)).slice(0,7):[]},[query]);return <div className="search wiki-search"><label className="sr-only" htmlFor="archive-search">Search the film encyclopedia</label><input id="archive-search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search characters, places, films…"/>{query&&<div className="search-results">{matches.length?matches.map(a=><Link key={a.slug} href={`/wiki/${a.slug}`} onClick={()=>setQuery("")}><span>{a.title}</span><small>{a.type}</small></Link>):<p>No matching film entry yet.</p>}</div>}</div>}
