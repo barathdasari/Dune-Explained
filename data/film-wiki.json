@@ -7,8 +7,8 @@
     "year": "2021",
     "category": "Films",
     "continuity": "2021 film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1400",
-    "caption": "Wadi Rum, Jordan — a real-world desert landscape reference, not a film still.",
+    "image": "/artwork/dune-2021.svg",
+    "caption": "Original editorial illustration for Dune; not an official film still or actor likeness.",
     "lead": "Denis Villeneuve’s 2021 film follows House Atreides as it accepts stewardship of Arrakis, a desert planet whose spice production underpins imperial power. The assignment conceals a political trap.",
     "sections": [
       [
@@ -58,8 +58,8 @@
     "year": "2024",
     "category": "Films",
     "continuity": "2024 film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Desert_Dune.jpg?width=1400",
-    "caption": "Liwa Desert, UAE — a real-world desert landscape reference, not a film still.",
+    "image": "/artwork/dune-part-two.svg",
+    "caption": "Original editorial illustration for Dune: Part Two; not an official film still or actor likeness.",
     "lead": "The 2024 sequel follows Paul and Jessica as they live among the Fremen, while the conflict over Arrakis escalates. It explores belonging, prophecy, political power and the cost of turning belief into certainty.",
     "sections": [
       [
@@ -109,8 +109,8 @@
     "type": "Place",
     "category": "Worlds & places",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1400",
-    "caption": "Wadi Rum, Jordan — landscape reference only; not a depiction of the fictional planet.",
+    "image": "/artwork/arrakis.svg",
+    "caption": "Original editorial illustration for Arrakis; not an official film still or actor likeness.",
     "lead": "Arrakis is the desert world at the centre of the films. Its importance comes from the spice melange found there, the dangers of its open desert and the Fremen communities who know how to survive in it.",
     "sections": [
       [
@@ -159,8 +159,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1200",
-    "caption": "Desert landscape used as a visual setting reference; no actor likeness or film still.",
+    "image": "/artwork/paul-atreides.svg",
+    "caption": "Original editorial illustration for Paul Atreides; not an official film still or actor likeness.",
     "lead": "Paul is the son of Duke Leto Atreides and Lady Jessica. Across the two films, his training, visions and experiences among the Fremen transform his position from heir to a figure around whom competing political and religious expectations gather.",
     "sections": [
       [
@@ -210,8 +210,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Oasis.jpg?width=1200",
-    "caption": "Liwa Oasis landscape reference; not a film still.",
+    "image": "/artwork/chani.svg",
+    "caption": "Original editorial illustration for Chani; not an official film still or actor likeness.",
     "lead": "Chani is a Fremen fighter whose relationship with Paul becomes central to Dune: Part Two. The films give her a strong sceptical perspective on prophecy and the political forces shaping her people.",
     "sections": [
       [
@@ -256,8 +256,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1200",
-    "caption": "Desert landscape reference only; not a film still.",
+    "image": "/artwork/jessica-atreides.svg",
+    "caption": "Original editorial illustration for Lady Jessica; not an official film still or actor likeness.",
     "lead": "Jessica is the partner of Duke Leto and mother of Paul. Her Bene Gesserit training shapes her abilities and her choices, while the films place her at the centre of the religious and political transformation on Arrakis.",
     "sections": [
       [
@@ -305,8 +305,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Desert_Dune.jpg?width=1200",
-    "caption": "Desert landscape reference only; not a film still.",
+    "image": "/artwork/stilgar.svg",
+    "caption": "Original editorial illustration for Stilgar; not an official film still or actor likeness.",
     "lead": "Stilgar is a Fremen leader who encounters House Atreides’ survivors and becomes an important guide for Paul and Jessica. His faith in the prophecy shapes his interpretation of Paul’s actions.",
     "sections": [
       [
@@ -350,8 +350,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadlandet_Norway.jpg?width=1200",
-    "caption": "Norwegian coastal landscape reference for Caladan; not a film still.",
+    "image": "/artwork/duke-leto.svg",
+    "caption": "Original editorial illustration for Duke Leto Atreides; not an official film still or actor likeness.",
     "lead": "Duke Leto is the head of House Atreides and Paul’s father. His acceptance of stewardship over Arrakis sets the central political conflict of Dune (2021) in motion.",
     "sections": [
       [
@@ -399,8 +399,8 @@
     "type": "People",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Oasis.jpg?width=1400",
-    "caption": "Liwa Oasis landscape reference only; not a depiction of Fremen people.",
+    "image": "/artwork/fremen.svg",
+    "caption": "Original editorial illustration for Fremen; not an official film still or actor likeness.",
     "lead": "The Fremen are the people of Arrakis whose communities, survival practices and knowledge of the desert are central to both films. They have their own interests and disagreements; they are not a single political voice.",
     "sections": [
       [
@@ -449,8 +449,8 @@
     "type": "Faction",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadlandet_Norway.jpg?width=1400",
-    "caption": "Coastal landscape reference for Caladan; not a film still.",
+    "image": "/artwork/house-atreides.svg",
+    "caption": "Original editorial illustration for House Atreides; not an official film still or actor likeness.",
     "lead": "House Atreides is a Great House led by Duke Leto. Its transfer from Caladan to Arrakis creates the political crisis at the centre of Dune (2021).",
     "sections": [
       [
@@ -499,8 +499,8 @@
     "type": "Faction",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_landscape.jpg?width=1400",
-    "caption": "Industrial landscape reference only; not a depiction of Giedi Prime.",
+    "image": "/artwork/house-harkonnen.svg",
+    "caption": "Original editorial illustration for House Harkonnen; not an official film still or actor likeness.",
     "lead": "House Harkonnen is the brutal rival of House Atreides and the former imperial steward of Arrakis. Its rule is associated with exploitation, coercion and the extraction of spice.",
     "sections": [
       [
@@ -548,8 +548,8 @@
     "type": "Organisation",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1200",
-    "caption": "Landscape reference only; not a film still.",
+    "image": "/artwork/bene-gesserit.svg",
+    "caption": "Original editorial illustration for Bene Gesserit; not an official film still or actor likeness.",
     "lead": "The Bene Gesserit are a powerful sisterhood whose members cultivate specialised physical, mental and social abilities. They influence noble families and political events through long-term planning.",
     "sections": [
       [
@@ -592,8 +592,8 @@
     "type": "Substance",
     "category": "Technology & concepts",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Desert_Dune.jpg?width=1400",
-    "caption": "Desert dune landscape reference only; not a depiction of spice.",
+    "image": "/artwork/spice-melange.svg",
+    "caption": "Original editorial illustration for Spice melange; not an official film still or actor likeness.",
     "lead": "Spice, also called melange, is the rare substance harvested on Arrakis. The films establish it as essential to the political and economic order of the Imperium.",
     "sections": [
       [
@@ -641,8 +641,8 @@
     "type": "Species",
     "category": "Worlds & places",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Desert_Dune.jpg?width=1400",
-    "caption": "Desert landscape reference only; no creature image or film still.",
+    "image": "/artwork/sandworms.svg",
+    "caption": "Original editorial illustration for Sandworms; not an official film still or actor likeness.",
     "lead": "Sandworms are immense creatures that move beneath the sands of Arrakis. Their presence shapes spice harvesting, travel and Fremen knowledge of the desert.",
     "sections": [
       [
@@ -689,8 +689,8 @@
     "type": "Organisation",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Starsinthesky.jpg?width=1400",
-    "caption": "Night sky image used as a visual reference; not a depiction of Guild travel.",
+    "image": "/artwork/spacing-guild.svg",
+    "caption": "Original editorial illustration for Spacing Guild; not an official film still or actor likeness.",
     "lead": "The Spacing Guild is an institution whose navigators and transport capabilities are tied to the spice economy. The films show that the Guild’s dependence on spice gives it significant influence.",
     "sections": [
       [
@@ -733,8 +733,8 @@
     "type": "Military",
     "category": "Factions & organisations",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_mountain_range.jpg?width=1200",
-    "caption": "Landscape reference only; not a film still.",
+    "image": "/artwork/sardaukar.svg",
+    "caption": "Original editorial illustration for Sardaukar; not an official film still or actor likeness.",
     "lead": "The Sardaukar are the Emperor’s elite troops. Their involvement in the attack on House Atreides reveals the extent of imperial support behind the Harkonnen assault.",
     "sections": [
       [
@@ -777,8 +777,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_palace.jpg?width=1200",
-    "caption": "Architectural landscape reference only; not a film still.",
+    "image": "/artwork/shaddam-iv.svg",
+    "caption": "Original editorial illustration for Shaddam IV; not an official film still or actor likeness.",
     "lead": "Shaddam IV is the Padishah Emperor whose decision to transfer Arrakis to House Atreides sets the central political trap in motion. His power depends on managing the Great Houses and the institutions of the Imperium.",
     "sections": [
       [
@@ -827,8 +827,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_landscape.jpg?width=1200",
-    "caption": "Industrial landscape reference only; not a film still.",
+    "image": "/artwork/feyd-rautha.svg",
+    "caption": "Original editorial illustration for Feyd-Rautha; not an official film still or actor likeness.",
     "lead": "Feyd-Rautha is a member of House Harkonnen and a central figure in the succession struggle portrayed in Dune: Part Two. The film introduces him through the brutal spectacle of Giedi Prime.",
     "sections": [
       [
@@ -875,8 +875,8 @@
     "type": "Character",
     "category": "Characters",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_landscape.jpg?width=1200",
-    "caption": "Industrial landscape reference only; not a film still.",
+    "image": "/artwork/baron-harkonnen.svg",
+    "caption": "Original editorial illustration for Baron Vladimir Harkonnen; not an official film still or actor likeness.",
     "lead": "The Baron is the head of House Harkonnen and the principal architect of its campaign against House Atreides. His methods rely on coercion, political calculation and exploitation.",
     "sections": [
       [
@@ -924,8 +924,8 @@
     "type": "Technology",
     "category": "Technology & concepts",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum_Desert.jpg?width=1200",
-    "caption": "Landscape reference only; not an aircraft depiction.",
+    "image": "/artwork/ornithopter.svg",
+    "caption": "Original editorial illustration for Ornithopter; not an official film still or actor likeness.",
     "lead": "Ornithopters are aircraft used in the films for transport and reconnaissance. Their distinctive flapping-wing design is one of the most recognisable pieces of technology in Villeneuve’s adaptation.",
     "sections": [
       [
@@ -968,8 +968,8 @@
     "type": "Technology",
     "category": "Technology & concepts",
     "continuity": "Film continuity",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liwa_Oasis.jpg?width=1200",
-    "caption": "Desert landscape reference only; not a stillsuit image.",
+    "image": "/artwork/stillsuit.svg",
+    "caption": "Original editorial illustration for Stillsuit; not an official film still or actor likeness.",
     "lead": "A stillsuit is specialised clothing designed to reclaim and conserve moisture in the dry environment of Arrakis. The films use it to show how survival depends on adapting to the desert.",
     "sections": [
       [
